@@ -1,0 +1,47 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Roboto, Arial, sans-serif; color: #33373d; background: #fff; }
+a { color: inherit; text-decoration: none; }
+.wrap { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+.site-header { background: #222; height: 88px; display: flex; align-items: center; }
+.site-header .wrap { width: 100%; display: flex; justify-content: space-between; align-items: center; }
+.site-header nav a { color: #fff; font-weight: 700; font-size: 14px; margin-left: 18px; }
+.hero { position: relative; text-align: center; color: #fff; padding: 56px 16px 32px;
+  background: linear-gradient(rgba(51, 51, 51, .8), rgba(51, 51, 51, .8)), url("https://cdn.getro.com/collections/d207e954-2e9d-5101-b026-5d4f8d206198-1721454186") center / cover; }
+.hero h1 { margin: 0 0 16px; font-size: 32px; font-weight: 500; }
+.hero p { margin: 0; font-style: italic; font-weight: 300; font-size: 16px; }
+.stats { display: flex; justify-content: center; gap: 40px; margin-top: 36px; }
+.stats strong { display: block; font-size: 30px; font-weight: 400; }
+.stats span { font-size: 12px; text-transform: uppercase; }
+.board { max-width: 760px; padding-bottom: 48px; }
+.tabs { margin-top: 28px; box-shadow: 0 1px 8px rgba(0, 0, 0, .12); border-radius: 4px; padding: 0 12px; display: flex; }
+.tabs a { font-size: 12px; padding: 16px 0; margin-right: 24px; color: #555; }
+.tabs a.active { color: #222; font-weight: 500; border-bottom: 2px solid #c8102e; }
+.filters { margin-top: 44px; }
+.row { display: flex; gap: 6px; margin-bottom: 6px; }
+.row input, .row select { font: inherit; font-size: 12px; color: #555; border: 1px solid #ccd; border-radius: 4px; background: #fff; }
+.row > input, .row > select { height: 40px; padding: 0 12px; }
+#q { flex: 2; }
+#workplace { flex: 1; }
+#location { flex: 2; }
+.pills select { height: 24px; padding: 0 6px; font-size: 11px; color: #333; }
+.showing { font-size: 11px; margin: 22px 0 8px; }
+.jobs { list-style: none; margin: 0; padding: 0; }
+.job { display: flex; gap: 12px; align-items: center; padding: 10px 4px 12px; border-bottom: 1px solid #e8e8ec; }
+.job img { width: 30px; height: 30px; border-radius: 4px; object-fit: contain; align-self: flex-start; margin-top: 4px; }
+.job .body { flex: 1; min-width: 0; }
+.job h4 { margin: 0; font-size: 13px; font-weight: 500; color: #222; }
+.job .company { font-size: 12px; color: #444; margin-top: 2px; }
+.job .meta { display: flex; flex-wrap: wrap; gap: 12px; font-size: 10px; color: #555; margin-top: 4px; }
+.job .meta span::before { margin-right: 4px; color: #999; }
+.job .loc::before { content: "⌖"; }
+.job .pay::before { content: "▭"; }
+.job .posted::before { content: "▦"; }
+.tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+.tags span { font-size: 9px; border: 1px solid #ccd; border-radius: 12px; padding: 3px 7px; color: #444; }
+.view { font-size: 11px; color: #222; white-space: nowrap; }
+.view::after { content: " ›"; }
+.more { display: block; margin: 24px auto; font: inherit; font-size: 13px; padding: 10px 24px; border: 1px solid #ccd; border-radius: 4px; background: #fff; cursor: pointer; }
+@media (max-width: 640px) {
+  .row { flex-wrap: wrap; }
+  .site-header nav, .view { display: none; }
+}
