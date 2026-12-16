@@ -13,7 +13,8 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like 
 TODAY = date.today()
 
 ROLES = [
-    ("Software Engineering", r"software|engineering|developer|frontend|backend|full.?stack|devops|sre|platform|mobile|ios|android|machine learning|\bml\b|\bai\b"),
+    ("Other Engineering", r"mechanic|electrical|civil|hardware|robotics|manufacturing|structural|chemical|draft"),
+    ("Software Engineering", r"software|engineering|developer|frontend|backend|full.?stack|devops|sre|platform|ios|android|machine learning|\bml\b|\bai\b"),
     ("Data Science", r"\bdata\b|analytic|scientist|\bbi\b|insights"),
     ("Product", r"\bproduct\b"),
     ("Design", r"design|\bux\b|\bui\b|creative"),
@@ -28,7 +29,6 @@ ROLES = [
     ("IT", r"\bit\b|information technology|helpdesk|help desk|systems admin|network|security"),
     ("Quality Assurance", r"quality|\bqa\b|test"),
     ("Administration", r"admin|assistant|office manager|receptionist|coordinator"),
-    ("Other Engineering", r"mechanical|electrical|civil|hardware|robotics|manufacturing|structural|chemical|engineer"),
 ]
 SENIORITY = [
     ("internship", r"\bintern(ship)?\b"),
