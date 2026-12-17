@@ -325,7 +325,8 @@ function card(j) {
   const locText = locationLabel(locs);
   const tags = [labelStage(j.stage), ...j.sectors, SENIORITY[j.seniority]].filter(Boolean).slice(0, 3);
   const initials = escape(companyInitials(j.company));
-  const isNew = j.posted && hoursAgo(j.posted) <= 48;
+  const newDate = j.first_seen || j.posted;
+  const isNew = newDate && hoursAgo(newDate) <= 48;
   const meta = [j.company, locText || null, j.posted ? posted(j.posted) : null, j.comp ? pay(j.comp) : null].filter(Boolean);
   const logo = j.logo
     ? `<img class="job-logo" src="${escape(j.logo)}" alt="" loading="lazy" data-initial="${initials}" onerror="logoFallback(this)">`
