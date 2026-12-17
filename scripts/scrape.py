@@ -221,6 +221,11 @@ def comeet(tenant):
 
 
 ADAPTERS = {f.__name__: f for f in (greenhouse, ashby, lever, workday, eightfold, rippling, gem, workable, breezy, bamboohr, teamtailor, personio, freshteam, comeet)}
+ATS_PREFIX = {
+    "greenhouse": "gh-", "ashby": "ashby-", "lever": "lever-", "workday": "wd-", "eightfold": "8f-",
+    "rippling": "rippling-", "gem": "gem-", "workable": "workable-", "breezy": "breezy-", "bamboohr": "bamboo-",
+    "teamtailor": "tt-", "personio": "personio-", "freshteam": "fresh-", "comeet": "comeet-",
+}
 
 
 def first_match(table, text):
@@ -239,8 +244,54 @@ def normalize(raw, src):
     }
 
 
+def load_previous(path="data/jobs.json"):
+    try:
+        with open(path) as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return []
+
+
+def prior_index(previous):
+    return {(j["company_slug"], j["id"]): j for j in previous}
+
+
+def carry_jobs(previous, slug, ats):
+    prefix = ATS_PREFIX.get(ats)
+    out = []
+    for j in previous:
+        if j.get("company_slug") != slug:
+            continue
+        if prefix and not str(j.get("id", "")).startswith(prefix):
+            continue
+        out.append(dict(j))
+    return out
+
+
+def stamp_pulled(jobs, prior, today=None):
+    today = today or TODAY.isoformat()
+    for j in jobs:
+        prev = prior.get((j["company_slug"], j["id"]))
+        if prev and prev.get("first_seen"):
+            j["first_seen"] = prev["first_seen"]
+        else:
+            j["first_seen"] = j.get("posted") or today
+        j["last_seen"] = today
+    return jobs
+
+
+def merge_unique(jobs):
+    unique = {}
+    for j in jobs:
+        seen = unique.setdefault((j["company_slug"], j["id"]), j)
+        seen["locations"] = list(dict.fromkeys(seen.get("locations", []) + j.get("locations", [])))
+    return sorted(unique.values(), key=lambda j: (j.get("posted") or "", j["id"]), reverse=True)
+
+
 def main(only):
     sources = json.load(open("data/sources.json"))
+    previous = load_previous()
+    prior = prior_index(previous)
     jobs, report = [], []
     for src in sources:
         if only and src["slug"] not in only:
@@ -254,23 +305,22 @@ def main(only):
                 continue
             try:
                 args = (feed["tenant"], feed["query"]) if feed.get("query") else (feed["tenant"],)
-                pulled = [normalize(r, src) for r in adapter(*args)]
+                pulled = stamp_pulled([normalize(r, src) for r in adapter(*args)], prior)
             except Exception as e:
                 row["error"] = str(e)[:120]
+                carried = carry_jobs(previous, src["slug"], feed["ats"])
+                jobs += carried
+                row["carried"] = len(carried)
                 continue
             jobs += pulled
             row["pulled"] = len(pulled)
-    unique = {}
-    for j in jobs:
-        seen = unique.setdefault((j["company_slug"], j["id"]), j)
-        seen["locations"] = list(dict.fromkeys(seen["locations"] + j["locations"]))
-    jobs = sorted(unique.values(), key=lambda j: (j["posted"] or "", j["id"]), reverse=True)
+    jobs = merge_unique(jobs)
     if not only:
         with open("data/jobs.json", "w") as f:
             json.dump(jobs, f, separators=(",", ":"))
     with open("evidence/scrape_report.json", "w") as f:
         json.dump(report, f, indent=1)
-    print(len(jobs), "jobs from", sum(1 for r in report if r["pulled"] is not None), "feeds;", sum(1 for r in report if r["error"]), "feeds uncovered or failed")
+    print(len(jobs), "jobs from", sum(1 for r in report if r["pulled"] is not None), "feeds;", sum(1 for r in report if r["error"]), "feeds uncovered or failed;", sum(r.get("carried") or 0 for r in report), "carried")
 
 
 if __name__ == "__main__":
