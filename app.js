@@ -1,6 +1,7 @@
 const PAGE = 20;
 const PREVIEW = 8;
 const ROLE_PREVIEW = 6;
+const { cleanTitle, cleanLocations, normalizeSector, isRemote } = DisplayClean;
 const SENIORITY = {
   internship: "Internship",
   entry_level: "Entry Level",
@@ -56,9 +57,9 @@ const expanded = { roles: false, locations: false, sectors: false, companies: fa
 const collapsed = {
   roles: false,
   workplace: false,
-  location: false,
-  sectors: false,
-  companies: false,
+  location: true,
+  sectors: true,
+  companies: true,
   stages: false,
   datePosted: false,
   seniority: true,
@@ -77,6 +78,7 @@ const filters = {
   seniority: new Set(),
 };
 let sortMode = "newest";
+const expandedCompanies = new Set();
 
 function pay(c) {
   if (!c) return "";
@@ -93,9 +95,9 @@ function posted(iso) {
   return new Date(iso).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
 }
 
-function locationList(j) {
-  const list = j.locations.slice();
-  if (j.remote && !list.some((l) => /^remote$/i.test(l))) list.push("Remote");
+function jobLocations(j) {
+  const list = cleanLocations(j.locations);
+  if (j.remote && !list.some((l) => isRemote(l))) list.push("Remote");
   return list;
 }
 
@@ -103,6 +105,20 @@ function locationLabel(list) {
   if (!list.length) return "";
   if (list.length <= 2) return list.join("; ");
   return list.slice(0, 2).join("; ") + " +" + (list.length - 2);
+}
+
+function jobSectors(j) {
+  const out = [];
+  const seen = new Set();
+  for (const s of j.sectors || []) {
+    const n = normalizeSector(s);
+    if (!n) continue;
+    const key = n.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(n);
+  }
+  return out;
 }
 
 function activeFilterCount() {
@@ -139,7 +155,7 @@ function groupHasFilters(group) {
 function clearGroup(group) {
   if (group === "roles") filters.roles.clear();
   else if (group === "workplace") filters.workplace = "any";
-  else if (group === "location") { filters.locations.clear(); }
+  else if (group === "location") filters.locations.clear();
   else if (group === "sectors") filters.sectors.clear();
   else if (group === "companies") filters.companies.clear();
   else if (group === "stages") filters.stages.clear();
@@ -160,21 +176,22 @@ function matchExcept(j, skip) {
   if (skip !== "location") {
     const text = filters.locationText.trim().toLowerCase();
     const checked = filters.locations;
+    const locs = jobLocations(j);
     if (text || checked.size) {
       const textHit = text
         ? text === "remote"
           ? j.remote
-          : j.locations.some((l) => l.toLowerCase().includes(text)) || (text.includes("remote") && j.remote)
+          : locs.some((l) => l.toLowerCase().includes(text)) || (text.includes("remote") && j.remote)
         : false;
-      const boxHit = [...checked].some((loc) => {
-        if (/^remote$/i.test(loc)) return j.remote || j.locations.some((l) => /remote/i.test(l));
-        return j.locations.some((l) => l === loc);
-      });
+      const boxHit = [...checked].some((loc) => locs.some((l) => l === loc));
       if (!(textHit || boxHit)) return false;
     }
   }
 
-  if (skip !== "sectors" && filters.sectors.size && !j.sectors.some((s) => filters.sectors.has(s))) return false;
+  if (skip !== "sectors" && filters.sectors.size) {
+    const sectors = jobSectors(j).map((s) => s.toLowerCase());
+    if (![...filters.sectors].some((s) => sectors.includes(s.toLowerCase()))) return false;
+  }
   if (skip !== "companies" && filters.companies.size && !filters.companies.has(j.company_slug)) return false;
   if (skip !== "stages" && filters.stages.size && !filters.stages.has(j.stage)) return false;
 
@@ -207,6 +224,32 @@ function sortHits(hits) {
     });
   }
   return list;
+}
+
+function foldNewest(hits) {
+  if (sortMode !== "newest") return hits.map((j) => ({ type: "job", job: j }));
+  const out = [];
+  let i = 0;
+  while (i < hits.length) {
+    const slug = hits[i].company_slug;
+    let end = i;
+    while (end < hits.length && hits[end].company_slug === slug) end += 1;
+    const run = hits.slice(i, end);
+    if (run.length <= 2 || expandedCompanies.has(slug)) {
+      run.forEach((j) => out.push({ type: "job", job: j }));
+    } else {
+      out.push({ type: "job", job: run[0] });
+      out.push({ type: "job", job: run[1] });
+      out.push({ type: "more", company: run[0].company, slug, count: run.length - 2, jobs: run.slice(2) });
+    }
+    i = end;
+  }
+  return out;
+}
+
+function isNewJob(j) {
+  const stamp = j.first_seen || j.posted;
+  return !!(stamp && hoursAgo(stamp) <= 24);
 }
 
 function optionRow(type, value, label, count, checked) {
@@ -242,7 +285,12 @@ function renderFilters() {
   const rolesSorted = roleValues.slice().sort((a, b) => roleCounts[b] - roleCounts[a] || a.localeCompare(b));
   const roleOpts = rolesSorted.map((r) => optionRow("checkbox", r, r, roleCounts[r], filters.roles.has(r)));
 
-  const sectorValues = [...new Set(jobs.flatMap((j) => j.sectors))].sort((a, b) => a.localeCompare(b));
+  const sectorMap = new Map();
+  jobs.forEach((j) => jobSectors(j).forEach((s) => {
+    const key = s.toLowerCase();
+    if (!sectorMap.has(key)) sectorMap.set(key, s);
+  }));
+  const sectorValues = [...sectorMap.values()].sort((a, b) => a.localeCompare(b));
   const stageValues = [...new Set(jobs.map((j) => j.stage).filter(Boolean))].sort((a, b) => labelStage(a).localeCompare(labelStage(b)));
   const seniorityValues = Object.keys(SENIORITY).filter((k) => jobs.some((j) => j.seniority === k));
 
@@ -253,12 +301,21 @@ function renderFilters() {
       <button type="button" class="segment ${filters.workplace === "onsite" ? "active" : ""}" data-workplace="onsite">On-site</button>
     </div>`;
 
-  const locOpts = topLocations.map((l) => optionRow("checkbox", l, l, countFor((j) => {
-    if (/^remote$/i.test(l)) return j.remote || j.locations.some((x) => /remote/i.test(x));
-    return j.locations.includes(l);
-  }, "location"), filters.locations.has(l)));
+  const locOpts = topLocations.map((l) => optionRow(
+    "checkbox",
+    l,
+    l,
+    countFor((j) => jobLocations(j).includes(l), "location"),
+    filters.locations.has(l),
+  ));
 
-  const sectorOpts = sectorValues.map((s) => optionRow("checkbox", s, s, countFor((j) => j.sectors.includes(s), "sectors"), filters.sectors.has(s)));
+  const sectorOpts = sectorValues.map((s) => optionRow(
+    "checkbox",
+    s,
+    s,
+    countFor((j) => jobSectors(j).some((x) => x.toLowerCase() === s.toLowerCase()), "sectors"),
+    [...filters.sectors].some((x) => x.toLowerCase() === s.toLowerCase()),
+  ));
 
   const find = filters.companyFind.trim().toLowerCase();
   const companyItems = companies
@@ -320,13 +377,12 @@ window.logoFallback = (img) => {
   img.replaceWith(el);
 };
 
-function card(j) {
-  const locs = locationList(j);
+function card(j, showNew) {
+  const locs = jobLocations(j);
   const locText = locationLabel(locs);
-  const tags = [labelStage(j.stage), ...j.sectors, SENIORITY[j.seniority]].filter(Boolean).slice(0, 3);
+  const tags = [labelStage(j.stage), ...jobSectors(j), SENIORITY[j.seniority]].filter(Boolean).slice(0, 3);
   const initials = escape(companyInitials(j.company));
-  const newDate = j.first_seen || j.posted;
-  const isNew = newDate && hoursAgo(newDate) <= 48;
+  const title = cleanTitle(j.title);
   const meta = [j.company, locText || null, j.posted ? posted(j.posted) : null, j.comp ? pay(j.comp) : null].filter(Boolean);
   const logo = j.logo
     ? `<img class="job-logo" src="${escape(j.logo)}" alt="" loading="lazy" data-initial="${initials}" onerror="logoFallback(this)">`
@@ -336,8 +392,8 @@ function card(j) {
     ${logo}
     <div class="job-body">
       <div class="job-title-row">
-        <h3 class="job-title">${escape(j.title)}</h3>
-        ${isNew ? `<span class="badge-new">New</span>` : ""}
+        <h3 class="job-title">${escape(title)}</h3>
+        ${showNew && isNewJob(j) ? `<span class="badge-new">New</span>` : ""}
       </div>
       <div class="job-meta">${meta.map((m) => `<span>${escape(m)}</span>`).join("")}</div>
       ${tags.length ? `<div class="tags">${tags.map((t) => `<span>${escape(t)}</span>`).join("")}</div>` : ""}
@@ -346,11 +402,28 @@ function card(j) {
 </li>`;
 }
 
+function moreRow(item) {
+  return `<li><button type="button" class="company-more" data-expand-company="${escape(item.slug)}">+${item.count} more at ${escape(item.company)}</button></li>`;
+}
+
 function render() {
   const hits = sortHits(jobs.filter(matches));
   const total = hits.length;
-  const remaining = Math.max(0, total - shown);
-  const moreCount = Math.min(PAGE, remaining);
+  const folded = foldNewest(hits);
+  const newCount = hits.filter(isNewJob).length;
+  const showNew = total > 0 && newCount / total <= 0.5;
+
+  const visible = [];
+  let jobCount = 0;
+  for (const item of folded) {
+    if (jobCount >= shown && item.type === "job") break;
+    visible.push(item);
+    if (item.type === "job") jobCount += 1;
+    if (item.type === "more" && jobCount >= shown) break;
+  }
+
+  const remainingJobs = Math.max(0, hits.length - shown);
+  const moreCount = Math.min(PAGE, remainingJobs);
 
   $("showing").textContent = total.toLocaleString() + " jobs";
   $("filters-apply").textContent = "Show " + total.toLocaleString() + " jobs";
@@ -366,10 +439,10 @@ function render() {
   chips.hidden = !chipsHtml;
   chips.innerHTML = chipsHtml;
 
-  $("jobs").innerHTML = hits.slice(0, shown).map(card).join("");
+  $("jobs").innerHTML = visible.map((item) => (item.type === "job" ? card(item.job, showNew) : moreRow(item))).join("");
   const more = $("more");
-  more.hidden = remaining <= 0;
-  more.textContent = remaining > 0 ? `Show ${moreCount} more of ${remaining.toLocaleString()}` : "";
+  more.hidden = remainingJobs <= 0;
+  more.textContent = remainingJobs > 0 ? `Show ${moreCount} more of ${remainingJobs.toLocaleString()}` : "";
 
   $("q").value = filters.q;
   $("location-q").value = filters.locationText;
@@ -400,7 +473,9 @@ function removeChip(key, value) {
   else if (key === "datePosted") filters.datePosted = "any";
   else if (key === "roles") filters.roles.delete(value);
   else if (key === "locations") filters.locations.delete(value);
-  else if (key === "sectors") filters.sectors.delete(value);
+  else if (key === "sectors") {
+    [...filters.sectors].forEach((s) => { if (s.toLowerCase() === String(value).toLowerCase()) filters.sectors.delete(s); });
+  }
   else if (key === "companies") filters.companies.delete(value);
   else if (key === "stages") filters.stages.delete(value);
   else if (key === "seniority") filters.seniority.delete(value);
@@ -414,11 +489,43 @@ function setFiltersOpen(open) {
   document.body.style.overflow = open ? "hidden" : "";
 }
 
+function showView(id) {
+  ["jobs-board", "candidates", "coming-soon"].forEach((vid) => {
+    const el = $(vid);
+    if (el) el.hidden = vid !== id;
+  });
+  document.querySelectorAll(".ptt-tabs a").forEach((a) => {
+    a.classList.toggle("active", a.getAttribute("data-view") === (id === "jobs-board" ? "jobs" : id === "candidates" ? "candidates" : ""));
+  });
+  if (id === "jobs-board") document.querySelector('.ptt-tabs a[data-view="jobs"]')?.classList.add("active");
+  document.querySelector(".ptt-bar")?.classList.remove("open");
+  $("nav-toggle")?.setAttribute("aria-expanded", "false");
+  window.scrollTo(0, 0);
+}
+
 $("nav-toggle").addEventListener("click", () => {
-  const nav = $("site-nav");
-  const open = !nav.classList.contains("open");
-  nav.classList.toggle("open", open);
+  const bar = document.querySelector(".ptt-bar");
+  const open = !bar.classList.contains("open");
+  bar.classList.toggle("open", open);
   $("nav-toggle").setAttribute("aria-expanded", open ? "true" : "false");
+});
+
+document.querySelectorAll("[data-view]").forEach((el) => {
+  el.addEventListener("click", (e) => {
+    const view = el.getAttribute("data-view");
+    if (!view) return;
+    e.preventDefault();
+    if (view === "jobs") showView("jobs-board");
+    else if (view === "candidates") showView("candidates");
+  });
+});
+
+document.querySelectorAll("[data-coming-soon]").forEach((el) => {
+  el.addEventListener("click", (e) => {
+    e.preventDefault();
+    $("coming-soon-title").textContent = el.getAttribute("data-coming-soon") || "Coming soon";
+    showView("coming-soon");
+  });
 });
 
 $("hero-search").addEventListener("submit", (e) => {
@@ -431,6 +538,7 @@ $("hero-search").addEventListener("submit", (e) => {
 
 $("sort").addEventListener("change", () => {
   sortMode = $("sort").value;
+  expandedCompanies.clear();
   shown = PAGE;
   render();
 });
@@ -441,6 +549,14 @@ $("active-chips").addEventListener("click", (e) => {
   const btn = e.target.closest("[data-chip]");
   if (!btn) return;
   removeChip(btn.getAttribute("data-chip"), btn.getAttribute("data-value"));
+});
+
+$("jobs").addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-expand-company]");
+  if (!btn) return;
+  e.preventDefault();
+  expandedCompanies.add(btn.getAttribute("data-expand-company"));
+  render();
 });
 
 $("clear-overlay").addEventListener("click", clearFilters);
@@ -493,7 +609,8 @@ $("filter-groups").addEventListener("change", (e) => {
   } else if (group === "location") {
     input.checked ? filters.locations.add(input.value) : filters.locations.delete(input.value);
   } else if (group === "sectors") {
-    input.checked ? filters.sectors.add(input.value) : filters.sectors.delete(input.value);
+    if (input.checked) filters.sectors.add(input.value);
+    else [...filters.sectors].forEach((s) => { if (s.toLowerCase() === input.value.toLowerCase()) filters.sectors.delete(s); });
   } else if (group === "companies") {
     input.checked ? filters.companies.add(input.value) : filters.companies.delete(input.value);
   } else if (group === "stages") {
@@ -515,12 +632,22 @@ $("filter-groups").addEventListener("input", (e) => {
 });
 
 fetch("data/jobs.json").then((r) => r.json()).then((data) => {
-  jobs = data;
+  jobs = data.map((j) => ({ ...j, title: cleanTitle(j.title) }));
   const companyMap = new Map(jobs.map((j) => [j.company_slug, j.company]));
   companies = [...companyMap].map(([slug, name]) => ({ slug, name })).sort((a, b) => a.name.localeCompare(b.name));
   companyCount = companyMap.size;
   const counts = {};
-  jobs.forEach((j) => j.locations.forEach((l) => { counts[l] = (counts[l] || 0) + 1; }));
+  jobs.forEach((j) => jobLocations(j).forEach((l) => {
+    if (isRemote(l)) return;
+    counts[l] = (counts[l] || 0) + 1;
+  }));
   topLocations = Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b)).slice(0, 8);
   render();
+});
+
+window.addEventListener("hashchange", () => {
+  const hash = location.hash.replace("#", "");
+  if (hash === "candidates") showView("candidates");
+  else if (hash === "coming-soon") showView("coming-soon");
+  else showView("jobs-board");
 });

@@ -156,11 +156,13 @@ for c in snap["companies"]:
         feed = {"ats": ats, "tenant": tenant, "getro_jobs": n, **QUERIES.get(c["slug"], {})}
         if all((f["ats"], f["tenant"]) != (ats, tenant) for f in feeds):
             feeds.append(feed)
+    domain = c.get("domain")
     sources.append({
         "getro_id": c["id"],
         "name": c["name"],
         "slug": c["slug"],
-        "logo": c.get("logo_url"),
+        "domain": domain,
+        "logo": f"https://www.google.com/s2/favicons?domain={domain}&sz=128" if domain else c.get("logo_url"),
         "sectors": c.get("topics", []),
         "stage": c.get("stage"),
         "getro_jobs_search": len(jobs),
