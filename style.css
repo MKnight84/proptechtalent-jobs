@@ -8,7 +8,8 @@ button, select, input { font: inherit; }
   max-width: 1320px; margin: 0 auto; padding: 0 24px; min-height: 56px;
   display: flex; align-items: center; gap: 20px;
 }
-.ptt-brand { color: #fff; font-size: 16px; font-weight: 700; letter-spacing: -.01em; flex-shrink: 0; }
+.ptt-brand { color: #fff; font-size: 16px; font-weight: 700; letter-spacing: -.01em; flex-shrink: 0; display: inline-flex; align-items: center; gap: 10px; }
+.ptt-brand img { height: 28px; width: auto; display: block; }
 .ptt-tabs { display: flex; align-items: center; gap: 4px; flex: 1; }
 .ptt-tabs a {
   color: rgba(255,255,255,.72); font-size: 14px; font-weight: 500; min-height: 44px;
@@ -30,7 +31,7 @@ button, select, input { font: inherit; }
 
 .hero {
   position: relative; text-align: center; color: #fff; padding: 28px 16px 24px;
-  background: url("https://cdn.getro.com/collections/d207e954-2e9d-5101-b026-5d4f8d206198-1721454186") center / cover;
+  background: url("assets/hero.webp") center / cover;
 }
 .hero::before { content: ""; position: absolute; inset: 0; background: rgba(0, 0, 0, .55); }
 .hero-inner { position: relative; z-index: 1; max-width: 920px; margin: 0 auto; }

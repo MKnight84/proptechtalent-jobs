@@ -4,9 +4,10 @@ A static job board for the proptechtalent.org roster. `index.html`, `style.css` 
 
 ## Data
 
-- `scripts/sources.py` ran once against Getro to build `data/sources.json`: each company's name, logo, sectors, stage, Getro job count and the ATS feeds it posts to. Its Getro snapshot is `evidence/getro_jobs.json`. Nothing else calls Getro.
+Company list originally seeded from the old board. `data/sources.json` is the owned source of truth for each company's name, logo, sectors, stage, baseline job counts and ATS feeds.
+
 - `scripts/scrape.py` reads `data/sources.json`, calls each company's public ATS feed (Greenhouse, Ashby, Lever, Workday, Eightfold, Rippling, Gem, Workable, Breezy, BambooHR, Teamtailor, Personio, Freshteam, Comeet) and writes `data/jobs.json`. Python 3 standard library only. `python3 scripts/scrape.py <slug>...` runs a subset without touching `jobs.json`.
-- `scripts/counts.py` compares the last scrape against the Getro baseline and writes `evidence/counts.csv`.
+- `scripts/counts.py` compares the last scrape against the frozen baseline counts in `sources.json` and writes `evidence/counts.csv`.
 
 Companies whose jobs live only on LinkedIn, iCIMS, Paylocity, ADP or a custom careers page without structured data are listed as `other` in `sources.json` and are not scraped.
 
