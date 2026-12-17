@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>proptechtalent job board</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="ptt-bar">
+  <div class="ptt-inner">
+    <a class="ptt-brand" href="#jobs-board"><img src="assets/logo.png" alt="">proptechtalent</a>
+    <nav class="ptt-tabs" id="ptt-tabs" aria-label="Primary">
+      <a class="active" href="#jobs-board" data-view="jobs">Find a job</a>
+      <a href="#candidates" data-view="candidates">Find candidates</a>
+    </nav>
+    <div class="ptt-actions">
+      <button type="button" class="btn-outline" data-coming-soon="Upload your profile">Upload your profile</button>
+      <button type="button" class="btn-solid" data-coming-soon="Post a job">Post a job</button>
+    </div>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="ptt-tabs" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="view" id="jobs-board">
+  <section class="hero">
+    <div class="hero-inner">
+      <h1>Careers to Innovate in Real Estate</h1>
+      <p class="hero-tagline">Innovating the largest industry on Earth</p>
+      <form class="hero-search" id="hero-search" role="search">
+        <input id="q" type="search" placeholder="Job title, company or keyword" autocomplete="off" aria-label="Keyword">
+        <input id="location-q" type="search" placeholder="City, state or remote" autocomplete="off" aria-label="Location">
+        <button type="submit" class="hero-search-btn">Search</button>
+      </form>
+      <p class="hero-stats" id="hero-stats">– jobs · – companies</p>
+    </div>
+  </section>
+  <main class="board">
+    <div class="board-layout">
+      <section class="board-main">
+        <div class="results-bar">
+          <div class="results-meta">
+            <span id="showing">0 jobs</span>
+            <label class="sort-label"> · sort:
+              <span class="sort-wrap">
+                <select id="sort" aria-label="Sort jobs">
+                  <option value="newest">newest</option>
+                  <option value="company">company a-z</option>
+                </select>
+              </span>
+            </label>
+          </div>
+          <button type="button" class="filters-open" id="filters-open">Filters</button>
+        </div>
+        <div class="active-chips" id="active-chips" hidden></div>
+        <ul id="jobs" class="jobs"></ul>
+        <button type="button" id="more" class="more" hidden>Show 20 more</button>
+      </section>
+      <aside class="filters" id="filters" aria-label="Filters">
+        <div class="filters-sheet">
+          <div class="filters-header">
+            <button type="button" class="clear-filters" id="clear-overlay">Clear all</button>
+            <h2>Filters</h2>
+            <button type="button" class="filters-close" id="filters-close" aria-label="Close filters">×</button>
+          </div>
+          <div id="filter-groups"></div>
+        </div>
+        <button type="button" class="filters-apply" id="filters-apply">Show 0 jobs</button>
+      </aside>
+    </div>
+  </main>
+</section>
+
+<section class="view placeholder-view" id="candidates" hidden>
+  <div class="placeholder-card">
+    <h1>Find candidates</h1>
+    <p>Coming soon.</p>
+    <a class="btn-solid" href="#jobs-board" data-view="jobs">Back to Find a job</a>
+  </div>
+</section>
+
+<section class="view placeholder-view" id="coming-soon" hidden>
+  <div class="placeholder-card">
+    <h1 id="coming-soon-title">Coming soon</h1>
+    <p>This feature isn’t available yet.</p>
+    <a class="btn-solid" href="#jobs-board" data-view="jobs">Back to Find a job</a>
+  </div>
+</section>
+
+<div class="filters-backdrop" id="filters-backdrop" hidden></div>
+<script src="clean.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
