@@ -25,35 +25,44 @@
   </div>
 </header>
 <section class="hero">
-  <h1>Careers to Innovate in Real Estate</h1>
-  <p>Innovating the largest industry on Earth</p>
-  <div class="stats">
-    <div><strong id="company-count">–</strong><span>Companies</span></div>
-    <div><strong id="job-count">–</strong><span>Jobs</span></div>
+  <div class="hero-inner">
+    <h1>Careers to Innovate in Real Estate</h1>
+    <p class="hero-tagline">Innovating the largest industry on Earth</p>
+    <form class="hero-search" id="hero-search" role="search">
+      <input id="q" type="search" placeholder="Job title, company or keyword" autocomplete="off" aria-label="Keyword">
+      <input id="location-q" type="search" placeholder="City, state or remote" autocomplete="off" aria-label="Location">
+      <button type="submit" class="hero-search-btn">Search</button>
+    </form>
+    <p class="hero-stats" id="hero-stats">– jobs · – companies</p>
   </div>
 </section>
 <main class="board">
   <div class="board-layout">
     <section class="board-main">
-      <input id="q" class="search" type="search" placeholder="Job title, company or keyword" autocomplete="off">
       <div class="results-bar">
-        <p class="showing" id="showing">Showing 0 jobs</p>
-        <div class="results-actions">
-          <button type="button" class="clear-filters" id="clear-top" hidden>Clear filters</button>
-          <button type="button" class="filters-open" id="filters-open">Filters</button>
+        <div class="results-meta">
+          <span id="showing">0 jobs</span>
+          <label class="sort-label"> · sort:
+            <select id="sort" aria-label="Sort jobs">
+              <option value="newest">newest</option>
+              <option value="company">company a-z</option>
+            </select>
+          </label>
         </div>
+        <button type="button" class="filters-open" id="filters-open">Filters</button>
       </div>
+      <div class="active-chips" id="active-chips" hidden></div>
       <ul id="jobs" class="jobs"></ul>
-      <button type="button" id="more" class="more" hidden>Load more</button>
+      <button type="button" id="more" class="more" hidden>Show 20 more</button>
     </section>
     <aside class="filters" id="filters" aria-label="Filters">
       <div class="filters-sheet">
         <div class="filters-header">
+          <button type="button" class="clear-filters" id="clear-overlay">Clear all</button>
           <h2>Filters</h2>
           <button type="button" class="filters-close" id="filters-close" aria-label="Close filters">×</button>
         </div>
         <div id="filter-groups"></div>
-        <button type="button" class="clear-filters clear-bottom" id="clear-bottom">Clear filters</button>
       </div>
       <button type="button" class="filters-apply" id="filters-apply">Show 0 jobs</button>
     </aside>
