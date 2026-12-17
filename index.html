@@ -10,15 +10,18 @@
 </head>
 <body>
 <header class="site-header">
-  <div class="wrap">
-    <a href="https://www.innovatere.org"><img src="https://cdn-customers.getro.com/innovatere/images/logo.png" alt="Foundation for Innovation in Real Estate" height="46"></a>
-    <nav>
+  <div class="header-inner">
+    <a class="logo" href="https://www.innovatere.org"><img src="https://cdn-customers.getro.com/innovatere/images/logo.png" alt="Foundation for Innovation in Real Estate" height="46"></a>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
       <a href="https://www.innovatere.org/">Home</a>
       <a href="https://www.innovatere.org/about/">About</a>
       <a href="https://www.innovatere.org/donations/">Donate</a>
       <a href="https://www.innovatere.org/">Programs</a>
       <a href="https://www.innovatere.org/contact/">Contact</a>
     </nav>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </header>
 <section class="hero">
@@ -29,25 +32,34 @@
     <div><strong id="job-count">–</strong><span>Jobs</span></div>
   </div>
 </section>
-<main class="wrap board">
-  <div class="tabs"><a class="active" href="./">Search jobs</a></div>
-  <div class="filters">
-    <div class="row">
-      <input id="q" type="search" placeholder="Job title, company or keyword">
-      <select id="workplace"><option value="">On-site &amp; Remote</option><option value="remote">Remote</option><option value="onsite">On-site</option></select>
-      <input id="location" list="locations" placeholder="Location"><datalist id="locations"></datalist>
-    </div>
-    <div class="row pills">
-      <select id="role"><option value="">Job function</option></select>
-      <select id="seniority"><option value="">Seniority</option></select>
-      <select id="company"><option value="">Company</option></select>
-      <select id="sector"><option value="">Property Type</option></select>
-    </div>
+<main class="board">
+  <div class="board-layout">
+    <section class="board-main">
+      <input id="q" class="search" type="search" placeholder="Job title, company or keyword" autocomplete="off">
+      <div class="results-bar">
+        <p class="showing" id="showing">Showing 0 jobs</p>
+        <div class="results-actions">
+          <button type="button" class="clear-filters" id="clear-top" hidden>Clear filters</button>
+          <button type="button" class="filters-open" id="filters-open">Filters</button>
+        </div>
+      </div>
+      <ul id="jobs" class="jobs"></ul>
+      <button type="button" id="more" class="more" hidden>Load more</button>
+    </section>
+    <aside class="filters" id="filters" aria-label="Filters">
+      <div class="filters-sheet">
+        <div class="filters-header">
+          <h2>Filters</h2>
+          <button type="button" class="filters-close" id="filters-close" aria-label="Close filters">×</button>
+        </div>
+        <div id="filter-groups"></div>
+        <button type="button" class="clear-filters clear-bottom" id="clear-bottom">Clear filters</button>
+      </div>
+      <button type="button" class="filters-apply" id="filters-apply">Show 0 jobs</button>
+    </aside>
   </div>
-  <p class="showing" id="showing"></p>
-  <ul id="jobs" class="jobs"></ul>
-  <button id="more" class="more" hidden>Load more</button>
 </main>
+<div class="filters-backdrop" id="filters-backdrop" hidden></div>
 <script src="app.js"></script>
 </body>
 </html>
