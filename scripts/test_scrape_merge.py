@@ -34,6 +34,36 @@ class ScrapeMergeTest(unittest.TestCase):
         self.assertEqual(by_id["gh-3"]["first_seen"], "2026-12-17")
         self.assertEqual(by_id["gh-3"]["last_seen"], "2026-12-17")
 
+    def test_seed_first_seen_from_posted_when_missing(self):
+        prior = scrape.prior_index([
+            {
+                "id": "gh-legacy", "company_slug": "acme", "title": "Legacy", "locations": ["NYC"],
+                "posted": "2026-06-01", "last_seen": "2026-06-15",
+            },
+        ])
+        pulled = [
+            {
+                "id": "gh-legacy", "company_slug": "acme", "title": "Legacy", "locations": ["NYC"],
+                "posted": "2026-06-01",
+            },
+            {
+                "id": "gh-dated", "company_slug": "acme", "title": "Dated", "locations": ["SF"],
+                "posted": "2026-11-01",
+            },
+            {
+                "id": "gh-undated", "company_slug": "acme", "title": "No date", "locations": ["LA"],
+                "posted": None,
+            },
+        ]
+        stamped = scrape.stamp_pulled(pulled, prior, today="2026-12-17")
+        by_id = {j["id"]: j for j in stamped}
+        self.assertEqual(by_id["gh-legacy"]["first_seen"], "2026-06-01")
+        self.assertEqual(by_id["gh-legacy"]["last_seen"], "2026-12-17")
+        self.assertEqual(by_id["gh-dated"]["first_seen"], "2026-11-01")
+        self.assertEqual(by_id["gh-dated"]["last_seen"], "2026-12-17")
+        self.assertEqual(by_id["gh-undated"]["first_seen"], "2026-12-17")
+        self.assertEqual(by_id["gh-undated"]["last_seen"], "2026-12-17")
+
     def test_failed_feed_carries_forward_same_ats(self):
         previous = [
             {

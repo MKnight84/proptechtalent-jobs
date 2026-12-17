@@ -272,7 +272,10 @@ def stamp_pulled(jobs, prior, today=None):
     today = today or TODAY.isoformat()
     for j in jobs:
         prev = prior.get((j["company_slug"], j["id"]))
-        j["first_seen"] = prev["first_seen"] if prev and prev.get("first_seen") else today
+        if prev and prev.get("first_seen"):
+            j["first_seen"] = prev["first_seen"]
+        else:
+            j["first_seen"] = j.get("posted") or today
         j["last_seen"] = today
     return jobs
 
