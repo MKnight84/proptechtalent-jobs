@@ -60,8 +60,8 @@ const collapsed = {
   location: true,
   sectors: true,
   companies: true,
-  stages: false,
-  datePosted: false,
+  stages: true,
+  datePosted: true,
   seniority: true,
 };
 const filters = {
@@ -97,14 +97,33 @@ function posted(iso) {
 
 function jobLocations(j) {
   const list = cleanLocations(j.locations);
-  if (j.remote && !list.some((l) => isRemote(l))) list.push("Remote");
-  return list;
+  const hasRemoteWord = list.some((l) => /\bremote\b/i.test(l));
+  if (j.remote && !hasRemoteWord) list.push("Remote");
+  // Drop bare "Remote" when another location already includes Remote (e.g. "US Remote").
+  return list.filter((l, i, arr) => {
+    if (!isRemote(l)) return true;
+    return !arr.some((other, idx) => idx !== i && /\bremote\b/i.test(other) && !isRemote(other));
+  });
 }
 
 function locationLabel(list) {
   if (!list.length) return "";
-  if (list.length <= 2) return list.join("; ");
-  return list.slice(0, 2).join("; ") + " +" + (list.length - 2);
+  if (list.length <= 2) return list.join(" · ");
+  return list.slice(0, 2).join(" · ") + " +" + (list.length - 2);
+}
+
+function dedupeJobs(list) {
+  const seen = new Set();
+  const out = [];
+  for (const j of list) {
+    const title = cleanTitle(j.title).toLowerCase();
+    const locs = jobLocations(j).map((l) => l.toLowerCase()).join("\0");
+    const key = (j.company_slug || j.company || "") + "\0" + title + "\0" + locs;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(j);
+  }
+  return out;
 }
 
 function jobSectors(j) {
@@ -253,8 +272,9 @@ function isNewJob(j) {
 }
 
 function optionRow(type, value, label, count, checked) {
-  return `<label class="filter-option">
-    <input type="${type}" name="${escape(type === "radio" ? "datePosted" : value)}" value="${escape(value)}" ${checked ? "checked" : ""}>
+  const empty = count === 0 && !checked;
+  return `<label class="filter-option${empty ? " is-empty" : ""}">
+    <input type="${type}" name="${escape(type === "radio" ? "datePosted" : value)}" value="${escape(value)}" ${checked ? "checked" : ""} ${empty ? "disabled" : ""}>
     <span>${escape(label)} <span class="count">(${count.toLocaleString()})</span></span>
   </label>`;
 }
@@ -384,17 +404,18 @@ window.logoFallback = (img) => {
   img.replaceWith(el);
 };
 
-function card(j, showNew) {
+function cardInner(j, showNew) {
   const locs = jobLocations(j);
   const locText = locationLabel(locs);
   const tags = [labelStage(j.stage), ...jobSectors(j), SENIORITY[j.seniority]].filter(Boolean).slice(0, 3);
   const initials = escape(companyInitials(j.company));
   const title = cleanTitle(j.title);
-  const meta = [j.company, locText || null, j.posted ? posted(j.posted) : null, j.comp ? pay(j.comp) : null].filter(Boolean);
+  const primary = [j.company, locText || null, j.comp ? pay(j.comp) : null].filter(Boolean);
+  const age = j.posted ? posted(j.posted) : "";
   const logo = j.logo
     ? `<img class="job-logo" src="${escape(j.logo)}" alt="" loading="lazy" data-initial="${initials}" data-domain="${escape(j.domain || "")}" data-fallback="favicon" onerror="logoFallback(this)">`
     : `<div class="job-logo fallback">${initials}</div>`;
-  return `<li>
+  return `
   <a class="job" href="${escape(j.url)}" target="_blank" rel="noopener">
     ${logo}
     <div class="job-body">
@@ -402,15 +423,47 @@ function card(j, showNew) {
         <h3 class="job-title">${escape(title)}</h3>
         ${showNew && isNewJob(j) ? `<span class="badge-new">New</span>` : ""}
       </div>
-      <div class="job-meta">${meta.map((m) => `<span>${escape(m)}</span>`).join("")}</div>
+      <div class="job-meta">
+        <span class="job-meta-primary">${primary.map((m) => `<span>${escape(m)}</span>`).join("")}</span>
+        ${age ? `<span class="job-posted">${escape(age)}</span>` : ""}
+      </div>
       ${tags.length ? `<div class="tags">${tags.map((t) => `<span>${escape(t)}</span>`).join("")}</div>` : ""}
     </div>
-  </a>
-</li>`;
+    <span class="job-view" aria-hidden="true">View ↗</span>
+  </a>`;
+}
+
+function card(j, showNew) {
+  return `<li>${cardInner(j, showNew)}</li>`;
+}
+
+function moreButton(item) {
+  return `<button type="button" class="company-more" data-expand-company="${escape(item.slug)}">+${item.count} more at ${escape(item.company)}</button>`;
 }
 
 function moreRow(item) {
-  return `<li><button type="button" class="company-more" data-expand-company="${escape(item.slug)}">+${item.count} more at ${escape(item.company)}</button></li>`;
+  return `<li>${moreButton(item)}</li>`;
+}
+
+function jobGroup(job, more, showNew) {
+  return `<li class="job-group">${cardInner(job, showNew)}${moreButton(more)}</li>`;
+}
+
+function renderJobItems(visible, showNew) {
+  const html = [];
+  for (let i = 0; i < visible.length; i++) {
+    const item = visible[i];
+    const next = visible[i + 1];
+    if (item.type === "job" && next?.type === "more" && next.slug === item.job.company_slug) {
+      html.push(jobGroup(item.job, next, showNew));
+      i += 1;
+    } else if (item.type === "job") {
+      html.push(card(item.job, showNew));
+    } else if (item.type === "more") {
+      html.push(moreRow(item));
+    }
+  }
+  return html.join("");
 }
 
 function render() {
@@ -447,7 +500,7 @@ function render() {
   chips.hidden = !chipsHtml;
   chips.innerHTML = chipsHtml;
 
-  $("jobs").innerHTML = visible.map((item) => (item.type === "job" ? card(item.job, showNew) : moreRow(item))).join("");
+  $("jobs").innerHTML = renderJobItems(visible, showNew);
   const more = $("more");
   more.hidden = remainingJobs <= 0;
   more.textContent = remainingJobs > 0 ? `Show ${moreCount} more of ${remainingJobs.toLocaleString()}` : "";
@@ -502,10 +555,10 @@ function showView(id) {
     const el = $(vid);
     if (el) el.hidden = vid !== id;
   });
-  document.querySelectorAll(".ptt-tabs a").forEach((a) => {
-    a.classList.toggle("active", a.getAttribute("data-view") === (id === "jobs-board" ? "jobs" : id === "candidates" ? "candidates" : ""));
+  const activeView = id === "jobs-board" ? "jobs" : id === "candidates" ? "candidates" : "";
+  document.querySelectorAll(".ptt-tabs a, .ptt-mobile-tabs a").forEach((a) => {
+    a.classList.toggle("active", a.getAttribute("data-view") === activeView);
   });
-  if (id === "jobs-board") document.querySelector('.ptt-tabs a[data-view="jobs"]')?.classList.add("active");
   document.querySelector(".ptt-bar")?.classList.remove("open");
   $("nav-toggle")?.setAttribute("aria-expanded", "false");
   window.scrollTo(0, 0);
@@ -640,7 +693,7 @@ $("filter-groups").addEventListener("input", (e) => {
 });
 
 fetch("data/jobs.json").then((r) => r.json()).then((data) => {
-  jobs = data.map((j) => ({ ...j, title: cleanTitle(j.title) }));
+  jobs = dedupeJobs(data.map((j) => ({ ...j, title: cleanTitle(j.title) })));
   const companyMap = new Map(jobs.map((j) => [j.company_slug, j.company]));
   companies = [...companyMap].map(([slug, name]) => ({ slug, name })).sort((a, b) => a.name.localeCompare(b.name));
   companyCount = companyMap.size;
