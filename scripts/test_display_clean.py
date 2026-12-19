@@ -6,7 +6,14 @@ import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from display_clean import clean_location, clean_title, normalize_sector  # noqa: E402
+from display_clean import (  # noqa: E402
+    canonicalize_metro,
+    clean_location,
+    clean_title,
+    normalize_sector,
+    sector_matches,
+    sector_parent,
+)
 
 
 class DisplayCleanTest(unittest.TestCase):
@@ -30,7 +37,7 @@ class DisplayCleanTest(unittest.TestCase):
             "Remote": "Remote",
             "Remote-USA": "Remote",
             "USA": "United States",
-            "New York City": "New York City",
+            "New York City": "New York, United States",
             "Columbia, MO (Headquarters)": "Columbia, United States",
         }
         for raw, expected in cases.items():
@@ -57,6 +64,20 @@ class DisplayCleanTest(unittest.TestCase):
         self.assertEqual(normalize_sector("CRE Technology"), "CRE Technology")
         self.assertEqual(normalize_sector("construction (hardware)"), "Construction (Hardware)")
 
+    def test_metro_canonicalization(self):
+        self.assertEqual(canonicalize_metro("New York City"), "New York, United States")
+        self.assertEqual(canonicalize_metro("New York, NY"), "New York, United States")
+        self.assertEqual(clean_location("New York City"), "New York, United States")
+        self.assertEqual(clean_location("New York, United States"), "New York, United States")
+
+    def test_sector_rollup(self):
+        self.assertEqual(sector_parent("Residential Technology"), "Residential")
+        self.assertEqual(sector_parent("Apartment"), "Residential")
+        self.assertTrue(sector_matches(["Residential Technology"], "Residential"))
+        self.assertTrue(sector_matches(["Apartment"], "Residential"))
+        self.assertFalse(sector_matches(["Industrial"], "Residential"))
+
 
 if __name__ == "__main__":
     unittest.main()
+
