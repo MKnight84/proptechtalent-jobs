@@ -8,8 +8,14 @@ button, select, input { font: inherit; }
   max-width: 1320px; margin: 0 auto; padding: 0 24px; min-height: 56px;
   display: flex; align-items: center; gap: 20px;
 }
-.ptt-brand { color: #fff; font-size: 16px; font-weight: 700; letter-spacing: -.01em; flex-shrink: 0; display: inline-flex; align-items: center; gap: 10px; }
-.ptt-brand img { height: 28px; width: auto; display: block; }
+.ptt-brand {
+  color: #fff; flex-shrink: 0; display: inline-flex; align-items: center;
+  line-height: 0;
+}
+.ptt-brand img {
+  height: 36px; width: auto; display: block;
+  image-rendering: -webkit-optimize-contrast;
+}
 .ptt-tabs { display: flex; align-items: center; gap: 4px; flex: 1; }
 .ptt-tabs a {
   color: rgba(255,255,255,.72); font-size: 14px; font-weight: 500; min-height: 44px;
@@ -52,7 +58,17 @@ button, select, input { font: inherit; }
   background: #c8102e; color: #fff; font-size: 15px; font-weight: 500; cursor: pointer;
 }
 .hero-search-btn:hover { background: #a50d25; }
-.hero-stats { margin: 12px 0 0; font-size: 16px; color: rgba(255, 255, 255, .8); font-weight: 400; letter-spacing: .01em; }
+.hero-stats {
+  margin: 0 0 20px; display: flex; justify-content: center; align-items: baseline;
+  gap: 40px; color: #fff;
+}
+.hero-stat { display: inline-flex; align-items: baseline; gap: 8px; }
+.hero-stat strong {
+  font-size: 40px; font-weight: 700; letter-spacing: -.02em; line-height: 1; color: #fff;
+}
+.hero-stat-label {
+  font-size: 15px; font-weight: 500; color: rgba(255, 255, 255, .82); letter-spacing: .02em;
+}
 
 .board { max-width: 1320px; margin: 0 auto; padding: 20px 24px 64px; }
 .board-layout { display: grid; grid-template-columns: minmax(0, 1fr) 336px; gap: 48px; align-items: start; }
@@ -228,6 +244,9 @@ button, select, input { font: inherit; }
   .ptt-actions .btn-solid { border-radius: 8px; margin-top: 8px; justify-content: center; }
   .hero { padding: 22px 16px 20px; }
   .hero h1 { font-size: 24px; }
+  .hero-stats { gap: 28px; margin-bottom: 16px; }
+  .hero-stat strong { font-size: 32px; }
+  .hero-stat-label { font-size: 13px; }
   .hero-search { grid-template-columns: 1fr; }
   .hero-search-btn { width: 100%; }
   .job-title-row { flex-wrap: nowrap; }

@@ -434,7 +434,8 @@ function render() {
 
   $("showing").textContent = total.toLocaleString() + " jobs";
   $("filters-apply").textContent = "Show " + total.toLocaleString() + " jobs";
-  $("hero-stats").textContent = jobs.length.toLocaleString() + " jobs · " + companyCount.toLocaleString() + " companies";
+  $("hero-job-count").textContent = jobs.length.toLocaleString();
+  $("hero-company-count").textContent = companyCount.toLocaleString();
 
   const count = activeFilterCount();
   const filtersOpen = $("filters-open");
