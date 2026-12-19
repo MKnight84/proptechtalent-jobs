@@ -53,6 +53,92 @@
     return String(codeOrName || "").trim();
   }
 
+  const METRO_CANON = {
+    "new york": "New York, United States",
+    "new york city": "New York, United States",
+    "new york city, ny": "New York, United States",
+    "new york city, new york": "New York, United States",
+    "new york, ny": "New York, United States",
+    "new york, new york": "New York, United States",
+    "new york, new york, united states": "New York, United States",
+    "new york, new york, united states of america": "New York, United States",
+    "new york, united states": "New York, United States",
+    "nyc": "New York, United States",
+    "nyc headquarters": "New York, United States",
+    "new york city hq": "New York, United States",
+    "san francisco": "San Francisco, United States",
+    "san francisco, ca": "San Francisco, United States",
+    "san francisco, california": "San Francisco, United States",
+    "san francisco, california, united states": "San Francisco, United States",
+    "sf": "San Francisco, United States",
+    "los angeles": "Los Angeles, United States",
+    "los angeles, ca": "Los Angeles, United States",
+    "los angeles, california, united states": "Los Angeles, United States",
+    "chicago": "Chicago, United States",
+    "chicago, il": "Chicago, United States",
+    "chicago, illinois, united states": "Chicago, United States",
+    "austin": "Austin, United States",
+    "austin, tx": "Austin, United States",
+    "austin, texas, united states": "Austin, United States",
+    "boston": "Boston, United States",
+    "boston, ma": "Boston, United States",
+    "boston, massachusetts, united states": "Boston, United States",
+    "seattle": "Seattle, United States",
+    "seattle, wa": "Seattle, United States",
+    "seattle, washington, united states": "Seattle, United States",
+    "denver": "Denver, United States",
+    "denver, co": "Denver, United States",
+    "london": "London, United Kingdom",
+    "london, uk": "London, United Kingdom",
+    "london, united kingdom": "London, United Kingdom",
+    "toronto": "Toronto, Canada",
+    "toronto, on": "Toronto, Canada",
+    "toronto, ontario, canada": "Toronto, Canada",
+  };
+
+  // Flat tags stay on the job; parents roll up subtypes for filtering.
+  const SECTOR_PARENT = {
+    "residential technology": "Residential",
+    "apartment": "Residential",
+    "construction (hardware)": "Construction Technology",
+    "construction (software)": "Construction Technology",
+    "cre technology": "CRE Technology",
+    "office": "Office",
+    "hotel": "Hospitality",
+    "industrial": "Industrial",
+    "retail": "Retail",
+  };
+
+  function canonicalizeMetro(label) {
+    const key = String(label || "").trim().toLowerCase().replace(/\s+/g, " ");
+    if (!key) return "";
+    if (METRO_CANON[key]) return METRO_CANON[key];
+    // Strip trailing HQ / hybrid notes for another pass.
+    const stripped = key.replace(/\s*\(.*?\)\s*/g, "").replace(/\s+hq$/i, "").trim();
+    if (METRO_CANON[stripped]) return METRO_CANON[stripped];
+    return label;
+  }
+
+  function sectorParent(label) {
+    const n = normalizeSector(label);
+    if (!n) return "";
+    return SECTOR_PARENT[n.toLowerCase()] || "";
+  }
+
+  function sectorMatches(jobSectorLabels, filterLabel) {
+    const want = normalizeSector(filterLabel).toLowerCase();
+    if (!want) return false;
+    for (const raw of jobSectorLabels || []) {
+      const n = normalizeSector(raw);
+      if (!n) continue;
+      const key = n.toLowerCase();
+      if (key === want) return true;
+      if (sectorParent(n).toLowerCase() === want) return true;
+      if (key.startsWith(want + " ")) return true;
+    }
+    return false;
+  }
+
   function cleanLocation(raw) {
     const text = String(raw || "").trim();
     if (!text) return "";
@@ -75,8 +161,8 @@
           if (looksLikeCity(parts[i])) { city = parts[i].replace(/\s*\(.*?\)\s*/g, "").trim(); break; }
         }
       }
-      if (city && country) return city + ", " + country;
-      if (city) return city;
+      if (city && country) return canonicalizeMetro(city + ", " + country);
+      if (city) return canonicalizeMetro(city);
       if (country) return country;
       return parts.filter((p) => !looksLikeStreet(p)).slice(0, 2).join(", ") || text;
     }
@@ -96,9 +182,9 @@
       if (bits.length >= 3 && US_STATES[bits[1].toUpperCase()]) country = "United States";
       else if (US_STATES[country.toUpperCase()]) country = "United States";
       else country = countryName(country);
-      if (looksLikeCity(city)) return city + ", " + country;
+      if (looksLikeCity(city)) return canonicalizeMetro(city + ", " + country);
     }
-    return cleaned;
+    return canonicalizeMetro(cleaned);
   }
 
   function cleanLocations(list) {
@@ -123,5 +209,8 @@
       .replace(/\b(Cre|Iot|Hvac|Ui|Ux|Ai|Ml)\b/gi, (w) => w.toUpperCase());
   }
 
-  root.DisplayClean = { cleanTitle, cleanLocation, cleanLocations, normalizeSector, isRemote };
+  root.DisplayClean = {
+    cleanTitle, cleanLocation, cleanLocations, normalizeSector, isRemote,
+    canonicalizeMetro, sectorParent, sectorMatches, METRO_CANON, SECTOR_PARENT,
+  };
 })(typeof window !== "undefined" ? window : globalThis);

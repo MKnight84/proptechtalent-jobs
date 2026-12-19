@@ -1,7 +1,7 @@
 const PAGE = 20;
 const PREVIEW = 8;
 const ROLE_PREVIEW = 6;
-const { cleanTitle, cleanLocations, normalizeSector, isRemote } = DisplayClean;
+const { cleanTitle, cleanLocations, normalizeSector, isRemote, sectorMatches } = DisplayClean;
 const SENIORITY = {
   internship: "Internship",
   entry_level: "Entry Level",
@@ -34,6 +34,7 @@ const DATE_OPTIONS = [
   ["7", "Past 7 days"],
   ["30", "Past 30 days"],
 ];
+const VIEW_IDS = { jobs: "jobs-board", candidates: "candidates", "coming-soon": "coming-soon" };
 
 const $ = (id) => document.getElementById(id);
 const escape = (s) => String(s).replace(/[&<>"']/g, (c) => "&#" + c.charCodeAt(0) + ";");
@@ -50,9 +51,12 @@ const hoursAgo = (iso) => (Date.now() - Date.parse(iso)) / 36e5;
 
 let jobs = [];
 let shown = PAGE;
-let topLocations = [];
+let allLocations = [];
 let companies = [];
 let companyCount = 0;
+let currentView = "jobs";
+let syncingUrl = false;
+let comingSoonTitle = "Coming soon";
 const expanded = { roles: false, locations: false, sectors: false, companies: false, stages: false, seniority: false };
 const collapsed = {
   roles: false,
@@ -69,6 +73,7 @@ const filters = {
   roles: new Set(),
   workplace: "any",
   locationText: "",
+  locationFind: "",
   locations: new Set(),
   sectors: new Set(),
   companies: new Set(),
@@ -99,7 +104,6 @@ function jobLocations(j) {
   const list = cleanLocations(j.locations);
   const hasRemoteWord = list.some((l) => /\bremote\b/i.test(l));
   if (j.remote && !hasRemoteWord) list.push("Remote");
-  // Drop bare "Remote" when another location already includes Remote (e.g. "US Remote").
   return list.filter((l, i, arr) => {
     if (!isRemote(l)) return true;
     return !arr.some((other, idx) => idx !== i && /\bremote\b/i.test(other) && !isRemote(other));
@@ -174,7 +178,11 @@ function groupHasFilters(group) {
 function clearGroup(group) {
   if (group === "roles") filters.roles.clear();
   else if (group === "workplace") filters.workplace = "any";
-  else if (group === "location") filters.locations.clear();
+  else if (group === "location") {
+    filters.locations.clear();
+    filters.locationText = "";
+    filters.locationFind = "";
+  }
   else if (group === "sectors") filters.sectors.clear();
   else if (group === "companies") filters.companies.clear();
   else if (group === "stages") filters.stages.clear();
@@ -208,8 +216,8 @@ function matchExcept(j, skip) {
   }
 
   if (skip !== "sectors" && filters.sectors.size) {
-    const sectors = jobSectors(j).map((s) => s.toLowerCase());
-    if (![...filters.sectors].some((s) => sectors.includes(s.toLowerCase()))) return false;
+    const sectors = jobSectors(j);
+    if (![...filters.sectors].some((s) => sectorMatches(sectors, s))) return false;
   }
   if (skip !== "companies" && filters.companies.size && !filters.companies.has(j.company_slug)) return false;
   if (skip !== "stages" && filters.stages.size && !filters.stages.has(j.stage)) return false;
@@ -245,6 +253,14 @@ function sortHits(hits) {
   return list;
 }
 
+function shouldUnfoldCompany(hits, slug) {
+  if (expandedCompanies.has(slug)) return true;
+  if (filters.companies.size === 1 && filters.companies.has(slug)) return true;
+  const unique = new Set(hits.map((j) => j.company_slug));
+  if (unique.size === 1 && unique.has(slug) && filtersActive()) return true;
+  return false;
+}
+
 function foldNewest(hits) {
   if (sortMode !== "newest") return hits.map((j) => ({ type: "job", job: j }));
   const out = [];
@@ -254,7 +270,7 @@ function foldNewest(hits) {
     let end = i;
     while (end < hits.length && hits[end].company_slug === slug) end += 1;
     const run = hits.slice(i, end);
-    if (run.length <= 2 || expandedCompanies.has(slug)) {
+    if (run.length <= 2 || shouldUnfoldCompany(hits, slug)) {
       run.forEach((j) => out.push({ type: "job", job: j }));
     } else {
       out.push({ type: "job", job: run[0] });
@@ -299,6 +315,64 @@ function groupShell(key, title, body) {
   </div>`;
 }
 
+function setCsv(params, key, set) {
+  if (set.size) params.set(key, [...set].join(","));
+}
+
+function stateToParams() {
+  const params = new URLSearchParams();
+  if (currentView && currentView !== "jobs") params.set("view", currentView);
+  if (filters.q.trim()) params.set("q", filters.q.trim());
+  if (filters.locationText.trim()) params.set("loc", filters.locationText.trim());
+  if (filters.workplace !== "any") params.set("workplace", filters.workplace);
+  setCsv(params, "roles", filters.roles);
+  setCsv(params, "locations", filters.locations);
+  setCsv(params, "sectors", filters.sectors);
+  setCsv(params, "companies", filters.companies);
+  setCsv(params, "stages", filters.stages);
+  setCsv(params, "seniority", filters.seniority);
+  if (filters.datePosted !== "any") params.set("date", filters.datePosted);
+  if (sortMode !== "newest") params.set("sort", sortMode);
+  return params;
+}
+
+function writeUrl(replace) {
+  if (syncingUrl) return;
+  const params = stateToParams();
+  const qs = params.toString();
+  const url = qs ? `${location.pathname}?${qs}` : location.pathname;
+  const method = replace ? "replaceState" : "pushState";
+  history[method]({ view: currentView }, "", url);
+}
+
+function parseCsv(params, key) {
+  const raw = params.get(key);
+  if (!raw) return [];
+  return raw.split(",").map((s) => s.trim()).filter(Boolean);
+}
+
+function applyParams(params) {
+  filters.q = params.get("q") || "";
+  filters.locationText = params.get("loc") || "";
+  filters.workplace = params.get("workplace") || "any";
+  if (!["any", "remote", "onsite"].includes(filters.workplace)) filters.workplace = "any";
+  filters.roles = new Set(parseCsv(params, "roles"));
+  filters.locations = new Set(parseCsv(params, "locations"));
+  filters.sectors = new Set(parseCsv(params, "sectors"));
+  filters.companies = new Set(parseCsv(params, "companies"));
+  filters.stages = new Set(parseCsv(params, "stages"));
+  filters.seniority = new Set(parseCsv(params, "seniority"));
+  filters.datePosted = params.get("date") || "any";
+  sortMode = params.get("sort") === "company" ? "company" : "newest";
+  const view = params.get("view") || "jobs";
+  currentView = VIEW_IDS[view] ? view : "jobs";
+  if (currentView === "coming-soon") comingSoonTitle = params.get("soon") || "Coming soon";
+}
+
+function readUrlIntoState() {
+  applyParams(new URLSearchParams(location.search));
+}
+
 function renderFilters() {
   const roleValues = [...new Set(jobs.flatMap((j) => j.roles))];
   const roleCounts = Object.fromEntries(roleValues.map((r) => [r, countFor((j) => j.roles.includes(r), "roles")]));
@@ -310,6 +384,10 @@ function renderFilters() {
     const key = s.toLowerCase();
     if (!sectorMap.has(key)) sectorMap.set(key, s);
   }));
+  // Ensure parent roll-up labels appear as filter options even if flat-only subtypes exist.
+  ["Residential", "Construction Technology", "CRE Technology", "Office", "Hospitality", "Industrial", "Retail"].forEach((p) => {
+    if (!sectorMap.has(p.toLowerCase())) sectorMap.set(p.toLowerCase(), p);
+  });
   const sectorValues = [...sectorMap.values()].sort((a, b) => a.localeCompare(b));
   const stageValues = [...new Set(jobs.map((j) => j.stage).filter(Boolean))].sort((a, b) => labelStage(a).localeCompare(labelStage(b)));
   const seniorityValues = Object.keys(SENIORITY).filter((k) => jobs.some((j) => j.seniority === k));
@@ -321,7 +399,15 @@ function renderFilters() {
       <button type="button" class="segment ${filters.workplace === "onsite" ? "active" : ""}" data-workplace="onsite">On-site</button>
     </div>`;
 
-  const locOpts = topLocations.map((l) => optionRow(
+  const locFind = filters.locationFind.trim().toLowerCase();
+  const locCandidates = allLocations
+    .filter((l) => !locFind || l.toLowerCase().includes(locFind) || filters.locations.has(l))
+    .slice(0, locFind ? 40 : PREVIEW);
+  // Always include checked locations even if outside the preview slice.
+  [...filters.locations].forEach((l) => {
+    if (!locCandidates.includes(l)) locCandidates.unshift(l);
+  });
+  const locOpts = locCandidates.map((l) => optionRow(
     "checkbox",
     l,
     l,
@@ -333,7 +419,7 @@ function renderFilters() {
     "checkbox",
     s,
     s,
-    countFor((j) => jobSectors(j).some((x) => x.toLowerCase() === s.toLowerCase()), "sectors"),
+    countFor((j) => sectorMatches(jobSectors(j), s), "sectors"),
     [...filters.sectors].some((x) => x.toLowerCase() === s.toLowerCase()),
   ));
 
@@ -354,13 +440,36 @@ function renderFilters() {
   $("filter-groups").innerHTML = [
     groupShell("roles", "Job function", limitedOptions(roleOpts, "roles", expanded.roles, ROLE_PREVIEW)),
     groupShell("workplace", "Workplace", workplace),
-    groupShell("location", "Location", limitedOptions(locOpts, "locations", expanded.locations)),
+    groupShell(
+      "location",
+      "Location",
+      `<input class="filter-input" id="location-find" type="search" placeholder="Type a city or metro" value="${escape(filters.locationFind)}" autocomplete="off">`
+      + `<div class="filter-options">${locOpts.join("")}</div>`
+      + (allLocations.length > PREVIEW && !locFind
+        ? `<button type="button" class="show-all" data-expand="locations">${expanded.locations ? "Show fewer" : "Show all"}</button>`
+        : ""),
+    ),
     groupShell("sectors", "Property type", limitedOptions(sectorOpts, "sectors", expanded.sectors)),
     groupShell("companies", "Company", `<input class="filter-input" id="company-find" type="search" placeholder="Type to find a company" value="${escape(filters.companyFind)}">${limitedOptions(companyItems, "companies", expanded.companies)}`),
     groupShell("stages", "Company stage", limitedOptions(stageOpts, "stages", expanded.stages)),
     groupShell("datePosted", "Date posted", `<div class="filter-options">${dateOpts.join("")}</div>`),
     groupShell("seniority", "Seniority", limitedOptions(seniorityOpts, "seniority", expanded.seniority)),
   ].join("");
+
+  // When expanded.locations and no typeahead, show a longer list.
+  if (expanded.locations && !locFind) {
+    const moreLocs = allLocations.slice(0, 60).map((l) => optionRow(
+      "checkbox",
+      l,
+      l,
+      countFor((j) => jobLocations(j).includes(l), "location"),
+      filters.locations.has(l),
+    ));
+    const body = $("filter-groups").querySelector('[data-group="location"] .filter-body');
+    if (body) {
+      body.innerHTML = `<input class="filter-input" id="location-find" type="search" placeholder="Type a city or metro" value="${escape(filters.locationFind)}" autocomplete="off"><div class="filter-options">${moreLocs.join("")}</div><button type="button" class="show-all" data-expand="locations">Show fewer</button>`;
+    }
+  }
 }
 
 function activeChipsHtml() {
@@ -466,7 +575,18 @@ function renderJobItems(visible, showNew) {
   return html.join("");
 }
 
-function render() {
+function emptyStateHtml() {
+  return `<li class="empty-state">
+    <p class="empty-title">No jobs match your filters</p>
+    <p class="empty-copy">Try clearing filters or broadening your search.</p>
+    <button type="button" class="btn-solid empty-clear" id="empty-clear">Clear all filters</button>
+  </li>`;
+}
+
+function render(opts = {}) {
+  const pushUrl = opts.pushUrl !== false;
+  const replaceUrl = !!opts.replaceUrl;
+
   const hits = sortHits(jobs.filter(matches));
   const total = hits.length;
   const folded = foldNewest(hits);
@@ -500,22 +620,30 @@ function render() {
   chips.hidden = !chipsHtml;
   chips.innerHTML = chipsHtml;
 
-  $("jobs").innerHTML = renderJobItems(visible, showNew);
-  const more = $("more");
-  more.hidden = remainingJobs <= 0;
-  more.textContent = remainingJobs > 0 ? `Show ${moreCount} more of ${remainingJobs.toLocaleString()}` : "";
+  if (total === 0) {
+    $("jobs").innerHTML = emptyStateHtml();
+    $("more").hidden = true;
+  } else {
+    $("jobs").innerHTML = renderJobItems(visible, showNew);
+    const more = $("more");
+    more.hidden = remainingJobs <= 0;
+    more.textContent = remainingJobs > 0 ? `Show ${moreCount} more of ${remainingJobs.toLocaleString()}` : "";
+  }
 
   $("q").value = filters.q;
   $("location-q").value = filters.locationText;
   $("sort").value = sortMode;
   renderFilters();
+
+  if (pushUrl) writeUrl(replaceUrl);
 }
 
-function clearFilters() {
+function clearFilters(opts) {
   filters.q = "";
   filters.roles.clear();
   filters.workplace = "any";
   filters.locationText = "";
+  filters.locationFind = "";
   filters.locations.clear();
   filters.sectors.clear();
   filters.companies.clear();
@@ -524,7 +652,7 @@ function clearFilters() {
   filters.datePosted = "any";
   filters.seniority.clear();
   shown = PAGE;
-  render();
+  render(opts);
 }
 
 function removeChip(key, value) {
@@ -550,25 +678,46 @@ function setFiltersOpen(open) {
   document.body.style.overflow = open ? "hidden" : "";
 }
 
-function showView(id) {
-  ["jobs-board", "candidates", "coming-soon"].forEach((vid) => {
-    const el = $(vid);
-    if (el) el.hidden = vid !== id;
-  });
-  const activeView = id === "jobs-board" ? "jobs" : id === "candidates" ? "candidates" : "";
-  document.querySelectorAll(".ptt-tabs a, .ptt-mobile-tabs a").forEach((a) => {
-    a.classList.toggle("active", a.getAttribute("data-view") === activeView);
-  });
-  document.querySelector(".ptt-bar")?.classList.remove("open");
-  $("nav-toggle")?.setAttribute("aria-expanded", "false");
-  window.scrollTo(0, 0);
+function setNavOpen(open) {
+  const bar = document.querySelector(".ptt-bar");
+  bar?.classList.toggle("open", open);
+  $("nav-toggle")?.setAttribute("aria-expanded", open ? "true" : "false");
+  $("nav-toggle")?.classList.toggle("is-open", open);
 }
 
-$("nav-toggle").addEventListener("click", () => {
+function showView(id, opts = {}) {
+  const viewKey = id === "jobs-board" ? "jobs" : id === "candidates" ? "candidates" : id === "coming-soon" ? "coming-soon" : "jobs";
+  currentView = viewKey;
+  ["jobs-board", "candidates", "coming-soon"].forEach((vid) => {
+    const el = $(vid);
+    if (el) el.hidden = vid !== (VIEW_IDS[viewKey] || "jobs-board");
+  });
+  if (viewKey === "coming-soon") $("coming-soon-title").textContent = comingSoonTitle;
+  document.querySelectorAll(".ptt-tabs a, .ptt-mobile-tabs a").forEach((a) => {
+    a.classList.toggle("active", a.getAttribute("data-view") === (viewKey === "jobs" ? "jobs" : viewKey === "candidates" ? "candidates" : ""));
+  });
+  setNavOpen(false);
+  if (!opts.skipScroll) window.scrollTo(0, 0);
+  if (opts.pushUrl !== false) writeUrl(!!opts.replaceUrl);
+}
+
+$("nav-toggle").addEventListener("click", (e) => {
+  e.stopPropagation();
   const bar = document.querySelector(".ptt-bar");
-  const open = !bar.classList.contains("open");
-  bar.classList.toggle("open", open);
-  $("nav-toggle").setAttribute("aria-expanded", open ? "true" : "false");
+  setNavOpen(!bar.classList.contains("open"));
+});
+
+document.addEventListener("click", (e) => {
+  const bar = document.querySelector(".ptt-bar");
+  if (!bar?.classList.contains("open")) return;
+  if (bar.contains(e.target)) return;
+  setNavOpen(false);
+});
+
+document.addEventListener("keydown", (e) => {
+  if (e.key !== "Escape") return;
+  if (document.querySelector(".ptt-bar")?.classList.contains("open")) setNavOpen(false);
+  if ($("filters")?.classList.contains("open")) setFiltersOpen(false);
 });
 
 document.querySelectorAll("[data-view]").forEach((el) => {
@@ -584,7 +733,7 @@ document.querySelectorAll("[data-view]").forEach((el) => {
 document.querySelectorAll("[data-coming-soon]").forEach((el) => {
   el.addEventListener("click", (e) => {
     e.preventDefault();
-    $("coming-soon-title").textContent = el.getAttribute("data-coming-soon") || "Coming soon";
+    comingSoonTitle = el.getAttribute("data-coming-soon") || "Coming soon";
     showView("coming-soon");
   });
 });
@@ -613,6 +762,8 @@ $("active-chips").addEventListener("click", (e) => {
 });
 
 $("jobs").addEventListener("click", (e) => {
+  const emptyClear = e.target.closest("#empty-clear");
+  if (emptyClear) { clearFilters(); return; }
   const btn = e.target.closest("[data-expand-company]");
   if (!btn) return;
   e.preventDefault();
@@ -620,12 +771,12 @@ $("jobs").addEventListener("click", (e) => {
   render();
 });
 
-$("clear-overlay").addEventListener("click", clearFilters);
+$("clear-overlay").addEventListener("click", () => clearFilters());
 $("filters-open").addEventListener("click", () => setFiltersOpen(true));
 $("filters-close").addEventListener("click", () => setFiltersOpen(false));
 $("filters-backdrop").addEventListener("click", () => setFiltersOpen(false));
 $("filters-apply").addEventListener("click", () => setFiltersOpen(false));
-$("more").addEventListener("click", () => { shown += PAGE; render(); });
+$("more").addEventListener("click", () => { shown += PAGE; render({ pushUrl: false }); });
 
 $("filter-groups").addEventListener("click", (e) => {
   const workplace = e.target.closest("[data-workplace]");
@@ -639,7 +790,7 @@ $("filter-groups").addEventListener("click", (e) => {
   if (expand) {
     const key = expand.getAttribute("data-expand");
     expanded[key] = !expanded[key];
-    render();
+    render({ pushUrl: false });
     return;
   }
   const clear = e.target.closest("[data-clear-group]");
@@ -653,7 +804,7 @@ $("filter-groups").addEventListener("click", (e) => {
   if (collapse) {
     const key = collapse.getAttribute("data-collapse");
     collapsed[key] = !collapsed[key];
-    render();
+    render({ pushUrl: false });
   }
 });
 
@@ -685,15 +836,44 @@ $("filter-groups").addEventListener("change", (e) => {
 
 $("filter-groups").addEventListener("input", (e) => {
   const input = e.target;
-  if (!(input instanceof HTMLInputElement) || input.id !== "company-find") return;
-  filters.companyFind = input.value;
-  render();
-  const el = $("company-find");
-  if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); }
+  if (!(input instanceof HTMLInputElement)) return;
+  if (input.id === "company-find") {
+    filters.companyFind = input.value;
+    render({ pushUrl: false });
+    const el = $("company-find");
+    if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); }
+    return;
+  }
+  if (input.id === "location-find") {
+    filters.locationFind = input.value;
+    expanded.locations = true;
+    render({ pushUrl: false });
+    const el = $("location-find");
+    if (el) { el.focus(); el.setSelectionRange(el.value.length, el.value.length); }
+  }
+});
+
+function bootFromUrl() {
+  syncingUrl = true;
+  readUrlIntoState();
+  showView(VIEW_IDS[currentView] || "jobs-board", { pushUrl: false, skipScroll: true });
+  render({ pushUrl: false });
+  syncingUrl = false;
+  writeUrl(true);
+}
+
+window.addEventListener("popstate", () => {
+  syncingUrl = true;
+  readUrlIntoState();
+  shown = PAGE;
+  showView(VIEW_IDS[currentView] || "jobs-board", { pushUrl: false });
+  render({ pushUrl: false });
+  syncingUrl = false;
 });
 
 fetch("data/jobs.json").then((r) => r.json()).then((data) => {
-  jobs = dedupeJobs(data.map((j) => ({ ...j, title: cleanTitle(j.title) })));
+  const live = data.filter((j) => !j.archived);
+  jobs = dedupeJobs(live.map((j) => ({ ...j, title: cleanTitle(j.title) })));
   const companyMap = new Map(jobs.map((j) => [j.company_slug, j.company]));
   companies = [...companyMap].map(([slug, name]) => ({ slug, name })).sort((a, b) => a.name.localeCompare(b.name));
   companyCount = companyMap.size;
@@ -702,13 +882,6 @@ fetch("data/jobs.json").then((r) => r.json()).then((data) => {
     if (isRemote(l)) return;
     counts[l] = (counts[l] || 0) + 1;
   }));
-  topLocations = Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b)).slice(0, 8);
-  render();
-});
-
-window.addEventListener("hashchange", () => {
-  const hash = location.hash.replace("#", "");
-  if (hash === "candidates") showView("candidates");
-  else if (hash === "coming-soon") showView("coming-soon");
-  else showView("jobs-board");
+  allLocations = Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b));
+  bootFromUrl();
 });

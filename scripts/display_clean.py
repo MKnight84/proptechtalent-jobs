@@ -64,6 +64,94 @@ def country_name(code_or_name: str) -> str:
     return str(code_or_name or "").strip()
 
 
+METRO_CANON = {
+    "new york": "New York, United States",
+    "new york city": "New York, United States",
+    "new york city, ny": "New York, United States",
+    "new york city, new york": "New York, United States",
+    "new york, ny": "New York, United States",
+    "new york, new york": "New York, United States",
+    "new york, new york, united states": "New York, United States",
+    "new york, new york, united states of america": "New York, United States",
+    "new york, united states": "New York, United States",
+    "nyc": "New York, United States",
+    "nyc headquarters": "New York, United States",
+    "new york city hq": "New York, United States",
+    "san francisco": "San Francisco, United States",
+    "san francisco, ca": "San Francisco, United States",
+    "san francisco, california": "San Francisco, United States",
+    "san francisco, california, united states": "San Francisco, United States",
+    "los angeles": "Los Angeles, United States",
+    "los angeles, ca": "Los Angeles, United States",
+    "chicago": "Chicago, United States",
+    "chicago, il": "Chicago, United States",
+    "austin": "Austin, United States",
+    "austin, tx": "Austin, United States",
+    "boston": "Boston, United States",
+    "boston, ma": "Boston, United States",
+    "seattle": "Seattle, United States",
+    "seattle, wa": "Seattle, United States",
+    "denver": "Denver, United States",
+    "denver, co": "Denver, United States",
+    "london": "London, United Kingdom",
+    "london, uk": "London, United Kingdom",
+    "london, united kingdom": "London, United Kingdom",
+    "toronto": "Toronto, Canada",
+    "toronto, on": "Toronto, Canada",
+    "toronto, ontario, canada": "Toronto, Canada",
+}
+
+SECTOR_PARENT = {
+    "residential technology": "Residential",
+    "apartment": "Residential",
+    "construction (hardware)": "Construction Technology",
+    "construction (software)": "Construction Technology",
+    "cre technology": "CRE Technology",
+    "office": "Office",
+    "hotel": "Hospitality",
+    "industrial": "Industrial",
+    "retail": "Retail",
+}
+
+
+def canonicalize_metro(label: str) -> str:
+    key = re.sub(r"\s+", " ", str(label or "").strip().lower())
+    if not key:
+        return ""
+    if key in METRO_CANON:
+        return METRO_CANON[key]
+    stripped = re.sub(r"\s*\(.*?\)\s*", "", key).strip()
+    stripped = re.sub(r"\s+hq$", "", stripped, flags=re.I).strip()
+    if stripped in METRO_CANON:
+        return METRO_CANON[stripped]
+    return label
+
+
+def sector_parent(label: str) -> str:
+    n = normalize_sector(label)
+    if not n:
+        return ""
+    return SECTOR_PARENT.get(n.lower(), "")
+
+
+def sector_matches(job_sector_labels, filter_label: str) -> bool:
+    want = normalize_sector(filter_label).lower()
+    if not want:
+        return False
+    for raw in job_sector_labels or []:
+        n = normalize_sector(raw)
+        if not n:
+            continue
+        key = n.lower()
+        if key == want:
+            return True
+        if sector_parent(n).lower() == want:
+            return True
+        if key.startswith(want + " "):
+            return True
+    return False
+
+
 def clean_location(raw: str) -> str:
     text = str(raw or "").strip()
     if not text:
@@ -89,9 +177,9 @@ def clean_location(raw: str) -> str:
                     city = re.sub(r"\s*\(.*?\)\s*", "", p).strip()
                     break
         if city and country:
-            return f"{city}, {country}"
+            return canonicalize_metro(f"{city}, {country}")
         if city:
-            return city
+            return canonicalize_metro(city)
         if country:
             return country
         return ", ".join(p for p in parts if not looks_like_street(p))[:2] or text
@@ -113,8 +201,8 @@ def clean_location(raw: str) -> str:
         else:
             country = country_name(country)
         if looks_like_city(city):
-            return f"{city}, {country}"
-    return cleaned
+            return canonicalize_metro(f"{city}, {country}")
+    return canonicalize_metro(cleaned)
 
 
 def normalize_sector(label: str) -> str:
