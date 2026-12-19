@@ -620,13 +620,14 @@ function render(opts = {}) {
   chips.hidden = !chipsHtml;
   chips.innerHTML = chipsHtml;
 
+  const more = $("more");
   if (total === 0) {
     $("jobs").innerHTML = emptyStateHtml();
-    $("more").hidden = true;
+    more.hidden = true;
+    more.textContent = "";
   } else {
     $("jobs").innerHTML = renderJobItems(visible, showNew);
-    const more = $("more");
-    more.hidden = remainingJobs <= 0;
+    more.hidden = remainingJobs <= 0 || shown >= total;
     more.textContent = remainingJobs > 0 ? `Show ${moreCount} more of ${remainingJobs.toLocaleString()}` : "";
   }
 

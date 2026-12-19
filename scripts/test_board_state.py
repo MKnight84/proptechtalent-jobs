@@ -24,6 +24,14 @@ class BoardStateTest(unittest.TestCase):
         self.assertIn("Clear all filters", APP)
         self.assertIn("empty-state", CSS)
 
+    def test_load_more_hidden_when_zero_results(self):
+        # Empty branch must hide #more; CSS must honor [hidden] over .more { display:block }.
+        self.assertIn("more.hidden = true", APP)
+        self.assertIsNotNone(re.search(r"if \(total === 0\) \{.*?more\.hidden = true", APP, re.S))
+        self.assertIn("shown >= total", APP)
+        self.assertIn(".more[hidden]", CSS)
+        self.assertIn("display: none", CSS.split(".more[hidden]")[1].split("}")[0])
+
     def test_location_clear_also_clears_hero_loc(self):
         # clearGroup("location") must wipe locationText used by the hero search.
         block = re.search(r'function clearGroup\(group\) \{(.*?)\}', APP, re.S).group(1)
@@ -37,6 +45,8 @@ class BoardStateTest(unittest.TestCase):
         self.assertIn('e.key !== "Escape"', APP)
         self.assertIn("setNavOpen", APP)
         self.assertIn("nav-toggle.is-open", CSS)
+        # Logo + × stay on the first header row; menu panel renders underneath.
+        self.assertIn('grid-template-areas: "brand toggle" "actions actions"', CSS)
 
     def test_company_unfold_when_filtered(self):
         self.assertIn("shouldUnfoldCompany", APP)

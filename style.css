@@ -180,6 +180,7 @@ button, select, input { font: inherit; }
   display: block; margin: 24px auto 0; min-height: 44px; font-size: 14px; font-weight: 500; padding: 0 24px;
   border: 1px solid #e7e7e9; border-radius: 8px; background: #fff; color: #0d0c22; cursor: pointer;
 }
+.more[hidden] { display: none; }
 .more:hover { border-color: #c8102e; color: #c8102e; }
 
 .filters { position: sticky; top: 80px; align-self: start; }
@@ -279,12 +280,18 @@ button, select, input { font: inherit; }
 }
 
 @media (max-width: 767px) {
-  .ptt-inner { padding: 0 16px; flex-wrap: wrap; min-height: 56px; }
-  .nav-toggle { display: flex; }
+  .ptt-inner {
+    padding: 0 16px; min-height: 56px; flex-wrap: nowrap;
+    display: grid; grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "brand toggle" "actions actions";
+    align-items: center; gap: 0 12px;
+  }
+  .ptt-brand { grid-area: brand; }
+  .nav-toggle { display: flex; grid-area: toggle; margin-left: 0; }
   .ptt-tabs { display: none; }
   .ptt-actions {
-    display: none; width: calc(100% - 32px); flex-direction: column; align-items: stretch; gap: 8px;
-    margin: 0 16px 12px; padding: 12px; border: 1px solid rgba(255,255,255,.14); border-radius: 10px; background: #1a1a1a;
+    grid-area: actions; display: none; width: 100%; flex-direction: column; align-items: stretch; gap: 8px;
+    margin: 0 0 12px; padding: 12px; border: 1px solid rgba(255,255,255,.14); border-radius: 10px; background: #1a1a1a;
   }
   .ptt-bar.open .ptt-actions { display: flex; }
   .ptt-actions .btn-solid, .ptt-actions .btn-outline {
