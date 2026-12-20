@@ -76,8 +76,9 @@
     "getro_companies_endpoint": 1,
     "feeds": [
       {
-        "ats": "other",
-        "tenant": "alicetechnologies.com",
+        "ats": "html",
+        "tenant": "https://www.alicetechnologies.com/careers-2",
+        "query": "heading",
         "getro_jobs": 1
       }
     ],
@@ -97,8 +98,8 @@
     "getro_companies_endpoint": 14,
     "feeds": [
       {
-        "ats": "other",
-        "tenant": "careers-page.com",
+        "ats": "manatal",
+        "tenant": "kravluxe",
         "getro_jobs": 14
       }
     ],
@@ -339,7 +340,14 @@
     "stage": "other",
     "getro_jobs_search": 0,
     "getro_companies_endpoint": 0,
-    "feeds": [],
+    "feeds": [
+      {
+        "ats": "html",
+        "tenant": "https://www.blocpower.io/careers",
+        "query": "heading",
+        "getro_jobs": 0
+      }
+    ],
     "domain": "blocpower.io"
   },
   {
@@ -353,8 +361,9 @@
     "getro_companies_endpoint": 9,
     "feeds": [
       {
-        "ats": "other",
-        "tenant": "careers.nemetschek.com",
+        "ats": "smartrecruiters",
+        "tenant": "NemetschekSE2",
+        "query": "brand:Bluebeam",
         "getro_jobs": 9
       }
     ],
@@ -447,7 +456,13 @@
     "stage": "series_unknown",
     "getro_jobs_search": 0,
     "getro_companies_endpoint": 0,
-    "feeds": [],
+    "feeds": [
+      {
+        "ats": "workday",
+        "tenant": "buildertrend.wd108.myworkdayjobs.com/External_Careers",
+        "getro_jobs": 0
+      }
+    ],
     "domain": "buildertrend.com"
   },
   {
@@ -577,7 +592,13 @@
     "stage": "series_unknown",
     "getro_jobs_search": 0,
     "getro_companies_endpoint": 0,
-    "feeds": [],
+    "feeds": [
+      {
+        "ats": "bamboohr",
+        "tenant": "carboncure",
+        "getro_jobs": 0
+      }
+    ],
     "domain": "carboncure.com"
   },
   {
@@ -612,8 +633,8 @@
     "getro_companies_endpoint": 6,
     "feeds": [
       {
-        "ats": "other",
-        "tenant": "recruiting.paylocity.com",
+        "ats": "paylocity",
+        "tenant": "8fd19852-1c86-4dc6-b447-a9d04e59f12e/Circuit-Transit",
         "getro_jobs": 6
       }
     ],
@@ -714,8 +735,9 @@
     "getro_companies_endpoint": 5,
     "feeds": [
       {
-        "ats": "other",
-        "tenant": "vateris.com",
+        "ats": "html",
+        "tenant": "https://vateris.com/careers",
+        "query": "heading",
         "getro_jobs": 5
       }
     ],
@@ -735,8 +757,9 @@
     "getro_companies_endpoint": 6,
     "feeds": [
       {
-        "ats": "other",
-        "tenant": "contilio.com",
+        "ats": "html",
+        "tenant": "https://contilio.com/careers.php",
+        "query": "pairs",
         "getro_jobs": 6
       }
     ],
@@ -1131,8 +1154,8 @@
     "getro_companies_endpoint": 5,
     "feeds": [
       {
-        "ats": "other",
-        "tenant": "recruiting.paylocity.com",
+        "ats": "paylocity",
+        "tenant": "c2c0ff61-5736-4aa6-83c5-24823d01d605/Engrain-Inc",
         "getro_jobs": 5
       }
     ],
@@ -1206,8 +1229,9 @@
     "getro_companies_endpoint": 1,
     "feeds": [
       {
-        "ats": "other",
-        "tenant": "facilio.com",
+        "ats": "html",
+        "tenant": "https://facilio.com/careers/",
+        "query": "link:/careers/",
         "getro_jobs": 1
       }
     ],
@@ -1271,7 +1295,7 @@
     "getro_companies_endpoint": 5,
     "feeds": [
       {
-        "ats": "other",
+        "ats": "teamtailor",
         "tenant": "careers.fifthdimensionai.com",
         "getro_jobs": 5
       }
@@ -1416,8 +1440,8 @@
     "getro_companies_endpoint": 3,
     "feeds": [
       {
-        "ats": "other",
-        "tenant": "workforcenow.adp.com",
+        "ats": "adp",
+        "tenant": "f8c1db06-b34b-4e23-aa98-06aa442464da/9201825946172_3",
         "getro_jobs": 3
       }
     ],
@@ -1435,7 +1459,13 @@
     "stage": "series_a",
     "getro_jobs_search": 0,
     "getro_companies_endpoint": 0,
-    "feeds": [],
+    "feeds": [
+      {
+        "ats": "rippling",
+        "tenant": "gradientcomfort",
+        "getro_jobs": 0
+      }
+    ],
     "domain": "gradientcomfort.com"
   },
   {
@@ -1510,8 +1540,9 @@
     "getro_companies_endpoint": 3,
     "feeds": [
       {
-        "ats": "other",
-        "tenant": "jobs.startx.com",
+        "ats": "html",
+        "tenant": "https://hardhat-robotics.com/careers",
+        "query": "heading",
         "getro_jobs": 3
       }
     ],
@@ -1721,7 +1752,13 @@
     "stage": "series_b",
     "getro_jobs_search": 0,
     "getro_companies_endpoint": 0,
-    "feeds": [],
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "infogrid",
+        "getro_jobs": 0
+      }
+    ],
     "domain": "infogrid.io"
   },
   {
@@ -1757,7 +1794,13 @@
     "stage": "other",
     "getro_jobs_search": 0,
     "getro_companies_endpoint": 0,
-    "feeds": [],
+    "feeds": [
+      {
+        "ats": "bamboohr",
+        "tenant": "joindigital",
+        "getro_jobs": 0
+      }
+    ],
     "domain": "joindigital.com"
   },
   {
@@ -1865,8 +1908,8 @@
     "getro_companies_endpoint": 1,
     "feeds": [
       {
-        "ats": "other",
-        "tenant": "uk.linkedin.com",
+        "ats": "workable",
+        "tenant": "knotel",
         "getro_jobs": 1
       }
     ],
@@ -1886,8 +1929,9 @@
     "getro_companies_endpoint": 1,
     "feeds": [
       {
-        "ats": "other",
-        "tenant": "linkedin.com",
+        "ats": "html",
+        "tenant": "https://www.kwant.ai/careers",
+        "query": "h4-job",
         "getro_jobs": 1
       }
     ],
@@ -1968,19 +2012,10 @@
     "getro_companies_endpoint": 13,
     "feeds": [
       {
-        "ats": "other",
-        "tenant": "luxwall-inc.prismhr-hire.com",
+        "ats": "html",
+        "tenant": "https://www.luxwall.com/careers/",
+        "query": "prismhr",
         "getro_jobs": 6
-      },
-      {
-        "ats": "other",
-        "tenant": "luxwall.com",
-        "getro_jobs": 6
-      },
-      {
-        "ats": "other",
-        "tenant": "linkedin.com",
-        "getro_jobs": 1
       }
     ],
     "domain": "luxwall.com"
@@ -2020,7 +2055,13 @@
     "stage": "series_d",
     "getro_jobs_search": 0,
     "getro_companies_endpoint": 0,
-    "feeds": [],
+    "feeds": [
+      {
+        "ats": "rippling",
+        "tenant": "measurabljobs",
+        "getro_jobs": 0
+      }
+    ],
     "domain": "measurabl.com"
   },
   {
@@ -2077,7 +2118,13 @@
     "stage": "other",
     "getro_jobs_search": 0,
     "getro_companies_endpoint": 0,
-    "feeds": [],
+    "feeds": [
+      {
+        "ats": "rippling",
+        "tenant": "mission-zero-technologies",
+        "getro_jobs": 0
+      }
+    ],
     "domain": "missionzero.tech"
   },
   {
@@ -2128,8 +2175,8 @@
     "getro_companies_endpoint": 1,
     "feeds": [
       {
-        "ats": "other",
-        "tenant": "careers-page.com",
+        "ats": "manatal",
+        "tenant": "naya-homes",
         "getro_jobs": 1
       }
     ],
@@ -2303,7 +2350,13 @@
     "stage": "series_a",
     "getro_jobs_search": 0,
     "getro_companies_endpoint": 0,
-    "feeds": [],
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "optiwatt",
+        "getro_jobs": 0
+      }
+    ],
     "domain": "optiwatt.com"
   },
   {
@@ -2404,7 +2457,13 @@
     "stage": "series_unknown",
     "getro_jobs_search": 0,
     "getro_companies_endpoint": 0,
-    "feeds": [],
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "padsplitinc",
+        "getro_jobs": 0
+      }
+    ],
     "domain": "padsplit.com"
   },
   {
@@ -2443,8 +2502,8 @@
     "getro_companies_endpoint": 4,
     "feeds": [
       {
-        "ats": "other",
-        "tenant": "parity.applytojob.com",
+        "ats": "jazzhr",
+        "tenant": "parity",
         "getro_jobs": 3
       }
     ],
@@ -2542,7 +2601,7 @@
     "getro_companies_endpoint": 2,
     "feeds": [
       {
-        "ats": "other",
+        "ats": "teamtailor",
         "tenant": "karriar.pigello.se",
         "getro_jobs": 2
       }
@@ -2633,8 +2692,9 @@
     "getro_companies_endpoint": 1,
     "feeds": [
       {
-        "ats": "other",
-        "tenant": "resources.predictap.com",
+        "ats": "html",
+        "tenant": "https://www.predictap.com/careers",
+        "query": "link:resources.predictap.com",
         "getro_jobs": 1
       }
     ],
@@ -2654,8 +2714,9 @@
     "getro_companies_endpoint": 117,
     "feeds": [
       {
-        "ats": "other",
-        "tenant": "careers.procore.com",
+        "ats": "sitemap",
+        "tenant": "https://careers.procore.com",
+        "query": "/jobs/",
         "getro_jobs": 117
       }
     ],
@@ -2752,7 +2813,14 @@
     "stage": "other",
     "getro_jobs_search": 0,
     "getro_companies_endpoint": 0,
-    "feeds": [],
+    "feeds": [
+      {
+        "ats": "html",
+        "tenant": "https://www.qualisflow.com/careers",
+        "query": "eh",
+        "getro_jobs": 0
+      }
+    ],
     "domain": "qualisflow.com"
   },
   {
@@ -3028,8 +3096,8 @@
     "getro_companies_endpoint": 2,
     "feeds": [
       {
-        "ats": "other",
-        "tenant": "snapptinc.applytojob.com",
+        "ats": "jazzhr",
+        "tenant": "snapptinc",
         "getro_jobs": 2
       }
     ],
@@ -3167,7 +3235,13 @@
     "stage": "series_c",
     "getro_jobs_search": 0,
     "getro_companies_endpoint": 0,
-    "feeds": [],
+    "feeds": [
+      {
+        "ats": "bamboohr",
+        "tenant": "sundae",
+        "getro_jobs": 0
+      }
+    ],
     "domain": "sundae.com"
   },
   {
@@ -3449,7 +3523,13 @@
     "stage": "series_a",
     "getro_jobs_search": 0,
     "getro_companies_endpoint": 0,
-    "feeds": [],
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "vendorpm",
+        "getro_jobs": 0
+      }
+    ],
     "domain": "vendorpm.com"
   },
   {
@@ -3675,7 +3755,13 @@
     "stage": "acquisition",
     "getro_jobs_search": 0,
     "getro_companies_endpoint": 0,
-    "feeds": [],
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "venncity",
+        "getro_jobs": 0
+      }
+    ],
     "domain": "getzuma.com"
   },
   {
@@ -3690,7 +3776,13 @@
     "stage": "series_d",
     "getro_jobs_search": 0,
     "getro_companies_endpoint": 0,
-    "feeds": [],
+    "feeds": [
+      {
+        "ats": "rippling",
+        "tenant": "zumper",
+        "getro_jobs": 0
+      }
+    ],
     "domain": "zumper.com"
   }
 ]
