@@ -17,9 +17,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/scrape.py
-      - name: Commit jobs.json if it changed
+      - name: Commit scrape outputs if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/jobs.json
-          git diff --cached --quiet || { git commit -m "Update jobs.json"; git push; }
+          git add data/jobs.json data/archived_jobs.json data/scrape_status.json
+          git diff --cached --quiet || { git commit -m "Update jobs.json, archived_jobs.json, and scrape_status.json"; git push; }

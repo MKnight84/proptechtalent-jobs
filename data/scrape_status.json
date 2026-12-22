@@ -1,0 +1,1724 @@
+{
+  "generated_at": "2026-12-22T12:36:38Z",
+  "summary": {
+    "total_sources": 190,
+    "with_jobs": 143,
+    "zero_jobs": 14,
+    "unconfigured": 17,
+    "unsupported": 12,
+    "errors": 4,
+    "total_jobs": 4402
+  },
+  "companies": [
+    {
+      "slug": "75f",
+      "name": "75F",
+      "status": "ok",
+      "ats": "breezy",
+      "feed_url": "https://75f-apac.breezy.hr/",
+      "job_count": 6,
+      "error": null
+    },
+    {
+      "slug": "acelab",
+      "name": "Acelab",
+      "status": "unconfigured",
+      "ats": null,
+      "feed_url": null,
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "aeroseal",
+      "name": "Aeroseal",
+      "status": "ok",
+      "ats": "breezy",
+      "feed_url": "https://aeroseal.breezy.hr/",
+      "job_count": 7,
+      "error": null
+    },
+    {
+      "slug": "alice-technologies",
+      "name": "ALICE Technologies",
+      "status": "zero_jobs",
+      "ats": "html",
+      "feed_url": "https://www.alicetechnologies.com/careers-2",
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "altovita",
+      "name": "AltoVita",
+      "status": "ok",
+      "ats": "manatal",
+      "feed_url": "https://www.careers-page.com/kravluxe",
+      "job_count": 14,
+      "error": null
+    },
+    {
+      "slug": "ampd-energy",
+      "name": "Ampd Energy",
+      "status": "ok",
+      "ats": "lever",
+      "feed_url": "https://api.lever.co/v0/postings/ampd-energy",
+      "job_count": 9,
+      "error": null
+    },
+    {
+      "slug": "apartment-list",
+      "name": "Apartment List",
+      "status": "ok",
+      "ats": "gem",
+      "feed_url": "https://jobs.gem.com/apartment-list",
+      "job_count": 13,
+      "error": null
+    },
+    {
+      "slug": "appfolio",
+      "name": "Appfolio",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/appfolio",
+      "job_count": 38,
+      "error": null
+    },
+    {
+      "slug": "arbor-2-740da413-c101-4adc-a7a0-2dd7e72626c8",
+      "name": "Arbor",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/Arbor",
+      "job_count": 1,
+      "error": null
+    },
+    {
+      "slug": "arcadia",
+      "name": "Arcadia",
+      "status": "ok",
+      "ats": "rippling",
+      "feed_url": "https://ats.rippling.com/arcadiacareers/jobs",
+      "job_count": 24,
+      "error": null
+    },
+    {
+      "slug": "archipelago-analytics",
+      "name": "Archipelago Analytics",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/onarchipelago/jobs",
+      "job_count": 4,
+      "error": null
+    },
+    {
+      "slug": "assignar-2",
+      "name": "Assignar",
+      "status": "ok",
+      "ats": "breezy",
+      "feed_url": "https://assignar.breezy.hr/",
+      "job_count": 4,
+      "error": null
+    },
+    {
+      "slug": "aurora-solar",
+      "name": "Aurora Solar",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/aurorasolar",
+      "job_count": 2,
+      "error": null
+    },
+    {
+      "slug": "belong-2",
+      "name": "Belong",
+      "status": "ok",
+      "ats": "workable",
+      "feed_url": "https://apply.workable.com/belong-6/",
+      "job_count": 6,
+      "error": null
+    },
+    {
+      "slug": "bilt-rewards-2",
+      "name": "Bilt Rewards",
+      "status": "ok",
+      "ats": "gem",
+      "feed_url": "https://jobs.gem.com/bilt",
+      "job_count": 29,
+      "error": null
+    },
+    {
+      "slug": "blend",
+      "name": "Blend",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/blend/jobs",
+      "job_count": 7,
+      "error": null
+    },
+    {
+      "slug": "blocpower-io",
+      "name": "BlocPower",
+      "status": "ok",
+      "ats": "html",
+      "feed_url": "https://www.blocpower.io/careers",
+      "job_count": 1,
+      "error": null
+    },
+    {
+      "slug": "bluebeam-inc-2",
+      "name": "Bluebeam, Inc.",
+      "status": "ok",
+      "ats": "smartrecruiters",
+      "feed_url": "https://jobs.smartrecruiters.com/NemetschekSE2",
+      "job_count": 16,
+      "error": null
+    },
+    {
+      "slug": "blueground",
+      "name": "Blueground",
+      "status": "ok",
+      "ats": "workable",
+      "feed_url": "https://apply.workable.com/blueground/",
+      "job_count": 2,
+      "error": null
+    },
+    {
+      "slug": "bowery-2",
+      "name": "Bowery",
+      "status": "ok",
+      "ats": "rippling",
+      "feed_url": "https://ats.rippling.com/bowery-valuation/jobs",
+      "job_count": 4,
+      "error": null
+    },
+    {
+      "slug": "branch-technology",
+      "name": "Branch Technology",
+      "status": "ok",
+      "ats": "bamboohr",
+      "feed_url": "https://branchtechnology.bamboohr.com/careers",
+      "job_count": 3,
+      "error": null
+    },
+    {
+      "slug": "bridgit",
+      "name": "Bridgit",
+      "status": "ok",
+      "ats": "workable",
+      "feed_url": "https://apply.workable.com/bridgit/",
+      "job_count": 2,
+      "error": null
+    },
+    {
+      "slug": "buildertrend-2",
+      "name": "Buildertrend",
+      "status": "ok",
+      "ats": "workday",
+      "feed_url": "https://buildertrend.wd108.myworkdayjobs.com/External_Careers",
+      "job_count": 9,
+      "error": null
+    },
+    {
+      "slug": "building-engines-2-0eb35a3b-778b-4892-a632-2e498e373794",
+      "name": "Building Engines",
+      "status": "ok",
+      "ats": "workday",
+      "feed_url": "https://jll.wd1.myworkdayjobs.com/jllcareers",
+      "job_count": 6,
+      "error": null
+    },
+    {
+      "slug": "buildops",
+      "name": "BuildOps",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/buildops",
+      "job_count": 13,
+      "error": null
+    },
+    {
+      "slug": "buildots",
+      "name": "Buildots",
+      "status": "ok",
+      "ats": "comeet",
+      "feed_url": "https://www.comeet.com/jobs/buildots/36.004",
+      "job_count": 20,
+      "error": null
+    },
+    {
+      "slug": "built-robotics",
+      "name": "Built Robotics",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/built-robotics",
+      "job_count": 6,
+      "error": null
+    },
+    {
+      "slug": "built-technologies",
+      "name": "Built Technologies",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/getbuilt/jobs",
+      "job_count": 19,
+      "error": null
+    },
+    {
+      "slug": "butterflymx",
+      "name": "ButterflyMX",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/butterflymx",
+      "job_count": 5,
+      "error": null
+    },
+    {
+      "slug": "carboncure-technologies",
+      "name": "CarbonCure Technologies",
+      "status": "zero_jobs",
+      "ats": "bamboohr",
+      "feed_url": "https://carboncure.bamboohr.com/careers",
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "cherre",
+      "name": "Cherre",
+      "status": "zero_jobs",
+      "ats": "lever",
+      "feed_url": "https://api.lever.co/v0/postings/cherre",
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "circuit-formerly-freeride",
+      "name": "Circuit (formerly Freeride)",
+      "status": "ok",
+      "ats": "paylocity",
+      "feed_url": "https://recruiting.paylocity.com/recruiting/jobs/All/8fd19852-1c86-4dc6-b447-a9d04e59f12e/Circuit-Transit",
+      "job_count": 8,
+      "error": null
+    },
+    {
+      "slug": "clearstory",
+      "name": "Clearstory",
+      "status": "ok",
+      "ats": "workable",
+      "feed_url": "https://apply.workable.com/clearstory/",
+      "job_count": 12,
+      "error": null
+    },
+    {
+      "slug": "clutter",
+      "name": "Clutter",
+      "status": "ok",
+      "ats": "workday",
+      "feed_url": "https://ironmountain.wd5.myworkdayjobs.com/iron-mountain-jobs",
+      "job_count": 323,
+      "error": null
+    },
+    {
+      "slug": "compass-2",
+      "name": "Compass",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/urbancompass/jobs",
+      "job_count": 64,
+      "error": null
+    },
+    {
+      "slug": "compstak",
+      "name": "CompStak",
+      "status": "ok",
+      "ats": "lever",
+      "feed_url": "https://api.lever.co/v0/postings/compstak",
+      "job_count": 3,
+      "error": null
+    },
+    {
+      "slug": "concrete4change-2",
+      "name": "Concrete4Change",
+      "status": "ok",
+      "ats": "html",
+      "feed_url": "https://vateris.com/careers",
+      "job_count": 5,
+      "error": null
+    },
+    {
+      "slug": "contilio",
+      "name": "Contilio",
+      "status": "ok",
+      "ats": "html",
+      "feed_url": "https://contilio.com/careers.php",
+      "job_count": 3,
+      "error": null
+    },
+    {
+      "slug": "convex-2",
+      "name": "Convex",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/ServiceTitan",
+      "job_count": 81,
+      "error": null
+    },
+    {
+      "slug": "costar-group-2-b52708fb-0825-4fff-9a74-966b7660dfe0",
+      "name": "CoStar Group",
+      "status": "ok",
+      "ats": "eightfold",
+      "feed_url": "https://costar.eightfold.ai/careers?domain=costar.com",
+      "job_count": 417,
+      "error": null
+    },
+    {
+      "slug": "cove-2-eac0b1cd-cbda-4930-a3f9-2ac7854f42b6",
+      "name": "cove",
+      "status": "ok",
+      "ats": "rippling",
+      "feed_url": "https://ats.rippling.com/cove/jobs",
+      "job_count": 1,
+      "error": null
+    },
+    {
+      "slug": "crexi",
+      "name": "Crexi",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/crexi/jobs",
+      "job_count": 16,
+      "error": null
+    },
+    {
+      "slug": "crow-holdings-2",
+      "name": "Crow Holdings",
+      "status": "unconfigured",
+      "ats": null,
+      "feed_url": null,
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "dandelion-energy",
+      "name": "Dandelion Energy",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/dandelion",
+      "job_count": 11,
+      "error": null
+    },
+    {
+      "slug": "darwin-homes",
+      "name": "Darwin Homes",
+      "status": "ok",
+      "ats": "rippling",
+      "feed_url": "https://ats.rippling.com/darwin-homes/jobs",
+      "job_count": 1,
+      "error": null
+    },
+    {
+      "slug": "dealpath",
+      "name": "Dealpath",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/dealpath/jobs",
+      "job_count": 7,
+      "error": null
+    },
+    {
+      "slug": "density",
+      "name": "Density",
+      "status": "unconfigured",
+      "ats": null,
+      "feed_url": null,
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "divcowest-2",
+      "name": "Divcowest",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/divcowest/jobs",
+      "job_count": 2,
+      "error": null
+    },
+    {
+      "slug": "docsumo",
+      "name": "Docsumo",
+      "status": "unconfigured",
+      "ats": null,
+      "feed_url": null,
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "doma",
+      "name": "Doma",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/doma/jobs",
+      "job_count": 4,
+      "error": null
+    },
+    {
+      "slug": "doorloop",
+      "name": "Doorloop",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/doorloop",
+      "job_count": 14,
+      "error": null
+    },
+    {
+      "slug": "doorstead",
+      "name": "Doorstead",
+      "status": "ok",
+      "ats": "breezy",
+      "feed_url": "https://doorstead.breezy.hr/",
+      "job_count": 78,
+      "error": null
+    },
+    {
+      "slug": "doxel-2-8fb6ad5f-0382-4d0d-b4d7-4338c9597d7d",
+      "name": "Doxel",
+      "status": "ok",
+      "ats": "lever",
+      "feed_url": "https://api.lever.co/v0/postings/doxel",
+      "job_count": 10,
+      "error": null
+    },
+    {
+      "slug": "dusty-robotics",
+      "name": "Dusty Robotics",
+      "status": "ok",
+      "ats": "rippling",
+      "feed_url": "https://ats.rippling.com/dusty-robotics-inc/jobs",
+      "job_count": 2,
+      "error": null
+    },
+    {
+      "slug": "ecoworks-2",
+      "name": "ecoworks",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/ecoworks/jobs",
+      "job_count": 1,
+      "error": null
+    },
+    {
+      "slug": "elephant-energy",
+      "name": "Elephant Energy",
+      "status": "unconfigured",
+      "ats": null,
+      "feed_url": null,
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "eliseai",
+      "name": "EliseAI",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/EliseAI",
+      "job_count": 120,
+      "error": null
+    },
+    {
+      "slug": "enertiv",
+      "name": "Enertiv",
+      "status": "ok",
+      "ats": "rippling",
+      "feed_url": "https://ats.rippling.com/enertiv-jobs/jobs",
+      "job_count": 1,
+      "error": null
+    },
+    {
+      "slug": "engrain",
+      "name": "Engrain",
+      "status": "ok",
+      "ats": "paylocity",
+      "feed_url": "https://recruiting.paylocity.com/recruiting/jobs/All/c2c0ff61-5736-4aa6-83c5-24823d01d605/Engrain-Inc",
+      "job_count": 4,
+      "error": null
+    },
+    {
+      "slug": "entrata",
+      "name": "Entrata",
+      "status": "ok",
+      "ats": "lever",
+      "feed_url": "https://api.lever.co/v0/postings/entrata",
+      "job_count": 29,
+      "error": null
+    },
+    {
+      "slug": "envoy",
+      "name": "Envoy",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/Envoy",
+      "job_count": 24,
+      "error": null
+    },
+    {
+      "slug": "equipmentshare",
+      "name": "EquipmentShare",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/equipmentsharecom/jobs",
+      "job_count": 1017,
+      "error": null
+    },
+    {
+      "slug": "facilio",
+      "name": "Facilio",
+      "status": "ok",
+      "ats": "html",
+      "feed_url": "https://facilio.com/careers/",
+      "job_count": 1,
+      "error": null
+    },
+    {
+      "slug": "field-ai-2-3bbdf553-940e-4863-822c-a4fae3d7bdbb",
+      "name": "Field Ai",
+      "status": "ok",
+      "ats": "lever",
+      "feed_url": "https://api.lever.co/v0/postings/field-ai",
+      "job_count": 66,
+      "error": null
+    },
+    {
+      "slug": "field-materials-2",
+      "name": "Field Materials",
+      "status": "ok",
+      "ats": "freshteam",
+      "feed_url": "https://fieldmaterials.freshteam.com/jobs",
+      "job_count": 8,
+      "error": null
+    },
+    {
+      "slug": "fifth-dimension-ai",
+      "name": "Fifth Dimension AI",
+      "status": "ok",
+      "ats": "teamtailor",
+      "feed_url": "https://careers.fifthdimensionai.com/jobs",
+      "job_count": 4,
+      "error": null
+    },
+    {
+      "slug": "figure",
+      "name": "Figure",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/figure/jobs",
+      "job_count": 25,
+      "error": null
+    },
+    {
+      "slug": "flashparking",
+      "name": "FlashParking",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/flash/jobs",
+      "job_count": 7,
+      "error": null
+    },
+    {
+      "slug": "flex-2-a5851101-9f65-4df0-921c-337b0808faf9",
+      "name": "Flex",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/flex/jobs",
+      "job_count": 46,
+      "error": null
+    },
+    {
+      "slug": "fundrise",
+      "name": "Fundrise",
+      "status": "ok",
+      "ats": "lever",
+      "feed_url": "https://api.lever.co/v0/postings/fundrise",
+      "job_count": 1,
+      "error": null
+    },
+    {
+      "slug": "funnel-leasing-2",
+      "name": "Funnel Leasing",
+      "status": "ok",
+      "ats": "workable",
+      "feed_url": "https://apply.workable.com/funnel-leasing/",
+      "job_count": 4,
+      "error": null
+    },
+    {
+      "slug": "get-covered",
+      "name": "Get Covered",
+      "status": "ok",
+      "ats": "rippling",
+      "feed_url": "https://ats.rippling.com/get-covered-insurance/jobs",
+      "job_count": 4,
+      "error": null
+    },
+    {
+      "slug": "gigstreem",
+      "name": "GiGstreem",
+      "status": "ok",
+      "ats": "adp",
+      "feed_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f8c1db06-b34b-4e23-aa98-06aa442464da&ccId=9201825946172_3&lang=en_US",
+      "job_count": 3,
+      "error": null
+    },
+    {
+      "slug": "gradient-2-82a28f52-37a9-4fc3-9057-cbcf87d78e14",
+      "name": "Gradient",
+      "status": "error",
+      "ats": "rippling",
+      "feed_url": "https://ats.rippling.com/gradientcomfort/jobs",
+      "job_count": 0,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "slug": "habi",
+      "name": "Habi",
+      "status": "unsupported",
+      "ats": "other",
+      "feed_url": "https://magneto365.com",
+      "job_count": 0,
+      "error": "uncovered"
+    },
+    {
+      "slug": "handoff-2-2276278c-091f-4396-89e3-0ce7ae0a7121",
+      "name": "Handoff",
+      "status": "ok",
+      "ats": "lever",
+      "feed_url": "https://api.lever.co/v0/postings/handoff",
+      "job_count": 11,
+      "error": null
+    },
+    {
+      "slug": "happyco-2-5b490b28-d0ed-4bc4-8b1c-91c17146a6e8",
+      "name": "HappyCo",
+      "status": "ok",
+      "ats": "lever",
+      "feed_url": "https://api.lever.co/v0/postings/happyco",
+      "job_count": 3,
+      "error": null
+    },
+    {
+      "slug": "hardhat-robotics-2",
+      "name": "Hardhat Robotics",
+      "status": "ok",
+      "ats": "html",
+      "feed_url": "https://hardhat-robotics.com/careers",
+      "job_count": 3,
+      "error": null
+    },
+    {
+      "slug": "higharc",
+      "name": "Higharc",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/Higharc",
+      "job_count": 6,
+      "error": null
+    },
+    {
+      "slug": "hippo-insurance-2",
+      "name": "Hippo Insurance",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/hippo70/jobs",
+      "job_count": 23,
+      "error": null
+    },
+    {
+      "slug": "homebound",
+      "name": "Homebound",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/Homebound",
+      "job_count": 7,
+      "error": null
+    },
+    {
+      "slug": "hometree",
+      "name": "Hometree",
+      "status": "ok",
+      "ats": "teamtailor",
+      "feed_url": "https://hometree-1690194722.teamtailor.com/jobs",
+      "job_count": 7,
+      "error": null
+    },
+    {
+      "slug": "honest-networks",
+      "name": "Honest Networks",
+      "status": "zero_jobs",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/honestnetworks/jobs",
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "housecanary",
+      "name": "HouseCanary",
+      "status": "unsupported",
+      "ats": "other",
+      "feed_url": "https://housecanary.com",
+      "job_count": 0,
+      "error": "uncovered"
+    },
+    {
+      "slug": "huspy",
+      "name": "Huspy",
+      "status": "unsupported",
+      "ats": "other",
+      "feed_url": "https://revolutpeople.com",
+      "job_count": 0,
+      "error": "uncovered"
+    },
+    {
+      "slug": "icon",
+      "name": "ICON",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/iconcareers/jobs",
+      "job_count": 57,
+      "error": null
+    },
+    {
+      "slug": "industrious",
+      "name": "Industrious",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/industrious",
+      "job_count": 84,
+      "error": null
+    },
+    {
+      "slug": "infogrid",
+      "name": "Infogrid",
+      "status": "zero_jobs",
+      "ats": "workable",
+      "feed_url": "https://apply.workable.com/infogrid/",
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "jobber",
+      "name": "Jobber",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/jobber",
+      "job_count": 41,
+      "error": null
+    },
+    {
+      "slug": "join-digital-2-c3eb4167-1c82-4aad-a606-99fc5e0c50f0",
+      "name": "Join Digital",
+      "status": "zero_jobs",
+      "ats": "bamboohr",
+      "feed_url": "https://joindigital.bamboohr.com/careers",
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "jones",
+      "name": "Jones",
+      "status": "unsupported",
+      "ats": "other",
+      "feed_url": "https://linkedin.com",
+      "job_count": 0,
+      "error": "uncovered"
+    },
+    {
+      "slug": "juniper-square",
+      "name": "Juniper Square",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/junipersquare",
+      "job_count": 41,
+      "error": null
+    },
+    {
+      "slug": "kasa-living",
+      "name": "Kasa Living",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/kasa/jobs",
+      "job_count": 24,
+      "error": null
+    },
+    {
+      "slug": "kiwi-2",
+      "name": "KIWI",
+      "status": "ok",
+      "ats": "personio",
+      "feed_url": "https://kiwi.jobs.personio.de/",
+      "job_count": 1,
+      "error": null
+    },
+    {
+      "slug": "knotel-2",
+      "name": "Knotel",
+      "status": "zero_jobs",
+      "ats": "workable",
+      "feed_url": "https://apply.workable.com/knotel/",
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "kwant-ai",
+      "name": "Kwant.ai",
+      "status": "ok",
+      "ats": "html",
+      "feed_url": "https://www.kwant.ai/careers",
+      "job_count": 1,
+      "error": null
+    },
+    {
+      "slug": "latch-com",
+      "name": "Latch",
+      "status": "ok",
+      "ats": "rippling",
+      "feed_url": "https://ats.rippling.com/door/jobs",
+      "job_count": 5,
+      "error": null
+    },
+    {
+      "slug": "leko-labs",
+      "name": "Leko Labs",
+      "status": "unsupported",
+      "ats": "other",
+      "feed_url": "https://tally.so",
+      "job_count": 0,
+      "error": "uncovered"
+    },
+    {
+      "slug": "lessen",
+      "name": "Lessen",
+      "status": "ok",
+      "ats": "lever",
+      "feed_url": "https://api.lever.co/v0/postings/lessen",
+      "job_count": 90,
+      "error": null
+    },
+    {
+      "slug": "luxwall-2",
+      "name": "LuxWall",
+      "status": "ok",
+      "ats": "html",
+      "feed_url": "https://www.luxwall.com/careers/",
+      "job_count": 2,
+      "error": null
+    },
+    {
+      "slug": "matterport",
+      "name": "Matterport",
+      "status": "ok",
+      "ats": "eightfold",
+      "feed_url": "https://costar.eightfold.ai/careers?domain=costar.com",
+      "job_count": 84,
+      "error": null
+    },
+    {
+      "slug": "measurabl",
+      "name": "Measurabl",
+      "status": "error",
+      "ats": "rippling",
+      "feed_url": "https://ats.rippling.com/measurabljobs/jobs",
+      "job_count": 0,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "slug": "metropolis-2",
+      "name": "Metropolis",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/metropolis/jobs",
+      "job_count": 94,
+      "error": null
+    },
+    {
+      "slug": "milo-2-834719f8-c4ef-475b-a907-f285d2430059",
+      "name": "Milo",
+      "status": "zero_jobs",
+      "ats": "lever",
+      "feed_url": "https://api.lever.co/v0/postings/milocredit",
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "mission-zero-2",
+      "name": "Mission Zero",
+      "status": "error",
+      "ats": "rippling",
+      "feed_url": "https://ats.rippling.com/mission-zero-technologies/jobs",
+      "job_count": 0,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "slug": "morty",
+      "name": "Morty",
+      "status": "unconfigured",
+      "ats": null,
+      "feed_url": null,
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "mri-software",
+      "name": "Mri Software",
+      "status": "ok",
+      "ats": "workday",
+      "feed_url": "https://mrisoftware.wd501.myworkdayjobs.com/External_CareerSite",
+      "job_count": 82,
+      "error": null
+    },
+    {
+      "slug": "naya-homes",
+      "name": "Naya Homes",
+      "status": "ok",
+      "ats": "manatal",
+      "feed_url": "https://www.careers-page.com/naya-homes",
+      "job_count": 1,
+      "error": null
+    },
+    {
+      "slug": "neighbor",
+      "name": "Neighbor",
+      "status": "ok",
+      "ats": "lever",
+      "feed_url": "https://api.lever.co/v0/postings/neighbor",
+      "job_count": 10,
+      "error": null
+    },
+    {
+      "slug": "nesto",
+      "name": "Nesto",
+      "status": "ok",
+      "ats": "rippling",
+      "feed_url": "https://ats.rippling.com/nesto/jobs",
+      "job_count": 27,
+      "error": null
+    },
+    {
+      "slug": "novarc-technologies",
+      "name": "Novarc Technologies",
+      "status": "unconfigured",
+      "ats": null,
+      "feed_url": null,
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "obie-2-19ff8df1-8ba3-4459-b7b6-3792ced58766",
+      "name": "Obie",
+      "status": "ok",
+      "ats": "rippling",
+      "feed_url": "https://ats.rippling.com/obie/jobs",
+      "job_count": 4,
+      "error": null
+    },
+    {
+      "slug": "officernd",
+      "name": "OfficeRnD",
+      "status": "ok",
+      "ats": "bamboohr",
+      "feed_url": "https://officernd.bamboohr.com/careers",
+      "job_count": 7,
+      "error": null
+    },
+    {
+      "slug": "okibo",
+      "name": "Okibo",
+      "status": "unconfigured",
+      "ats": null,
+      "feed_url": null,
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "opendoor",
+      "name": "Opendoor",
+      "status": "ok",
+      "ats": "rippling",
+      "feed_url": "https://ats.rippling.com/opendoor/jobs",
+      "job_count": 57,
+      "error": null
+    },
+    {
+      "slug": "openspace",
+      "name": "OpenSpace",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/openspace/jobs",
+      "job_count": 11,
+      "error": null
+    },
+    {
+      "slug": "optiwatt-2",
+      "name": "Optiwatt",
+      "status": "zero_jobs",
+      "ats": "workable",
+      "feed_url": "https://apply.workable.com/optiwatt/",
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe",
+      "name": "Orchard",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/orchard/jobs",
+      "job_count": 23,
+      "error": null
+    },
+    {
+      "slug": "outcome-2-26ad76b4-4ef0-4904-ae71-f6e87bc0f14f",
+      "name": "Outcome",
+      "status": "unsupported",
+      "ats": "other",
+      "feed_url": "https://octo.apps.dev.outcomelabs.ai",
+      "job_count": 0,
+      "error": "uncovered"
+    },
+    {
+      "slug": "pacaso",
+      "name": "Pacaso",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/pacaso/jobs",
+      "job_count": 5,
+      "error": null
+    },
+    {
+      "slug": "paces-yc-s22-2",
+      "name": "Paces (YC S22)",
+      "status": "ok",
+      "ats": "gem",
+      "feed_url": "https://jobs.gem.com/paces",
+      "job_count": 7,
+      "error": null
+    },
+    {
+      "slug": "padsplit",
+      "name": "PadSplit",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/padsplitinc/jobs",
+      "job_count": 4,
+      "error": null
+    },
+    {
+      "slug": "paintjet",
+      "name": "PaintJet",
+      "status": "zero_jobs",
+      "ats": "breezy",
+      "feed_url": "https://paintjet.breezy.hr/",
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "paritygo-com",
+      "name": "Parity",
+      "status": "ok",
+      "ats": "jazzhr",
+      "feed_url": "https://parity.applytojob.com/apply/jobs",
+      "job_count": 3,
+      "error": null
+    },
+    {
+      "slug": "parspec",
+      "name": "Parspec",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/parspec",
+      "job_count": 13,
+      "error": null
+    },
+    {
+      "slug": "path-robotics",
+      "name": "Path Robotics",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/pathrobotics/jobs",
+      "job_count": 77,
+      "error": null
+    },
+    {
+      "slug": "permitflow",
+      "name": "PermitFlow",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/permitflow",
+      "job_count": 26,
+      "error": null
+    },
+    {
+      "slug": "petscreening-2",
+      "name": "PetScreening",
+      "status": "ok",
+      "ats": "rippling",
+      "feed_url": "https://ats.rippling.com/pet-screening-job-board/jobs",
+      "job_count": 1,
+      "error": null
+    },
+    {
+      "slug": "pigello",
+      "name": "Pigello",
+      "status": "ok",
+      "ats": "teamtailor",
+      "feed_url": "https://karriar.pigello.se/jobs",
+      "job_count": 1,
+      "error": null
+    },
+    {
+      "slug": "placemakr",
+      "name": "Placemakr",
+      "status": "ok",
+      "ats": "lever",
+      "feed_url": "https://api.lever.co/v0/postings/placemakr",
+      "job_count": 14,
+      "error": null
+    },
+    {
+      "slug": "placer-ai-2",
+      "name": "Placer.ai",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/placerlabs/jobs",
+      "job_count": 17,
+      "error": null
+    },
+    {
+      "slug": "plentify",
+      "name": "Plentify",
+      "status": "unconfigured",
+      "ats": null,
+      "feed_url": null,
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "polly",
+      "name": "Polly",
+      "status": "unconfigured",
+      "ats": null,
+      "feed_url": null,
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "predictap",
+      "name": "PredictAP",
+      "status": "ok",
+      "ats": "html",
+      "feed_url": "https://www.predictap.com/careers",
+      "job_count": 2,
+      "error": null
+    },
+    {
+      "slug": "procore-2",
+      "name": "Procore",
+      "status": "ok",
+      "ats": "sitemap",
+      "feed_url": "https://careers.procore.com",
+      "job_count": 105,
+      "error": null
+    },
+    {
+      "slug": "promise-robotics",
+      "name": "Promise Robotics",
+      "status": "ok",
+      "ats": "lever",
+      "feed_url": "https://api.lever.co/v0/postings/promiserobotics",
+      "job_count": 18,
+      "error": null
+    },
+    {
+      "slug": "pronto-housing",
+      "name": "Pronto Housing",
+      "status": "unconfigured",
+      "ats": null,
+      "feed_url": null,
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "proof-2-a240648d-0d16-487f-8365-5b6001d51bcd",
+      "name": "Proof",
+      "status": "ok",
+      "ats": "lever",
+      "feed_url": "https://api.lever.co/v0/postings/proof",
+      "job_count": 3,
+      "error": null
+    },
+    {
+      "slug": "proper-2",
+      "name": "Proper",
+      "status": "ok",
+      "ats": "lever",
+      "feed_url": "https://api.lever.co/v0/postings/proper",
+      "job_count": 3,
+      "error": null
+    },
+    {
+      "slug": "qualis-flow",
+      "name": "Qualis Flow",
+      "status": "ok",
+      "ats": "html",
+      "feed_url": "https://www.qualisflow.com/careers",
+      "job_count": 3,
+      "error": null
+    },
+    {
+      "slug": "re-leased-2",
+      "name": "Re-Leased",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/released/jobs",
+      "job_count": 9,
+      "error": null
+    },
+    {
+      "slug": "real-estate-business-analytics",
+      "name": "Real Estate Business Analytics",
+      "status": "unsupported",
+      "ats": "other",
+      "feed_url": "https://getreba.com",
+      "job_count": 0,
+      "error": "uncovered"
+    },
+    {
+      "slug": "realpage",
+      "name": "RealPage",
+      "status": "unsupported",
+      "ats": "other",
+      "feed_url": "https://careers-realpagepms.icims.com",
+      "job_count": 0,
+      "error": "uncovered"
+    },
+    {
+      "slug": "roadrunner-2",
+      "name": "RoadRunner",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/roadrunner/jobs",
+      "job_count": 2,
+      "error": null
+    },
+    {
+      "slug": "roofstock-2",
+      "name": "Roofstock ",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/roofstock/jobs",
+      "job_count": 13,
+      "error": null
+    },
+    {
+      "slug": "runwise-2",
+      "name": "Runwise",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/runwise/jobs",
+      "job_count": 4,
+      "error": null
+    },
+    {
+      "slug": "scythe-robotics",
+      "name": "Scythe Robotics",
+      "status": "unconfigured",
+      "ats": null,
+      "feed_url": null,
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "servicetitan",
+      "name": "ServiceTitan",
+      "status": "zero_jobs",
+      "ats": "workday",
+      "feed_url": "https://servicetitan.wd1.myworkdayjobs.com/ServiceTitan",
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "setpoint-2",
+      "name": "Setpoint",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/setpoint/jobs",
+      "job_count": 7,
+      "error": null
+    },
+    {
+      "slug": "showroom-2",
+      "name": "Showroom",
+      "status": "ok",
+      "ats": "workable",
+      "feed_url": "https://apply.workable.com/vestahome/",
+      "job_count": 29,
+      "error": null
+    },
+    {
+      "slug": "shyft-power-solutions",
+      "name": "SHYFT Power Solutions",
+      "status": "unconfigured",
+      "ats": null,
+      "feed_url": null,
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "side-2-ca83d1f5-ca36-44bf-a69a-cd68545259b7",
+      "name": "Side",
+      "status": "ok",
+      "ats": "lever",
+      "feed_url": "https://api.lever.co/v0/postings/sideinc",
+      "job_count": 3,
+      "error": null
+    },
+    {
+      "slug": "smartrent",
+      "name": "SmartRent",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/smartrent/jobs",
+      "job_count": 5,
+      "error": null
+    },
+    {
+      "slug": "snapdocs",
+      "name": "Snapdocs",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/snapdocs",
+      "job_count": 2,
+      "error": null
+    },
+    {
+      "slug": "snappt",
+      "name": "Snappt",
+      "status": "ok",
+      "ats": "jazzhr",
+      "feed_url": "https://snapptinc.applytojob.com/apply/jobs",
+      "job_count": 3,
+      "error": null
+    },
+    {
+      "slug": "snaptrude-2",
+      "name": "Snaptrude",
+      "status": "unconfigured",
+      "ats": null,
+      "feed_url": null,
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "solarcycle",
+      "name": "SOLARCYCLE",
+      "status": "unconfigured",
+      "ats": null,
+      "feed_url": null,
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "sonder",
+      "name": "Sonder",
+      "status": "ok",
+      "ats": "workday",
+      "feed_url": "https://sonder.wd1.myworkdayjobs.com/Join_Sonder",
+      "job_count": 39,
+      "error": null
+    },
+    {
+      "slug": "source-2-a9212292-2aac-48d8-9776-c1b285d105e6",
+      "name": "Source",
+      "status": "ok",
+      "ats": "rippling",
+      "feed_url": "https://ats.rippling.com/source/jobs",
+      "job_count": 8,
+      "error": null
+    },
+    {
+      "slug": "span-2",
+      "name": "SPAN",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/span",
+      "job_count": 36,
+      "error": null
+    },
+    {
+      "slug": "stackpoint-ventures",
+      "name": "Stackpoint Ventures",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/stackpointstudioinc/jobs",
+      "job_count": 3,
+      "error": null
+    },
+    {
+      "slug": "steadily",
+      "name": "Steadily",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/Steadily",
+      "job_count": 28,
+      "error": null
+    },
+    {
+      "slug": "sundae",
+      "name": "Sundae",
+      "status": "zero_jobs",
+      "ats": "bamboohr",
+      "feed_url": "https://sundae.bamboohr.com/careers",
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "taskeasy",
+      "name": "TaskEasy",
+      "status": "ok",
+      "ats": "lever",
+      "feed_url": "https://api.lever.co/v0/postings/workwave",
+      "job_count": 18,
+      "error": null
+    },
+    {
+      "slug": "thalo-labs",
+      "name": "Thalo Labs",
+      "status": "ok",
+      "ats": "lever",
+      "feed_url": "https://api.lever.co/v0/postings/thalolabs",
+      "job_count": 2,
+      "error": null
+    },
+    {
+      "slug": "tomo-3-652fd7ab-7a2a-40ce-8fd9-f4461ea484f4",
+      "name": "Tomo",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/tomo",
+      "job_count": 11,
+      "error": null
+    },
+    {
+      "slug": "toolbx",
+      "name": "TOOLBX",
+      "status": "ok",
+      "ats": "bamboohr",
+      "feed_url": "https://toolbx.bamboohr.com/careers",
+      "job_count": 9,
+      "error": null
+    },
+    {
+      "slug": "travtus-2",
+      "name": "Travtus",
+      "status": "ok",
+      "ats": "teamtailor",
+      "feed_url": "https://travtus.teamtailor.com/jobs",
+      "job_count": 3,
+      "error": null
+    },
+    {
+      "slug": "truehold",
+      "name": "Truehold",
+      "status": "unconfigured",
+      "ats": null,
+      "feed_url": null,
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "trunk-tools-2-e8102c0f-040a-40ca-84f3-0079f44031a4",
+      "name": "Trunk Tools",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/Trunk%20Tools",
+      "job_count": 9,
+      "error": null
+    },
+    {
+      "slug": "unacast",
+      "name": "Unacast",
+      "status": "zero_jobs",
+      "ats": "bamboohr",
+      "feed_url": "https://unacast.bamboohr.com/careers",
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "upcodes",
+      "name": "UpCodes",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/UpCodes",
+      "job_count": 4,
+      "error": null
+    },
+    {
+      "slug": "urbint",
+      "name": "Urbint",
+      "status": "ok",
+      "ats": "workday",
+      "feed_url": "https://itron.wd5.myworkdayjobs.com/Itron",
+      "job_count": 62,
+      "error": null
+    },
+    {
+      "slug": "urbio",
+      "name": "Urbio",
+      "status": "unsupported",
+      "ats": "other",
+      "feed_url": "https://urb.io",
+      "job_count": 0,
+      "error": "uncovered"
+    },
+    {
+      "slug": "valon-technologies",
+      "name": "Valon Technologies",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/Valon",
+      "job_count": 28,
+      "error": null
+    },
+    {
+      "slug": "veev",
+      "name": "Veev",
+      "status": "ok",
+      "ats": "breezy",
+      "feed_url": "https://veev.breezy.hr/",
+      "job_count": 5,
+      "error": null
+    },
+    {
+      "slug": "vendorpm",
+      "name": "VendorPM",
+      "status": "zero_jobs",
+      "ats": "workable",
+      "feed_url": "https://apply.workable.com/vendorpm/",
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "vergesense",
+      "name": "VergeSense",
+      "status": "ok",
+      "ats": "lever",
+      "feed_url": "https://api.lever.co/v0/postings/vergesense",
+      "job_count": 3,
+      "error": null
+    },
+    {
+      "slug": "vesta-2-dff8cb60-f56a-4af2-820b-f1c130e10fd7",
+      "name": "Vesta",
+      "status": "ok",
+      "ats": "ashby",
+      "feed_url": "https://api.ashbyhq.com/posting-api/job-board/vesta",
+      "job_count": 8,
+      "error": null
+    },
+    {
+      "slug": "voliro",
+      "name": "Voliro",
+      "status": "ok",
+      "ats": "bamboohr",
+      "feed_url": "https://voliroar.bamboohr.com/careers",
+      "job_count": 2,
+      "error": null
+    },
+    {
+      "slug": "vontive",
+      "name": "Vontive",
+      "status": "ok",
+      "ats": "breezy",
+      "feed_url": "https://vontive.breezy.hr/",
+      "job_count": 8,
+      "error": null
+    },
+    {
+      "slug": "vts-2",
+      "name": "VTS",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/vts/jobs",
+      "job_count": 6,
+      "error": null
+    },
+    {
+      "slug": "wheelhouse",
+      "name": "Wheelhouse",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/wheelhouse/jobs",
+      "job_count": 1,
+      "error": null
+    },
+    {
+      "slug": "wiredscore",
+      "name": "WiredScore",
+      "status": "unsupported",
+      "ats": "other",
+      "feed_url": "https://wiredscore.careers.hibob.com",
+      "job_count": 0,
+      "error": "uncovered"
+    },
+    {
+      "slug": "yardi-2-b0871c04-9f9d-4ed4-a421-a5f22298da74",
+      "name": "Yardi",
+      "status": "unsupported",
+      "ats": "other",
+      "feed_url": "https://careers.yardi.com",
+      "job_count": 0,
+      "error": "uncovered"
+    },
+    {
+      "slug": "yave-2",
+      "name": "Yave",
+      "status": "unsupported",
+      "ats": "other",
+      "feed_url": "https://app.worky.mx",
+      "job_count": 0,
+      "error": "uncovered"
+    },
+    {
+      "slug": "zacua-ventures-2",
+      "name": "Zacua Ventures",
+      "status": "unconfigured",
+      "ats": null,
+      "feed_url": null,
+      "job_count": 0,
+      "error": null
+    },
+    {
+      "slug": "zillow",
+      "name": "Zillow",
+      "status": "ok",
+      "ats": "workday",
+      "feed_url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External",
+      "job_count": 216,
+      "error": null
+    },
+    {
+      "slug": "zuma",
+      "name": "Zuma",
+      "status": "ok",
+      "ats": "greenhouse",
+      "feed_url": "https://boards-api.greenhouse.io/v1/boards/venncity/jobs",
+      "job_count": 11,
+      "error": null
+    },
+    {
+      "slug": "zumper",
+      "name": "Zumper",
+      "status": "error",
+      "ats": "rippling",
+      "feed_url": "https://ats.rippling.com/zumper/jobs",
+      "job_count": 0,
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ]
+}
