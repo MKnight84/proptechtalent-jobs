@@ -136,9 +136,47 @@ def run_viewport(page, name, size):
     page.wait_for_timeout(250)
     check("768" in page.locator("#showing").inner_text(), f"{name}: cleared search back to 768")
 
-    # Open drawer via first card
+    if name == "mobile":
+        overflow = page.evaluate(
+            "() => ({ sw: document.documentElement.scrollWidth, iw: window.innerWidth })"
+        )
+        check(
+            overflow["sw"] <= overflow["iw"],
+            f"{name}: zero horizontal overflow (scrollWidth={overflow['sw']} innerWidth={overflow['iw']})",
+        )
+
+    # Open drawer on a resume candidate so all CTAs are visible
+    open_filters()
+    page.locator('input[data-quick="resumeOnly"]').check()
+    page.wait_for_timeout(200)
+    close_filters()
     page.locator(".candidate-card").first.click()
     page.wait_for_selector("#candidate-drawer.open")
+    page.wait_for_timeout(350)  # let slide transition finish
+
+    bounds = page.evaluate(
+        """() => {
+          const el = document.getElementById('candidate-drawer');
+          const r = el.getBoundingClientRect();
+          return { right: r.right, left: r.left, top: r.top, width: r.width, height: r.height,
+                   iw: window.innerWidth, ih: window.innerHeight };
+        }"""
+    )
+    check(bounds["right"] <= bounds["iw"] + 1, f"{name}: drawer right <= viewport ({bounds})")
+    if name == "desktop":
+        check(bounds["width"] >= 480, f"{name}: drawer width >= 480 (got {bounds['width']})")
+        check(bounds["top"] >= 50, f"{name}: drawer sits below header (top={bounds['top']})")
+        check(
+            page.locator("#view-linkedin").is_visible()
+            and page.locator("#request-resume").is_visible()
+            and page.locator("#copy-link").is_visible()
+            and page.locator("#drawer-close").is_visible(),
+            f"{name}: drawer CTAs + close visible",
+        )
+        page.screenshot(path=str(ART / "candidates-drawer-desktop.png"), full_page=False)
+    if name == "mobile":
+        page.screenshot(path=str(ART / "candidates-mobile-drawer.png"), full_page=False)
+
     check(page.locator("#candidate-drawer.open").count() == 1, f"{name}: drawer opens")
     check("candidate=" in page.url, f"{name}: URL syncs candidate id")
     linkedin = page.locator("#view-linkedin")
@@ -146,19 +184,6 @@ def run_viewport(page, name, size):
     href = linkedin.get_attribute("href") or ""
     check(href.startswith("https://www.linkedin.com/in/"), f"{name}: LinkedIn URL ok ({href})")
 
-    # Screenshot drawer desktop / mobile
-    if name == "desktop":
-        page.screenshot(path=str(ART / "candidates-drawer-desktop.png"), full_page=False)
-
-    # Request resume if available — find a resume candidate
-    page.keyboard.press("Escape")
-    page.wait_for_timeout(250)
-    open_filters()
-    page.locator('input[data-quick="resumeOnly"]').check()
-    page.wait_for_timeout(200)
-    close_filters()
-    page.locator(".candidate-card").first.click()
-    page.wait_for_selector("#candidate-drawer.open")
     page.locator("#request-resume").click()
     page.wait_for_selector("#resume-callout:not([hidden])")
     ref = page.locator("#resume-ref").inner_text().strip()
@@ -167,26 +192,35 @@ def run_viewport(page, name, size):
     # Arrow navigation
     before = page.url
     page.keyboard.press("ArrowDown")
-    page.wait_for_timeout(200)
+    page.wait_for_timeout(350)
     after = page.url
     check(before != after, f"{name}: ArrowDown navigates candidates")
 
     # Esc closes
     page.keyboard.press("Escape")
-    page.wait_for_timeout(250)
+    page.wait_for_timeout(350)
     check(page.locator("#candidate-drawer.open").count() == 0, f"{name}: Esc closes drawer")
     check("candidate=" not in page.url, f"{name}: Esc clears candidate param")
 
     # Deep link
     page.goto(BASE + "?candidate=" + ref, wait_until="networkidle")
     page.wait_for_selector("#candidate-drawer.open")
+    page.wait_for_timeout(350)
     check(page.locator("#candidate-drawer.open").count() == 1, f"{name}: deep link opens drawer")
     page.keyboard.press("Escape")
-    page.wait_for_timeout(200)
+    page.wait_for_timeout(250)
 
     # Reset filters for clean screenshot of list
     page.goto(BASE, wait_until="networkidle")
     page.wait_for_selector(".candidate-card")
+    if name == "mobile":
+        overflow2 = page.evaluate(
+            "() => ({ sw: document.documentElement.scrollWidth, iw: window.innerWidth })"
+        )
+        check(
+            overflow2["sw"] <= overflow2["iw"],
+            f"{name}: list view zero horizontal overflow ({overflow2})",
+        )
     if name == "desktop":
         page.screenshot(path=str(ART / "candidates-desktop.png"), full_page=False)
     if name == "mobile":
