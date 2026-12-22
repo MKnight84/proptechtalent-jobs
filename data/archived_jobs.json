@@ -1,0 +1,2427 @@
+[
+  {
+    "id": "ashby-17b5f86d-acee-4779-97de-dd2d825e56ce",
+    "title": "Account Executive, Outbound - Future Opportunities",
+    "company": "Jobber",
+    "company_slug": "jobber",
+    "locations": [
+      "Toronto",
+      "Vancouver",
+      "Kitchener-Waterloo",
+      "Edmonton"
+    ],
+    "remote": true,
+    "url": "https://jobs.ashbyhq.com/jobber/17b5f86d-acee-4779-97de-dd2d825e56ce",
+    "apply_url": "https://jobs.ashbyhq.com/jobber/17b5f86d-acee-4779-97de-dd2d825e56ce/application",
+    "posted": "2026-12-11",
+    "roles": [
+      "Sales & Business Development"
+    ],
+    "sectors": [
+      "CRE Technology",
+      "Industrial"
+    ],
+    "seniority": null,
+    "stage": "series_d",
+    "logo": "assets/logos/jobber.webp",
+    "comp": null,
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "non_job"
+  },
+  {
+    "id": "ashby-26625dc0-9990-49c5-a179-03324474e0ef",
+    "title": "Account Manager - Future Opportunities",
+    "company": "Jobber",
+    "company_slug": "jobber",
+    "locations": [
+      "Edmonton",
+      "Vancouver",
+      "Kitchener-Waterloo",
+      "Toronto"
+    ],
+    "remote": true,
+    "url": "https://jobs.ashbyhq.com/jobber/26625dc0-9990-49c5-a179-03324474e0ef",
+    "apply_url": "https://jobs.ashbyhq.com/jobber/26625dc0-9990-49c5-a179-03324474e0ef/application",
+    "posted": "2026-11-30",
+    "roles": [
+      "Sales & Business Development"
+    ],
+    "sectors": [
+      "CRE Technology",
+      "Industrial"
+    ],
+    "seniority": null,
+    "stage": "series_d",
+    "logo": "assets/logos/jobber.webp",
+    "comp": null,
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "non_job"
+  },
+  {
+    "id": "ashby-137717af-6044-49ae-b410-3419780d8fc9",
+    "title": "Product Support Specialist - Future Opportunities",
+    "company": "Jobber",
+    "company_slug": "jobber",
+    "locations": [
+      "Edmonton",
+      "Vancouver",
+      "Toronto"
+    ],
+    "remote": true,
+    "url": "https://jobs.ashbyhq.com/jobber/137717af-6044-49ae-b410-3419780d8fc9",
+    "apply_url": "https://jobs.ashbyhq.com/jobber/137717af-6044-49ae-b410-3419780d8fc9/application",
+    "posted": "2026-11-16",
+    "roles": [
+      "Customer Service"
+    ],
+    "sectors": [
+      "CRE Technology",
+      "Industrial"
+    ],
+    "seniority": null,
+    "stage": "series_d",
+    "logo": "assets/logos/jobber.webp",
+    "comp": null,
+    "first_seen": "2026-11-16",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "non_job"
+  },
+  {
+    "id": "gh-4739069005",
+    "title": "General Application",
+    "company": "Flex",
+    "company_slug": "flex-2-a5851101-9f65-4df0-921c-337b0808faf9",
+    "locations": [
+      "New York, NY; New York, United States; Remote - Global; Salt Lake City, UT; San Francisco, CA"
+    ],
+    "remote": true,
+    "url": "https://job-boards.greenhouse.io/flex/jobs/4739069005",
+    "apply_url": "https://job-boards.greenhouse.io/flex/jobs/4739069005",
+    "posted": "2026-09-29",
+    "roles": [],
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "office"
+    ],
+    "seniority": null,
+    "stage": "series_a",
+    "logo": "assets/logos/flex-2-a5851101-9f65-4df0-921c-337b0808faf9.webp",
+    "comp": null,
+    "first_seen": "2026-09-29",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "non_job"
+  },
+  {
+    "id": "lever-0b76b68a-a15b-4846-b6c3-9697ccffb52e",
+    "title": "Customer Service Representative (Homebody - Rent Reporting)",
+    "company": "Entrata",
+    "company_slug": "entrata",
+    "locations": [
+      "Logan, UT"
+    ],
+    "remote": false,
+    "url": "https://jobs.lever.co/entrata/0b76b68a-a15b-4846-b6c3-9697ccffb52e",
+    "apply_url": "https://jobs.lever.co/entrata/0b76b68a-a15b-4846-b6c3-9697ccffb52e/apply",
+    "posted": "2025-05-21",
+    "roles": [
+      "Marketing & Communications"
+    ],
+    "sectors": [],
+    "seniority": null,
+    "stage": "private_equity",
+    "logo": "assets/logos/entrata.webp",
+    "comp": {
+      "currency": "USD",
+      "min": 15.05,
+      "max": 23.65,
+      "period": "hour"
+    },
+    "first_seen": "2025-05-21",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-6907604",
+    "title": "Human Resources Business Partner",
+    "company": "EquipmentShare",
+    "company_slug": "equipmentshare",
+    "locations": [
+      "Columbia, MO (Headquarters)"
+    ],
+    "remote": false,
+    "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6907604",
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6907604",
+    "posted": "2025-05-21",
+    "roles": [
+      "People & HR"
+    ],
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "seniority": null,
+    "stage": "ipo",
+    "logo": "assets/logos/equipmentshare.webp",
+    "comp": null,
+    "first_seen": "2025-05-21",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-6907599",
+    "title": "Sales Enablement Specialist",
+    "company": "EquipmentShare",
+    "company_slug": "equipmentshare",
+    "locations": [
+      "Kansas City, KS (T3)"
+    ],
+    "remote": false,
+    "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6907599",
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6907599",
+    "posted": "2025-05-21",
+    "roles": [
+      "Sales & Business Development"
+    ],
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "seniority": null,
+    "stage": "ipo",
+    "logo": "assets/logos/equipmentshare.webp",
+    "comp": null,
+    "first_seen": "2025-05-21",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-6907593",
+    "title": "T3 Technology Support",
+    "company": "EquipmentShare",
+    "company_slug": "equipmentshare",
+    "locations": [
+      "Kansas City, KS (T3)"
+    ],
+    "remote": false,
+    "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6907593",
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6907593",
+    "posted": "2025-05-21",
+    "roles": [
+      "Customer Service"
+    ],
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "seniority": null,
+    "stage": "ipo",
+    "logo": "assets/logos/equipmentshare.webp",
+    "comp": null,
+    "first_seen": "2025-05-21",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-6907592",
+    "title": "Warehouse Technology Associate",
+    "company": "EquipmentShare",
+    "company_slug": "equipmentshare",
+    "locations": [
+      "Overland Park, KS (Telematics Warehouse)"
+    ],
+    "remote": false,
+    "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6907592",
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6907592",
+    "posted": "2025-05-21",
+    "roles": [
+      "Operations"
+    ],
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "seniority": "associate",
+    "stage": "ipo",
+    "logo": "assets/logos/equipmentshare.webp",
+    "comp": null,
+    "first_seen": "2025-05-21",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-6907590",
+    "title": "Business Intelligence Analyst",
+    "company": "EquipmentShare",
+    "company_slug": "equipmentshare",
+    "locations": [
+      "Columbia, MO (Headquarters)"
+    ],
+    "remote": false,
+    "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6907590",
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6907590",
+    "posted": "2025-05-21",
+    "roles": [
+      "Data Science"
+    ],
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "seniority": null,
+    "stage": "ipo",
+    "logo": "assets/logos/equipmentshare.webp",
+    "comp": null,
+    "first_seen": "2025-05-21",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-6907584",
+    "title": "Customer Support Specialist",
+    "company": "EquipmentShare",
+    "company_slug": "equipmentshare",
+    "locations": [
+      "Columbia, MO (Headquarters)"
+    ],
+    "remote": false,
+    "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6907584",
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6907584",
+    "posted": "2025-05-21",
+    "roles": [
+      "Customer Service"
+    ],
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "seniority": null,
+    "stage": "ipo",
+    "logo": "assets/logos/equipmentshare.webp",
+    "comp": null,
+    "first_seen": "2025-05-21",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-6907583",
+    "title": "Fleet Operations Support",
+    "company": "EquipmentShare",
+    "company_slug": "equipmentshare",
+    "locations": [
+      "Columbia, MO (Headquarters)"
+    ],
+    "remote": false,
+    "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6907583",
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6907583",
+    "posted": "2025-05-21",
+    "roles": [
+      "Customer Service"
+    ],
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "seniority": null,
+    "stage": "ipo",
+    "logo": "assets/logos/equipmentshare.webp",
+    "comp": null,
+    "first_seen": "2025-05-21",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-6901489",
+    "title": "Collections Specialist",
+    "company": "EquipmentShare",
+    "company_slug": "equipmentshare",
+    "locations": [
+      "Columbia, MO (Headquarters)"
+    ],
+    "remote": false,
+    "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6901489",
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6901489",
+    "posted": "2025-05-20",
+    "roles": [],
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "seniority": null,
+    "stage": "ipo",
+    "logo": "assets/logos/equipmentshare.webp",
+    "comp": null,
+    "first_seen": "2025-05-20",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-6901483",
+    "title": "IT Support Specialist",
+    "company": "EquipmentShare",
+    "company_slug": "equipmentshare",
+    "locations": [
+      "Columbia, MO (Headquarters)"
+    ],
+    "remote": false,
+    "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6901483",
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6901483",
+    "posted": "2025-05-20",
+    "roles": [
+      "Customer Service"
+    ],
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "seniority": null,
+    "stage": "ipo",
+    "logo": "assets/logos/equipmentshare.webp",
+    "comp": null,
+    "first_seen": "2025-05-20",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-6901389",
+    "title": "Production Associate",
+    "company": "EquipmentShare",
+    "company_slug": "equipmentshare",
+    "locations": [
+      "Moberly, MO (Industrial & Upfitting)"
+    ],
+    "remote": false,
+    "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6901389",
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6901389",
+    "posted": "2025-05-20",
+    "roles": [
+      "Other Engineering"
+    ],
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "seniority": "associate",
+    "stage": "ipo",
+    "logo": "assets/logos/equipmentshare.webp",
+    "comp": null,
+    "first_seen": "2025-05-20",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-6900544",
+    "title": "Financial Data Analyst",
+    "company": "EquipmentShare",
+    "company_slug": "equipmentshare",
+    "locations": [
+      "Chicago, IL (Southwest)"
+    ],
+    "remote": false,
+    "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6900544",
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6900544",
+    "posted": "2025-05-20",
+    "roles": [
+      "Data Science"
+    ],
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "seniority": null,
+    "stage": "ipo",
+    "logo": "assets/logos/equipmentshare.webp",
+    "comp": null,
+    "first_seen": "2025-05-20",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-6900534",
+    "title": "Future Warranty Administrator",
+    "company": "EquipmentShare",
+    "company_slug": "equipmentshare",
+    "locations": [
+      "Columbia, MO (Headquarters)"
+    ],
+    "remote": false,
+    "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6900534",
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6900534",
+    "posted": "2025-05-20",
+    "roles": [
+      "Administration"
+    ],
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "seniority": null,
+    "stage": "ipo",
+    "logo": "assets/logos/equipmentshare.webp",
+    "comp": null,
+    "first_seen": "2025-05-20",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-6900491",
+    "title": "Senior Accountant",
+    "company": "EquipmentShare",
+    "company_slug": "equipmentshare",
+    "locations": [
+      "Columbia, MO (Headquarters)"
+    ],
+    "remote": false,
+    "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6900491",
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6900491",
+    "posted": "2025-05-20",
+    "roles": [
+      "Accounting & Finance"
+    ],
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "seniority": "senior",
+    "stage": "ipo",
+    "logo": "assets/logos/equipmentshare.webp",
+    "comp": null,
+    "first_seen": "2025-05-20",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-6899691",
+    "title": "Opportunities for Hiring our Heroes",
+    "company": "EquipmentShare",
+    "company_slug": "equipmentshare",
+    "locations": [
+      "Columbia, MO (Headquarters)"
+    ],
+    "remote": false,
+    "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6899691",
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6899691",
+    "posted": "2025-05-20",
+    "roles": [],
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "seniority": null,
+    "stage": "ipo",
+    "logo": "assets/logos/equipmentshare.webp",
+    "comp": null,
+    "first_seen": "2025-05-20",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "8f-446705754953",
+    "title": "Senior Product Manager, Leasing, CoStar Product",
+    "company": "CoStar Group",
+    "company_slug": "costar-group-2-b52708fb-0825-4fff-9a74-966b7660dfe0",
+    "locations": [
+      "Richmond, Virginia, United States of America"
+    ],
+    "remote": false,
+    "url": "https://costar.eightfold.ai/careers/job/446705754953",
+    "apply_url": "https://costar.eightfold.ai/careers/job/446705754953",
+    "posted": "2025-05-09",
+    "roles": [
+      "Product"
+    ],
+    "sectors": [],
+    "seniority": "senior",
+    "stage": "ipo",
+    "logo": "assets/logos/costar-group-2-b52708fb-0825-4fff-9a74-966b7660dfe0.webp",
+    "comp": null,
+    "first_seen": "2025-05-09",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-e3e061af-9c83-4db0-8e2f-0ac583102809",
+    "title": "Account Executive",
+    "company": "Handoff",
+    "company_slug": "handoff-2-2276278c-091f-4396-89e3-0ce7ae0a7121",
+    "locations": [
+      "Buenos Aires"
+    ],
+    "remote": false,
+    "url": "https://jobs.lever.co/handoff/e3e061af-9c83-4db0-8e2f-0ac583102809",
+    "apply_url": "https://jobs.lever.co/handoff/e3e061af-9c83-4db0-8e2f-0ac583102809/apply",
+    "posted": "2025-05-07",
+    "roles": [
+      "Sales & Business Development"
+    ],
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "seniority": null,
+    "stage": "series_unknown",
+    "logo": "assets/logos/handoff-2-2276278c-091f-4396-89e3-0ce7ae0a7121.webp",
+    "comp": null,
+    "first_seen": "2025-05-07",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-c3650d39-20eb-454e-97f8-4d38494e0fe6",
+    "title": "Senior Software Engineer, ROS",
+    "company": "Field Ai",
+    "company_slug": "field-ai-2-3bbdf553-940e-4863-822c-a4fae3d7bdbb",
+    "locations": [
+      "Irvine, CA",
+      "Peoria, Illinois"
+    ],
+    "remote": false,
+    "url": "https://jobs.lever.co/field-ai/c3650d39-20eb-454e-97f8-4d38494e0fe6",
+    "apply_url": "https://jobs.lever.co/field-ai/c3650d39-20eb-454e-97f8-4d38494e0fe6/apply",
+    "posted": "2025-05-02",
+    "roles": [
+      "Software Engineering"
+    ],
+    "sectors": [],
+    "seniority": "senior",
+    "stage": "series_unknown",
+    "logo": "assets/logos/field-ai-2-3bbdf553-940e-4863-822c-a4fae3d7bdbb.webp",
+    "comp": {
+      "currency": "USD",
+      "min": 180000,
+      "max": 250000,
+      "period": "year"
+    },
+    "first_seen": "2025-05-02",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-b5c366ba-fb11-4bdb-aaa5-8d2636eb45dd",
+    "title": "Head of Service Operations India",
+    "company": "Entrata",
+    "company_slug": "entrata",
+    "locations": [
+      "Pune, India"
+    ],
+    "remote": false,
+    "url": "https://jobs.lever.co/entrata/b5c366ba-fb11-4bdb-aaa5-8d2636eb45dd",
+    "apply_url": "https://jobs.lever.co/entrata/b5c366ba-fb11-4bdb-aaa5-8d2636eb45dd/apply",
+    "posted": "2025-04-29",
+    "roles": [
+      "Product"
+    ],
+    "sectors": [],
+    "seniority": "director",
+    "stage": "private_equity",
+    "logo": "assets/logos/entrata.webp",
+    "comp": null,
+    "first_seen": "2025-04-29",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "workable-F31313C213",
+    "title": "PitStop Leader (Maintenance Technician)",
+    "company": "Blueground",
+    "company_slug": "blueground",
+    "locations": [
+      "Athens, Attica, Greece"
+    ],
+    "remote": false,
+    "url": "https://apply.workable.com/j/F31313C213",
+    "apply_url": "https://apply.workable.com/j/F31313C213/apply",
+    "posted": "2025-04-23",
+    "roles": [
+      "Operations"
+    ],
+    "sectors": [],
+    "seniority": null,
+    "stage": "series_d",
+    "logo": "assets/logos/blueground.webp",
+    "comp": null,
+    "first_seen": "2025-04-23",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "ashby-4bff53fd-bd6b-4623-b9dd-3eb306907a9e",
+    "title": "Staff Software Engineer",
+    "company": "BuildOps",
+    "company_slug": "buildops",
+    "locations": [
+      "Los Angeles"
+    ],
+    "remote": true,
+    "url": "https://jobs.ashbyhq.com/buildops/4bff53fd-bd6b-4623-b9dd-3eb306907a9e",
+    "apply_url": "https://jobs.ashbyhq.com/buildops/4bff53fd-bd6b-4623-b9dd-3eb306907a9e/application",
+    "posted": "2025-04-05",
+    "roles": [
+      "Software Engineering"
+    ],
+    "sectors": [
+      "CRE Technology",
+      "Industrial"
+    ],
+    "seniority": "senior",
+    "stage": "series_c",
+    "logo": "assets/logos/buildops.webp",
+    "comp": {
+      "currency": "USD",
+      "min": 197000,
+      "max": 262000,
+      "period": "year"
+    },
+    "first_seen": "2025-04-05",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-73c30d65-3a05-4ba3-99b6-af2d2b13e85e",
+    "title": "Robotics Autonomy Engineer, Systems",
+    "company": "Field Ai",
+    "company_slug": "field-ai-2-3bbdf553-940e-4863-822c-a4fae3d7bdbb",
+    "locations": [
+      "Irvine, CA",
+      "Peoria, Illinois"
+    ],
+    "remote": false,
+    "url": "https://jobs.lever.co/field-ai/73c30d65-3a05-4ba3-99b6-af2d2b13e85e",
+    "apply_url": "https://jobs.lever.co/field-ai/73c30d65-3a05-4ba3-99b6-af2d2b13e85e/apply",
+    "posted": "2025-03-11",
+    "roles": [
+      "Other Engineering"
+    ],
+    "sectors": [],
+    "seniority": null,
+    "stage": "series_unknown",
+    "logo": "assets/logos/field-ai-2-3bbdf553-940e-4863-822c-a4fae3d7bdbb.webp",
+    "comp": {
+      "currency": "USD",
+      "min": 100000,
+      "max": 200000,
+      "period": "year"
+    },
+    "first_seen": "2025-03-11",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "ashby-e64b23fb-81f6-426f-a440-07ee7d7edd2d",
+    "title": "Robot Deployment Lead",
+    "company": "Built Robotics",
+    "company_slug": "built-robotics",
+    "locations": [
+      "Jobsites across the US"
+    ],
+    "remote": false,
+    "url": "https://jobs.ashbyhq.com/built-robotics/e64b23fb-81f6-426f-a440-07ee7d7edd2d",
+    "apply_url": "https://jobs.ashbyhq.com/built-robotics/e64b23fb-81f6-426f-a440-07ee7d7edd2d/application",
+    "posted": "2025-03-07",
+    "roles": [
+      "Operations"
+    ],
+    "sectors": [],
+    "seniority": "senior",
+    "stage": "series_c",
+    "logo": "assets/logos/built-robotics.webp",
+    "comp": null,
+    "first_seen": "2025-03-07",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-6501448003",
+    "title": "Sales Development Representative",
+    "company": "Placer.ai",
+    "company_slug": "placer-ai-2",
+    "locations": [
+      "Austin, Texas"
+    ],
+    "remote": false,
+    "url": "https://placer.ai/company/we-are-hiring/?gh_jid=6501448003",
+    "apply_url": "https://placer.ai/company/we-are-hiring/?gh_jid=6501448003",
+    "posted": "2025-03-06",
+    "roles": [
+      "Sales & Business Development"
+    ],
+    "sectors": [
+      "All Types",
+      "CRE Technology"
+    ],
+    "seniority": null,
+    "stage": "series_unknown",
+    "logo": "assets/logos/placer-ai-2.webp",
+    "comp": null,
+    "first_seen": "2025-03-06",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "tt-fa9bfd93-3737-4b9f-894f-67003085076d",
+    "title": "Customer Support Advisor",
+    "company": "Hometree",
+    "company_slug": "hometree",
+    "locations": [
+      "Stoke-on-Trent"
+    ],
+    "remote": false,
+    "url": "https://hometree-1690194722.teamtailor.com/jobs/5621382-customer-support-advisor",
+    "apply_url": "https://hometree-1690194722.teamtailor.com/jobs/5621382-customer-support-advisor",
+    "posted": "2025-02-28",
+    "roles": [
+      "Customer Service"
+    ],
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "seniority": null,
+    "stage": "acquisition",
+    "logo": "assets/logos/hometree.webp",
+    "comp": null,
+    "first_seen": "2025-02-28",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "tt-8213a0b9-f1d7-45ff-9be9-61cd46152bef",
+    "title": "Heat Pump Engineer (IMS)",
+    "company": "Hometree",
+    "company_slug": "hometree",
+    "locations": [
+      "Dronfield",
+      "Clackmannanshire",
+      "Dundee",
+      "Edinburgh",
+      "Falkirk",
+      "Glasgow",
+      "Stirling",
+      "Perth",
+      "West Lothian",
+      "Fife"
+    ],
+    "remote": false,
+    "url": "https://hometree-1690194722.teamtailor.com/jobs/5214471-heat-pump-engineer-ims",
+    "apply_url": "https://hometree-1690194722.teamtailor.com/jobs/5214471-heat-pump-engineer-ims",
+    "posted": "2024-11-18",
+    "roles": [],
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "seniority": null,
+    "stage": "acquisition",
+    "logo": "assets/logos/hometree.webp",
+    "comp": null,
+    "first_seen": "2024-11-18",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "tt-1353a177-8fba-40ea-8b1d-6d46060b3578",
+    "title": "Heating & Plumbing Engineer (IMS)",
+    "company": "Hometree",
+    "company_slug": "hometree",
+    "locations": [
+      "Dronfield",
+      "Clackmannanshire",
+      "Dundee",
+      "Edinburgh",
+      "Falkirk",
+      "Glasgow",
+      "Perth",
+      "Stirling",
+      "West Lothian",
+      "Fife"
+    ],
+    "remote": false,
+    "url": "https://hometree-1690194722.teamtailor.com/jobs/5214169-heating-plumbing-engineer-ims",
+    "apply_url": "https://hometree-1690194722.teamtailor.com/jobs/5214169-heating-plumbing-engineer-ims",
+    "posted": "2024-11-18",
+    "roles": [],
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "seniority": null,
+    "stage": "acquisition",
+    "logo": "assets/logos/hometree.webp",
+    "comp": null,
+    "first_seen": "2024-11-18",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-3249c2b9-c8cd-4365-a57d-7ab262bdec6d",
+    "title": "Onsite Property General Interest - Future Potential Openings",
+    "company": "Placemakr",
+    "company_slug": "placemakr",
+    "locations": [
+      "Various Locations"
+    ],
+    "remote": false,
+    "url": "https://jobs.lever.co/placemakr/3249c2b9-c8cd-4365-a57d-7ab262bdec6d",
+    "apply_url": "https://jobs.lever.co/placemakr/3249c2b9-c8cd-4365-a57d-7ab262bdec6d/apply",
+    "posted": "2024-11-07",
+    "roles": [
+      "Customer Service"
+    ],
+    "sectors": [
+      "CRE Technology",
+      "Hotel"
+    ],
+    "seniority": null,
+    "stage": "series_c",
+    "logo": "assets/logos/placemakr.webp",
+    "comp": null,
+    "first_seen": "2024-11-07",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-7704097002",
+    "title": "Licensed Real Estate Agent",
+    "company": "Orchard",
+    "company_slug": "orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe",
+    "locations": [
+      "Phoenix, Arizona, United States"
+    ],
+    "remote": false,
+    "url": "https://job-boards.greenhouse.io/orchard/jobs/7704097002",
+    "apply_url": "https://job-boards.greenhouse.io/orchard/jobs/7704097002",
+    "posted": "2024-10-28",
+    "roles": [
+      "Sales & Business Development"
+    ],
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "seniority": null,
+    "stage": "undisclosed",
+    "logo": "assets/logos/orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe.webp",
+    "comp": null,
+    "first_seen": "2024-10-28",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-7703930002",
+    "title": "Licensed Real Estate Agent",
+    "company": "Orchard",
+    "company_slug": "orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe",
+    "locations": [
+      "Nashville, Tennessee, United States"
+    ],
+    "remote": false,
+    "url": "https://job-boards.greenhouse.io/orchard/jobs/7703930002",
+    "apply_url": "https://job-boards.greenhouse.io/orchard/jobs/7703930002",
+    "posted": "2024-10-28",
+    "roles": [
+      "Sales & Business Development"
+    ],
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "seniority": null,
+    "stage": "undisclosed",
+    "logo": "assets/logos/orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe.webp",
+    "comp": null,
+    "first_seen": "2024-10-28",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-7675303002",
+    "title": "Licensed Real Estate Agent",
+    "company": "Orchard",
+    "company_slug": "orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe",
+    "locations": [
+      "San Diego, California, United States"
+    ],
+    "remote": false,
+    "url": "https://job-boards.greenhouse.io/orchard/jobs/7675303002",
+    "apply_url": "https://job-boards.greenhouse.io/orchard/jobs/7675303002",
+    "posted": "2024-10-14",
+    "roles": [
+      "Sales & Business Development"
+    ],
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "seniority": null,
+    "stage": "undisclosed",
+    "logo": "assets/logos/orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe.webp",
+    "comp": null,
+    "first_seen": "2024-10-14",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "ashby-c82252bc-b40f-451c-ae39-e4810bf0f121",
+    "title": "Strategic Sales Account Executive",
+    "company": "Trunk Tools",
+    "company_slug": "trunk-tools-2-e8102c0f-040a-40ca-84f3-0079f44031a4",
+    "locations": [
+      "Remote - US Time Zone",
+      "Austin"
+    ],
+    "remote": true,
+    "url": "https://jobs.ashbyhq.com/Trunk%20Tools/c82252bc-b40f-451c-ae39-e4810bf0f121",
+    "apply_url": "https://jobs.ashbyhq.com/Trunk%20Tools/c82252bc-b40f-451c-ae39-e4810bf0f121/application",
+    "posted": "2024-10-10",
+    "roles": [
+      "Sales & Business Development"
+    ],
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "seniority": null,
+    "stage": "series_b",
+    "logo": "assets/logos/trunk-tools-2-e8102c0f-040a-40ca-84f3-0079f44031a4.webp",
+    "comp": {
+      "currency": "USD",
+      "min": 110000,
+      "max": 150000,
+      "period": "year"
+    },
+    "first_seen": "2024-10-10",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-6181511",
+    "title": "SkillBridge Program",
+    "company": "EquipmentShare",
+    "company_slug": "equipmentshare",
+    "locations": [
+      "Tampa, FL"
+    ],
+    "remote": false,
+    "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6181511",
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=6181511",
+    "posted": "2024-08-19",
+    "roles": [],
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "seniority": null,
+    "stage": "ipo",
+    "logo": "assets/logos/equipmentshare.webp",
+    "comp": null,
+    "first_seen": "2024-08-19",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "ashby-34c3d9bf-0529-40f0-aee3-8947e1330868",
+    "title": "Senior Research Scientist",
+    "company": "EliseAI",
+    "company_slug": "eliseai",
+    "locations": [
+      "New York City"
+    ],
+    "remote": false,
+    "url": "https://jobs.ashbyhq.com/EliseAI/34c3d9bf-0529-40f0-aee3-8947e1330868",
+    "apply_url": "https://jobs.ashbyhq.com/EliseAI/34c3d9bf-0529-40f0-aee3-8947e1330868/application",
+    "posted": "2024-07-24",
+    "roles": [
+      "Data Science"
+    ],
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "seniority": "senior",
+    "stage": "series_f",
+    "logo": "assets/logos/eliseai.webp",
+    "comp": null,
+    "first_seen": "2024-07-24",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-94aa8bd7-fc5e-4464-91fe-5f7ec58f7539",
+    "title": "Virtual Maintenance Technician",
+    "company": "HappyCo",
+    "company_slug": "happyco-2-5b490b28-d0ed-4bc4-8b1c-91c17146a6e8",
+    "locations": [
+      "United States"
+    ],
+    "remote": true,
+    "url": "https://jobs.lever.co/happyco/94aa8bd7-fc5e-4464-91fe-5f7ec58f7539",
+    "apply_url": "https://jobs.lever.co/happyco/94aa8bd7-fc5e-4464-91fe-5f7ec58f7539/apply",
+    "posted": "2024-03-22",
+    "roles": [
+      "Operations"
+    ],
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "office"
+    ],
+    "seniority": null,
+    "stage": "private_equity",
+    "logo": "assets/logos/happyco-2-5b490b28-d0ed-4bc4-8b1c-91c17146a6e8.webp",
+    "comp": null,
+    "first_seen": "2024-03-22",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-a919ebf4-e8a0-4487-87a6-302b097d8270",
+    "title": "General Application",
+    "company": "Thalo Labs",
+    "company_slug": "thalo-labs",
+    "locations": [
+      "New York, NY"
+    ],
+    "remote": false,
+    "url": "https://jobs.lever.co/thalolabs/a919ebf4-e8a0-4487-87a6-302b097d8270",
+    "apply_url": "https://jobs.lever.co/thalolabs/a919ebf4-e8a0-4487-87a6-302b097d8270/apply",
+    "posted": "2024-03-21",
+    "roles": [],
+    "sectors": [
+      "CRE Technology",
+      "Industrial"
+    ],
+    "seniority": null,
+    "stage": "series_unknown",
+    "logo": "assets/logos/thalo-labs.webp",
+    "comp": null,
+    "first_seen": "2024-03-21",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "non_job"
+  },
+  {
+    "id": "gh-4228547007",
+    "title": "Capital Solutions Manager",
+    "company": "Setpoint",
+    "company_slug": "setpoint-2",
+    "locations": [
+      "Austin or New York (Hybrid)"
+    ],
+    "remote": false,
+    "url": "https://job-boards.greenhouse.io/setpoint/jobs/4228547007",
+    "apply_url": "https://job-boards.greenhouse.io/setpoint/jobs/4228547007",
+    "posted": "2024-01-29",
+    "roles": [],
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "seniority": null,
+    "stage": "series_b",
+    "logo": "assets/logos/setpoint-2.webp",
+    "comp": null,
+    "first_seen": "2024-01-29",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-ec44b2d5-088f-4f50-9fd1-8f5e7b6796c0",
+    "title": "Regional Vice President of Sales, Central Region (IC-Enterprise)",
+    "company": "Entrata",
+    "company_slug": "entrata",
+    "locations": [
+      "Dallas, TX"
+    ],
+    "remote": true,
+    "url": "https://jobs.lever.co/entrata/ec44b2d5-088f-4f50-9fd1-8f5e7b6796c0",
+    "apply_url": "https://jobs.lever.co/entrata/ec44b2d5-088f-4f50-9fd1-8f5e7b6796c0/apply",
+    "posted": "2024-01-10",
+    "roles": [
+      "Software Engineering"
+    ],
+    "sectors": [],
+    "seniority": "executive",
+    "stage": "private_equity",
+    "logo": "assets/logos/entrata.webp",
+    "comp": {
+      "currency": "USD",
+      "min": 105000,
+      "max": 135000,
+      "period": "year"
+    },
+    "first_seen": "2024-01-10",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-5602703",
+    "title": "SkillBridge Program Interest",
+    "company": "EquipmentShare",
+    "company_slug": "equipmentshare",
+    "locations": [
+      "Nationwide"
+    ],
+    "remote": false,
+    "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=5602703",
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=5602703",
+    "posted": "2024-01-05",
+    "roles": [],
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "seniority": null,
+    "stage": "ipo",
+    "logo": "assets/logos/equipmentshare.webp",
+    "comp": null,
+    "first_seen": "2024-01-05",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-748b4413-b7df-4bcf-b742-c27ad61eb27d",
+    "title": "Senior Accountant - Colombia Remote",
+    "company": "Proper",
+    "company_slug": "proper-2",
+    "locations": [
+      "Colombia Remote"
+    ],
+    "remote": true,
+    "url": "https://jobs.lever.co/proper/748b4413-b7df-4bcf-b742-c27ad61eb27d",
+    "apply_url": "https://jobs.lever.co/proper/748b4413-b7df-4bcf-b742-c27ad61eb27d/apply",
+    "posted": "2023-12-13",
+    "roles": [
+      "Accounting & Finance"
+    ],
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "seniority": "senior",
+    "stage": "series_b",
+    "logo": "assets/logos/proper-2.webp",
+    "comp": null,
+    "first_seen": "2023-12-13",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-794af42e-5d00-400e-abff-9dd878466694",
+    "title": "Want to work with us?",
+    "company": "Promise Robotics",
+    "company_slug": "promise-robotics",
+    "locations": [
+      "Toronto, ON",
+      "Edmonton, AB",
+      "Remote, Canada",
+      "Calgary, AB"
+    ],
+    "remote": false,
+    "url": "https://jobs.lever.co/promiserobotics/794af42e-5d00-400e-abff-9dd878466694",
+    "apply_url": "https://jobs.lever.co/promiserobotics/794af42e-5d00-400e-abff-9dd878466694/apply",
+    "posted": "2023-11-10",
+    "roles": [],
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "seniority": null,
+    "stage": "other",
+    "logo": "assets/logos/promise-robotics.webp",
+    "comp": null,
+    "first_seen": "2023-11-10",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-7019077002",
+    "title": "Licensed Real Estate Agent",
+    "company": "Orchard",
+    "company_slug": "orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe",
+    "locations": [
+      "San Antonio, Texas, United States"
+    ],
+    "remote": false,
+    "url": "https://job-boards.greenhouse.io/orchard/jobs/7019077002",
+    "apply_url": "https://job-boards.greenhouse.io/orchard/jobs/7019077002",
+    "posted": "2023-11-10",
+    "roles": [
+      "Sales & Business Development"
+    ],
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "seniority": null,
+    "stage": "undisclosed",
+    "logo": "assets/logos/orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe.webp",
+    "comp": null,
+    "first_seen": "2023-11-10",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-7019066002",
+    "title": "Licensed Real Estate Agent",
+    "company": "Orchard",
+    "company_slug": "orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe",
+    "locations": [
+      "Austin, Texas, United States"
+    ],
+    "remote": false,
+    "url": "https://job-boards.greenhouse.io/orchard/jobs/7019066002",
+    "apply_url": "https://job-boards.greenhouse.io/orchard/jobs/7019066002",
+    "posted": "2023-11-10",
+    "roles": [
+      "Sales & Business Development"
+    ],
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "seniority": null,
+    "stage": "undisclosed",
+    "logo": "assets/logos/orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe.webp",
+    "comp": null,
+    "first_seen": "2023-11-10",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-7019004002",
+    "title": "Licensed Real Estate Agent",
+    "company": "Orchard",
+    "company_slug": "orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe",
+    "locations": [
+      "Houston, Texas, United States"
+    ],
+    "remote": false,
+    "url": "https://job-boards.greenhouse.io/orchard/jobs/7019004002",
+    "apply_url": "https://job-boards.greenhouse.io/orchard/jobs/7019004002",
+    "posted": "2023-11-10",
+    "roles": [
+      "Sales & Business Development"
+    ],
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "seniority": null,
+    "stage": "undisclosed",
+    "logo": "assets/logos/orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe.webp",
+    "comp": null,
+    "first_seen": "2023-11-10",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-7018970002",
+    "title": "Licensed Real Estate Agent",
+    "company": "Orchard",
+    "company_slug": "orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe",
+    "locations": [
+      "Denver, Colorado, United States"
+    ],
+    "remote": false,
+    "url": "https://job-boards.greenhouse.io/orchard/jobs/7018970002",
+    "apply_url": "https://job-boards.greenhouse.io/orchard/jobs/7018970002",
+    "posted": "2023-11-10",
+    "roles": [
+      "Sales & Business Development"
+    ],
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "seniority": null,
+    "stage": "undisclosed",
+    "logo": "assets/logos/orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe.webp",
+    "comp": null,
+    "first_seen": "2023-11-10",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-7018933002",
+    "title": "Licensed Real Estate Agent",
+    "company": "Orchard",
+    "company_slug": "orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe",
+    "locations": [
+      "Dallas, Texas, United States"
+    ],
+    "remote": false,
+    "url": "https://job-boards.greenhouse.io/orchard/jobs/7018933002",
+    "apply_url": "https://job-boards.greenhouse.io/orchard/jobs/7018933002",
+    "posted": "2023-11-10",
+    "roles": [
+      "Sales & Business Development"
+    ],
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "seniority": null,
+    "stage": "undisclosed",
+    "logo": "assets/logos/orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe.webp",
+    "comp": null,
+    "first_seen": "2023-11-10",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-7016479002",
+    "title": "Licensed Real Estate Agent",
+    "company": "Orchard",
+    "company_slug": "orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe",
+    "locations": [
+      "Atlanta, Georgia, United States"
+    ],
+    "remote": false,
+    "url": "https://job-boards.greenhouse.io/orchard/jobs/7016479002",
+    "apply_url": "https://job-boards.greenhouse.io/orchard/jobs/7016479002",
+    "posted": "2023-11-10",
+    "roles": [
+      "Sales & Business Development"
+    ],
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "seniority": null,
+    "stage": "undisclosed",
+    "logo": "assets/logos/orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe.webp",
+    "comp": null,
+    "first_seen": "2023-11-10",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-7010481002",
+    "title": "Introduce Yourself",
+    "company": "Path Robotics",
+    "company_slug": "path-robotics",
+    "locations": [
+      "Columbus, Ohio"
+    ],
+    "remote": false,
+    "url": "https://boards.greenhouse.io/pathrobotics/jobs/7010481002?gh_jid=7010481002",
+    "apply_url": "https://boards.greenhouse.io/pathrobotics/jobs/7010481002?gh_jid=7010481002",
+    "posted": "2023-11-06",
+    "roles": [],
+    "sectors": [],
+    "seniority": null,
+    "stage": "undisclosed",
+    "logo": "assets/logos/path-robotics.webp",
+    "comp": null,
+    "first_seen": "2023-11-06",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gem-5007870004",
+    "title": "Lead Product Designer",
+    "company": "Bilt Rewards",
+    "company_slug": "bilt-rewards-2",
+    "locations": [
+      "New York, United States"
+    ],
+    "remote": false,
+    "url": "https://jobs.gem.com/bilt/5007870004",
+    "apply_url": "https://jobs.gem.com/bilt/5007870004",
+    "posted": "2023-10-26",
+    "roles": [
+      "Design"
+    ],
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "residential"
+    ],
+    "seniority": "senior",
+    "stage": "series_unknown",
+    "logo": "assets/logos/bilt-rewards-2.webp",
+    "comp": null,
+    "first_seen": "2023-10-26",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-6975565002",
+    "title": "Join our Talent Network",
+    "company": "Hippo Insurance",
+    "company_slug": "hippo-insurance-2",
+    "locations": [
+      "Austin, Texas, United States"
+    ],
+    "remote": false,
+    "url": "https://boards.greenhouse.io/hippo70/jobs/6975565002?gh_jid=6975565002",
+    "apply_url": "https://boards.greenhouse.io/hippo70/jobs/6975565002?gh_jid=6975565002",
+    "posted": "2023-10-20",
+    "roles": [
+      "People & HR"
+    ],
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "seniority": null,
+    "stage": "ipo",
+    "logo": "assets/logos/hippo-insurance-2.webp",
+    "comp": null,
+    "first_seen": "2023-10-20",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "non_job",
+    "talent_pool_outreach": true
+  },
+  {
+    "id": "gh-5414760",
+    "title": "SkillBridge Program",
+    "company": "EquipmentShare",
+    "company_slug": "equipmentshare",
+    "locations": [
+      "Columbia, MO (Headquarters)"
+    ],
+    "remote": false,
+    "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=5414760",
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=5414760",
+    "posted": "2023-10-16",
+    "roles": [],
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "seniority": null,
+    "stage": "ipo",
+    "logo": "assets/logos/equipmentshare.webp",
+    "comp": null,
+    "first_seen": "2023-10-16",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "fresh-5000122758",
+    "title": "Sales Development Representative (Remote)",
+    "company": "Field Materials",
+    "company_slug": "field-materials-2",
+    "locations": [],
+    "remote": true,
+    "url": "https://fieldmaterials.freshteam.com/jobs/5000122758",
+    "apply_url": "https://fieldmaterials.freshteam.com/jobs/5000122758",
+    "posted": "2023-07-07",
+    "roles": [
+      "Sales & Business Development"
+    ],
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "seniority": null,
+    "stage": "series_a",
+    "logo": "assets/logos/field-materials-2.webp",
+    "comp": null,
+    "first_seen": "2023-07-07",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "fresh-5000122423",
+    "title": "Account Executive (Remote)",
+    "company": "Field Materials",
+    "company_slug": "field-materials-2",
+    "locations": [],
+    "remote": true,
+    "url": "https://fieldmaterials.freshteam.com/jobs/5000122423",
+    "apply_url": "https://fieldmaterials.freshteam.com/jobs/5000122423",
+    "posted": "2023-06-27",
+    "roles": [
+      "Sales & Business Development"
+    ],
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "seniority": null,
+    "stage": "series_a",
+    "logo": "assets/logos/field-materials-2.webp",
+    "comp": null,
+    "first_seen": "2023-06-27",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-360fbf54-6c4b-4e56-b7a0-95198bde158b",
+    "title": "Senior Accountant - Mexico remote",
+    "company": "Proper",
+    "company_slug": "proper-2",
+    "locations": [
+      "Mexico Remote"
+    ],
+    "remote": true,
+    "url": "https://jobs.lever.co/proper/360fbf54-6c4b-4e56-b7a0-95198bde158b",
+    "apply_url": "https://jobs.lever.co/proper/360fbf54-6c4b-4e56-b7a0-95198bde158b/apply",
+    "posted": "2023-05-24",
+    "roles": [
+      "Accounting & Finance"
+    ],
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "seniority": "senior",
+    "stage": "series_b",
+    "logo": "assets/logos/proper-2.webp",
+    "comp": null,
+    "first_seen": "2023-05-24",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-4166910101",
+    "title": "Initiativbewerbung",
+    "company": "ecoworks",
+    "company_slug": "ecoworks-2",
+    "locations": [
+      "Berlin oder remote"
+    ],
+    "remote": true,
+    "url": "https://job-boards.eu.greenhouse.io/ecoworks/jobs/4166910101",
+    "apply_url": "https://job-boards.eu.greenhouse.io/ecoworks/jobs/4166910101",
+    "posted": "2023-05-15",
+    "roles": [],
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "residential"
+    ],
+    "seniority": null,
+    "stage": "series_a",
+    "logo": "assets/logos/ecoworks-2.webp",
+    "comp": null,
+    "first_seen": "2023-05-15",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "breezy-34873ab96c7f",
+    "title": "General Application",
+    "company": "PaintJet",
+    "company_slug": "paintjet",
+    "locations": [
+      "Hendersonville, TN"
+    ],
+    "remote": true,
+    "url": "https://paintjet.breezy.hr/p/34873ab96c7f-general-application",
+    "apply_url": "https://paintjet.breezy.hr/p/34873ab96c7f-general-application",
+    "posted": "2023-01-06",
+    "roles": [],
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "seniority": null,
+    "stage": "series_a",
+    "logo": "assets/logos/paintjet.webp",
+    "comp": null,
+    "first_seen": "2023-01-06",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "non_job"
+  },
+  {
+    "id": "gh-4647313",
+    "title": "General Interest",
+    "company": "EquipmentShare",
+    "company_slug": "equipmentshare",
+    "locations": [
+      "Nationwide"
+    ],
+    "remote": false,
+    "url": "https://www.equipmentshare.com/careers/openings/?gh_jid=4647313",
+    "apply_url": "https://www.equipmentshare.com/careers/openings/?gh_jid=4647313",
+    "posted": "2022-10-20",
+    "roles": [],
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "seniority": null,
+    "stage": "ipo",
+    "logo": "assets/logos/equipmentshare.webp",
+    "comp": null,
+    "first_seen": "2022-10-20",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-4042709005",
+    "title": "VTS Talent Network - Canada",
+    "company": "VTS",
+    "company_slug": "vts-2",
+    "locations": [
+      "Canada"
+    ],
+    "remote": false,
+    "url": "https://job-boards.greenhouse.io/vts/jobs/4042709005",
+    "apply_url": "https://job-boards.greenhouse.io/vts/jobs/4042709005",
+    "posted": "2022-07-07",
+    "roles": [
+      "People & HR"
+    ],
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "Industrial",
+      "office",
+      "Retail"
+    ],
+    "seniority": null,
+    "stage": "series_e",
+    "logo": "assets/logos/vts-2.webp",
+    "comp": null,
+    "first_seen": "2022-07-07",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "non_job",
+    "talent_pool_outreach": true
+  },
+  {
+    "id": "gh-4042708005",
+    "title": "VTS Talent Network - United States",
+    "company": "VTS",
+    "company_slug": "vts-2",
+    "locations": [
+      "United States"
+    ],
+    "remote": false,
+    "url": "https://job-boards.greenhouse.io/vts/jobs/4042708005",
+    "apply_url": "https://job-boards.greenhouse.io/vts/jobs/4042708005",
+    "posted": "2022-07-07",
+    "roles": [
+      "People & HR"
+    ],
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "Industrial",
+      "office",
+      "Retail"
+    ],
+    "seniority": null,
+    "stage": "series_e",
+    "logo": "assets/logos/vts-2.webp",
+    "comp": null,
+    "first_seen": "2022-07-07",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "non_job",
+    "talent_pool_outreach": true
+  },
+  {
+    "id": "gem-4509720004",
+    "title": "Your Next Role With Bilt",
+    "company": "Bilt Rewards",
+    "company_slug": "bilt-rewards-2",
+    "locations": [
+      "New York, United States"
+    ],
+    "remote": false,
+    "url": "https://jobs.gem.com/bilt/4509720004",
+    "apply_url": "https://jobs.gem.com/bilt/4509720004",
+    "posted": "2022-06-08",
+    "roles": [],
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "residential"
+    ],
+    "seniority": null,
+    "stage": "series_unknown",
+    "logo": "assets/logos/bilt-rewards-2.webp",
+    "comp": null,
+    "first_seen": "2022-06-08",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-9eb27e59-5d3d-4519-ba2f-4d5e929506c5",
+    "title": "Sr. Software Engineer",
+    "company": "Entrata",
+    "company_slug": "entrata",
+    "locations": [
+      "Pune, India"
+    ],
+    "remote": false,
+    "url": "https://jobs.lever.co/entrata/9eb27e59-5d3d-4519-ba2f-4d5e929506c5",
+    "apply_url": "https://jobs.lever.co/entrata/9eb27e59-5d3d-4519-ba2f-4d5e929506c5/apply",
+    "posted": "2022-05-12",
+    "roles": [
+      "Software Engineering"
+    ],
+    "sectors": [],
+    "seniority": "senior",
+    "stage": "private_equity",
+    "logo": "assets/logos/entrata.webp",
+    "comp": null,
+    "first_seen": "2022-05-12",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-661bbcc5-3514-4ba3-b616-8838da6c53ec",
+    "title": "Software Engineer",
+    "company": "Entrata",
+    "company_slug": "entrata",
+    "locations": [
+      "Pune, India"
+    ],
+    "remote": false,
+    "url": "https://jobs.lever.co/entrata/661bbcc5-3514-4ba3-b616-8838da6c53ec",
+    "apply_url": "https://jobs.lever.co/entrata/661bbcc5-3514-4ba3-b616-8838da6c53ec/apply",
+    "posted": "2022-05-12",
+    "roles": [
+      "Software Engineering"
+    ],
+    "sectors": [],
+    "seniority": null,
+    "stage": "private_equity",
+    "logo": "assets/logos/entrata.webp",
+    "comp": null,
+    "first_seen": "2022-05-12",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "tt-1da9e74a-17cc-4e53-8be2-4cc46a7d56a7",
+    "title": "Spontanans\u00f6kan",
+    "company": "Pigello",
+    "company_slug": "pigello",
+    "locations": [
+      "Stockholm"
+    ],
+    "remote": false,
+    "url": "https://karriar.pigello.se/jobs/1717562-spontanansokan",
+    "apply_url": "https://karriar.pigello.se/jobs/1717562-spontanansokan",
+    "posted": "2022-04-19",
+    "roles": [],
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "seniority": null,
+    "stage": "seed",
+    "logo": "assets/logos/pigello.webp",
+    "comp": null,
+    "first_seen": "2022-04-19",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-8ff8ee51-077c-41eb-b482-bed7fef233a0",
+    "title": "General Role",
+    "company": "Cherre",
+    "company_slug": "cherre",
+    "locations": [
+      "New York, New York"
+    ],
+    "remote": true,
+    "url": "https://jobs.lever.co/cherre/8ff8ee51-077c-41eb-b482-bed7fef233a0",
+    "apply_url": "https://jobs.lever.co/cherre/8ff8ee51-077c-41eb-b482-bed7fef233a0/apply",
+    "posted": "2022-03-18",
+    "roles": [],
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "seniority": null,
+    "stage": "acquisition",
+    "logo": "assets/logos/cherre.webp",
+    "comp": null,
+    "first_seen": "2022-03-18",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "fresh-5000058804",
+    "title": "Engineering team lead (Remote)",
+    "company": "Field Materials",
+    "company_slug": "field-materials-2",
+    "locations": [],
+    "remote": true,
+    "url": "https://fieldmaterials.freshteam.com/jobs/5000058804",
+    "apply_url": "https://fieldmaterials.freshteam.com/jobs/5000058804",
+    "posted": "2022-01-26",
+    "roles": [
+      "Software Engineering"
+    ],
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "seniority": "senior",
+    "stage": "series_a",
+    "logo": "assets/logos/field-materials-2.webp",
+    "comp": null,
+    "first_seen": "2022-01-26",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "fresh-5000058803",
+    "title": "Senior Software Engineer (Frontend) (Remote)",
+    "company": "Field Materials",
+    "company_slug": "field-materials-2",
+    "locations": [],
+    "remote": true,
+    "url": "https://fieldmaterials.freshteam.com/jobs/5000058803",
+    "apply_url": "https://fieldmaterials.freshteam.com/jobs/5000058803",
+    "posted": "2022-01-26",
+    "roles": [
+      "Software Engineering"
+    ],
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "seniority": "senior",
+    "stage": "series_a",
+    "logo": "assets/logos/field-materials-2.webp",
+    "comp": null,
+    "first_seen": "2022-01-26",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "fresh-5000058801",
+    "title": "Senior Software Engineer (Backend) (Remote)",
+    "company": "Field Materials",
+    "company_slug": "field-materials-2",
+    "locations": [],
+    "remote": true,
+    "url": "https://fieldmaterials.freshteam.com/jobs/5000058801",
+    "apply_url": "https://fieldmaterials.freshteam.com/jobs/5000058801",
+    "posted": "2022-01-26",
+    "roles": [
+      "Software Engineering"
+    ],
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "seniority": "senior",
+    "stage": "series_a",
+    "logo": "assets/logos/field-materials-2.webp",
+    "comp": null,
+    "first_seen": "2022-01-26",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-c6af7ba1-8b33-421d-8a44-933807ad67d1",
+    "title": "Interest in Future Career Opportunities @ HappyCo",
+    "company": "HappyCo",
+    "company_slug": "happyco-2-5b490b28-d0ed-4bc4-8b1c-91c17146a6e8",
+    "locations": [
+      "Remote (USA)"
+    ],
+    "remote": true,
+    "url": "https://jobs.lever.co/happyco/c6af7ba1-8b33-421d-8a44-933807ad67d1",
+    "apply_url": "https://jobs.lever.co/happyco/c6af7ba1-8b33-421d-8a44-933807ad67d1/apply",
+    "posted": "2021-12-22",
+    "roles": [],
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "office"
+    ],
+    "seniority": null,
+    "stage": "private_equity",
+    "logo": "assets/logos/happyco-2-5b490b28-d0ed-4bc4-8b1c-91c17146a6e8.webp",
+    "comp": null,
+    "first_seen": "2021-12-22",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "breezy-9fa69e90edc7",
+    "title": "Is 75F your dream company but you don't see your job? Click here!",
+    "company": "75F",
+    "company_slug": "75f",
+    "locations": [
+      "United States"
+    ],
+    "remote": false,
+    "url": "https://75f.breezy.hr/p/9fa69e90edc7-is-75f-your-dream-company-but-you-don-t-see-your-job-click-here",
+    "apply_url": "https://75f.breezy.hr/p/9fa69e90edc7-is-75f-your-dream-company-but-you-don-t-see-your-job-click-here",
+    "posted": "2021-09-20",
+    "roles": [],
+    "sectors": [
+      "All Types",
+      "CRE Technology"
+    ],
+    "seniority": null,
+    "stage": "acquisition",
+    "logo": "assets/logos/75f.webp",
+    "comp": null,
+    "first_seen": "2021-09-20",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "non_job"
+  },
+  {
+    "id": "lever-d923c961-d2d2-479e-a3d8-2377c37c16c8",
+    "title": "Accounting Manager - Colombia remote",
+    "company": "Proper",
+    "company_slug": "proper-2",
+    "locations": [
+      "Colombia Remote"
+    ],
+    "remote": true,
+    "url": "https://jobs.lever.co/proper/d923c961-d2d2-479e-a3d8-2377c37c16c8",
+    "apply_url": "https://jobs.lever.co/proper/d923c961-d2d2-479e-a3d8-2377c37c16c8/apply",
+    "posted": "2021-09-01",
+    "roles": [
+      "Accounting & Finance"
+    ],
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "seniority": null,
+    "stage": "series_b",
+    "logo": "assets/logos/proper-2.webp",
+    "comp": null,
+    "first_seen": "2021-09-01",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-a68cb813-e983-49f3-8a1a-4b650a77fb05",
+    "title": "General Accountant - Colombia remote",
+    "company": "Proper",
+    "company_slug": "proper-2",
+    "locations": [
+      "Colombia Remote"
+    ],
+    "remote": true,
+    "url": "https://jobs.lever.co/proper/a68cb813-e983-49f3-8a1a-4b650a77fb05",
+    "apply_url": "https://jobs.lever.co/proper/a68cb813-e983-49f3-8a1a-4b650a77fb05/apply",
+    "posted": "2021-07-08",
+    "roles": [
+      "Accounting & Finance"
+    ],
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "seniority": null,
+    "stage": "series_b",
+    "logo": "assets/logos/proper-2.webp",
+    "comp": null,
+    "first_seen": "2021-07-08",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-71076169-4114-4424-80af-ac33bf282b8d",
+    "title": "Accountant I - Colombia remote",
+    "company": "Proper",
+    "company_slug": "proper-2",
+    "locations": [
+      "Colombia Remote"
+    ],
+    "remote": true,
+    "url": "https://jobs.lever.co/proper/71076169-4114-4424-80af-ac33bf282b8d",
+    "apply_url": "https://jobs.lever.co/proper/71076169-4114-4424-80af-ac33bf282b8d/apply",
+    "posted": "2021-07-08",
+    "roles": [
+      "Accounting & Finance"
+    ],
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "seniority": null,
+    "stage": "series_b",
+    "logo": "assets/logos/proper-2.webp",
+    "comp": null,
+    "first_seen": "2021-07-08",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-691baf3a-69c3-42d6-9796-23bbfbf9b2d4",
+    "title": "Accountant II - Colombia remote",
+    "company": "Proper",
+    "company_slug": "proper-2",
+    "locations": [
+      "Colombia Remote"
+    ],
+    "remote": true,
+    "url": "https://jobs.lever.co/proper/691baf3a-69c3-42d6-9796-23bbfbf9b2d4",
+    "apply_url": "https://jobs.lever.co/proper/691baf3a-69c3-42d6-9796-23bbfbf9b2d4/apply",
+    "posted": "2021-07-08",
+    "roles": [
+      "Accounting & Finance"
+    ],
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "seniority": null,
+    "stage": "series_b",
+    "logo": "assets/logos/proper-2.webp",
+    "comp": null,
+    "first_seen": "2021-07-08",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "gh-4031224004",
+    "title": "General Interest Application",
+    "company": "ICON",
+    "company_slug": "icon",
+    "locations": [
+      "Austin, Texas, United States"
+    ],
+    "remote": false,
+    "url": "https://job-boards.greenhouse.io/iconcareers/jobs/4031224004",
+    "apply_url": "https://job-boards.greenhouse.io/iconcareers/jobs/4031224004",
+    "posted": "2021-06-04",
+    "roles": [
+      "People & HR"
+    ],
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "seniority": null,
+    "stage": "series_d",
+    "logo": "assets/logos/icon.webp",
+    "comp": null,
+    "first_seen": "2021-06-04",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-a5d84c53-3b20-44ed-863b-81c837008695",
+    "title": "Accounting Manager - Mexico remote",
+    "company": "Proper",
+    "company_slug": "proper-2",
+    "locations": [
+      "Mexico Remote"
+    ],
+    "remote": true,
+    "url": "https://jobs.lever.co/proper/a5d84c53-3b20-44ed-863b-81c837008695",
+    "apply_url": "https://jobs.lever.co/proper/a5d84c53-3b20-44ed-863b-81c837008695/apply",
+    "posted": "2021-04-28",
+    "roles": [
+      "Accounting & Finance"
+    ],
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "seniority": null,
+    "stage": "series_b",
+    "logo": "assets/logos/proper-2.webp",
+    "comp": null,
+    "first_seen": "2021-04-28",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-c1e12478-6e0a-4983-9cea-aece7530a692",
+    "title": "Accountant II - Mexico remote",
+    "company": "Proper",
+    "company_slug": "proper-2",
+    "locations": [
+      "Mexico Remote"
+    ],
+    "remote": true,
+    "url": "https://jobs.lever.co/proper/c1e12478-6e0a-4983-9cea-aece7530a692",
+    "apply_url": "https://jobs.lever.co/proper/c1e12478-6e0a-4983-9cea-aece7530a692/apply",
+    "posted": "2021-04-08",
+    "roles": [
+      "Accounting & Finance"
+    ],
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "seniority": null,
+    "stage": "series_b",
+    "logo": "assets/logos/proper-2.webp",
+    "comp": null,
+    "first_seen": "2021-04-08",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-c0611195-7613-4f8e-8dcb-9c859ae5f231",
+    "title": "Accountant I - Mexico remote",
+    "company": "Proper",
+    "company_slug": "proper-2",
+    "locations": [
+      "Mexico Remote"
+    ],
+    "remote": true,
+    "url": "https://jobs.lever.co/proper/c0611195-7613-4f8e-8dcb-9c859ae5f231",
+    "apply_url": "https://jobs.lever.co/proper/c0611195-7613-4f8e-8dcb-9c859ae5f231/apply",
+    "posted": "2021-04-08",
+    "roles": [
+      "Accounting & Finance"
+    ],
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "seniority": null,
+    "stage": "series_b",
+    "logo": "assets/logos/proper-2.webp",
+    "comp": null,
+    "first_seen": "2021-04-08",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-67f15646-7783-4626-bad0-f23d2acd44d3",
+    "title": "General Accountant - Mexico remote",
+    "company": "Proper",
+    "company_slug": "proper-2",
+    "locations": [
+      "Mexico Remote"
+    ],
+    "remote": true,
+    "url": "https://jobs.lever.co/proper/67f15646-7783-4626-bad0-f23d2acd44d3",
+    "apply_url": "https://jobs.lever.co/proper/67f15646-7783-4626-bad0-f23d2acd44d3/apply",
+    "posted": "2021-04-08",
+    "roles": [
+      "Accounting & Finance"
+    ],
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "seniority": null,
+    "stage": "series_b",
+    "logo": "assets/logos/proper-2.webp",
+    "comp": null,
+    "first_seen": "2021-04-08",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "lever-2c5542bf-90a1-4d22-93df-5c989b2da4f7",
+    "title": "Senior Software Engineer",
+    "company": "Neighbor",
+    "company_slug": "neighbor",
+    "locations": [
+      "Lehi, UT"
+    ],
+    "remote": false,
+    "url": "https://jobs.lever.co/neighbor/2c5542bf-90a1-4d22-93df-5c989b2da4f7",
+    "apply_url": "https://jobs.lever.co/neighbor/2c5542bf-90a1-4d22-93df-5c989b2da4f7/apply",
+    "posted": "2020-02-12",
+    "roles": [
+      "Software Engineering"
+    ],
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "seniority": "senior",
+    "stage": "series_b",
+    "logo": "assets/logos/neighbor.webp",
+    "comp": null,
+    "first_seen": "2020-02-12",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "ashby-ec2fc151-14a9-4517-ac74-641f416a3381",
+    "title": "Drop a Resume",
+    "company": "Industrious",
+    "company_slug": "industrious",
+    "locations": [
+      "New York City"
+    ],
+    "remote": false,
+    "url": "https://jobs.ashbyhq.com/industrious/ec2fc151-14a9-4517-ac74-641f416a3381",
+    "apply_url": "https://jobs.ashbyhq.com/industrious/ec2fc151-14a9-4517-ac74-641f416a3381/application",
+    "posted": "2019-10-08",
+    "roles": [],
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "seniority": null,
+    "stage": "acquisition",
+    "logo": "assets/logos/industrious.webp",
+    "comp": null,
+    "first_seen": "2019-10-08",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "personio-4443",
+    "title": "Initiativbewerbung bei KIWI \u2013 Werde Teil unseres Teams!",
+    "company": "KIWI",
+    "company_slug": "kiwi-2",
+    "locations": [
+      "Berlin"
+    ],
+    "remote": false,
+    "url": "https://kiwi.jobs.personio.de/job/4443",
+    "apply_url": "https://kiwi.jobs.personio.de/job/4443",
+    "posted": "2016-06-15",
+    "roles": [],
+    "sectors": [
+      "CRE Technology",
+      "Industrial"
+    ],
+    "seniority": null,
+    "stage": "series_b",
+    "logo": "assets/logos/kiwi-2.webp",
+    "comp": null,
+    "first_seen": "2016-06-15",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "rippling-9fcc8de2-5a2b-44ec-8392-6c0a1774f3b0",
+    "title": "Join our Talent Pool",
+    "company": "cove",
+    "company_slug": "cove-2-eac0b1cd-cbda-4930-a3f9-2ac7854f42b6",
+    "locations": [
+      "Atlanta, GA"
+    ],
+    "remote": false,
+    "url": "https://ats.rippling.com/cove/jobs/9fcc8de2-5a2b-44ec-8392-6c0a1774f3b0",
+    "apply_url": "https://ats.rippling.com/cove/jobs/9fcc8de2-5a2b-44ec-8392-6c0a1774f3b0",
+    "posted": null,
+    "roles": [
+      "Administration"
+    ],
+    "sectors": [
+      "All Types",
+      "CRE Technology"
+    ],
+    "seniority": null,
+    "stage": "series_b",
+    "logo": "assets/logos/cove-2-eac0b1cd-cbda-4930-a3f9-2ac7854f42b6.webp",
+    "comp": null,
+    "domain": "cove.inc",
+    "archived": true,
+    "archive_reason": "non_job",
+    "talent_pool_outreach": true
+  },
+  {
+    "id": "bamboo-unacast-51",
+    "title": "General Application",
+    "company": "Unacast",
+    "company_slug": "unacast",
+    "locations": [],
+    "remote": false,
+    "url": "https://unacast.bamboohr.com/careers/51",
+    "apply_url": "https://unacast.bamboohr.com/careers/51",
+    "posted": null,
+    "roles": [
+      "Administration"
+    ],
+    "sectors": [
+      "CRE Technology",
+      "office",
+      "Retail"
+    ],
+    "seniority": null,
+    "stage": "other",
+    "logo": "assets/logos/unacast.webp",
+    "comp": null,
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "non_job"
+  }
+]

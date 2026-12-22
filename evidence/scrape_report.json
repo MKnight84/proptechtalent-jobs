@@ -20,7 +20,7 @@
   "ats": "breezy",
   "tenant": "aeroseal",
   "getro_jobs": 8,
-  "pulled": 8,
+  "pulled": 7,
   "error": null
  },
  {
@@ -52,7 +52,7 @@
   "ats": "gem",
   "tenant": "apartment-list",
   "getro_jobs": 16,
-  "pulled": 15,
+  "pulled": 13,
   "error": null
  },
  {
@@ -93,7 +93,7 @@
   "ats": "breezy",
   "tenant": "assignar",
   "getro_jobs": 7,
-  "pulled": 7,
+  "pulled": 4,
   "error": null
  },
  {
@@ -109,7 +109,7 @@
   "ats": "workable",
   "tenant": "belong-6",
   "getro_jobs": 5,
-  "pulled": 5,
+  "pulled": 6,
   "error": null
  },
  {
@@ -125,7 +125,7 @@
   "ats": "greenhouse",
   "tenant": "blend",
   "getro_jobs": 9,
-  "pulled": 8,
+  "pulled": 7,
   "error": null
  },
  {
@@ -141,7 +141,7 @@
   "ats": "smartrecruiters",
   "tenant": "NemetschekSE2",
   "getro_jobs": 9,
-  "pulled": 19,
+  "pulled": 16,
   "error": null
  },
  {
@@ -206,7 +206,7 @@
   "ats": "comeet",
   "tenant": "buildots/36.004",
   "getro_jobs": 23,
-  "pulled": 23,
+  "pulled": 20,
   "error": null
  },
  {
@@ -254,7 +254,7 @@
   "ats": "paylocity",
   "tenant": "8fd19852-1c86-4dc6-b447-a9d04e59f12e/Circuit-Transit",
   "getro_jobs": 6,
-  "pulled": 10,
+  "pulled": 8,
   "error": null
  },
  {
@@ -262,7 +262,7 @@
   "ats": "workable",
   "tenant": "clearstory",
   "getro_jobs": 12,
-  "pulled": 14,
+  "pulled": 12,
   "error": null
  },
  {
@@ -270,7 +270,7 @@
   "ats": "workday",
   "tenant": "ironmountain.wd5.myworkdayjobs.com/iron-mountain-jobs",
   "getro_jobs": 305,
-  "pulled": 321,
+  "pulled": 323,
   "error": null
  },
  {
@@ -278,7 +278,7 @@
   "ats": "greenhouse",
   "tenant": "urbancompass",
   "getro_jobs": 130,
-  "pulled": 116,
+  "pulled": 64,
   "error": null
  },
  {
@@ -310,7 +310,7 @@
   "ats": "ashby",
   "tenant": "ServiceTitan",
   "getro_jobs": 75,
-  "pulled": 79,
+  "pulled": 81,
   "error": null
  },
  {
@@ -318,7 +318,7 @@
   "ats": "eightfold",
   "tenant": "costar.eightfold.ai?domain=costar.com",
   "getro_jobs": 399,
-  "pulled": 414,
+  "pulled": 418,
   "error": null
  },
  {
@@ -384,7 +384,7 @@
   "ats": "ashby",
   "tenant": "doorloop",
   "getro_jobs": 12,
-  "pulled": 13,
+  "pulled": 14,
   "error": null
  },
  {
@@ -392,7 +392,7 @@
   "ats": "breezy",
   "tenant": "doorstead",
   "getro_jobs": 74,
-  "pulled": 77,
+  "pulled": 78,
   "error": null
  },
  {
@@ -400,7 +400,7 @@
   "ats": "lever",
   "tenant": "doxel",
   "getro_jobs": 11,
-  "pulled": 11,
+  "pulled": 10,
   "error": null
  },
  {
@@ -425,7 +425,7 @@
   "ats": "ashby",
   "tenant": "EliseAI",
   "getro_jobs": 118,
-  "pulled": 122,
+  "pulled": 121,
   "error": null
  },
  {
@@ -450,7 +450,7 @@
   "ats": "lever",
   "tenant": "entrata",
   "getro_jobs": 33,
-  "pulled": 35,
+  "pulled": 34,
   "error": null
  },
  {
@@ -466,7 +466,7 @@
   "ats": "greenhouse",
   "tenant": "equipmentsharecom",
   "getro_jobs": 1039,
-  "pulled": 1030,
+  "pulled": 1035,
   "error": null
  },
  {
@@ -612,7 +612,7 @@
   "ats": "ashby",
   "tenant": "Higharc",
   "getro_jobs": 7,
-  "pulled": 7,
+  "pulled": 6,
   "error": null
  },
  {
@@ -700,7 +700,7 @@
   "ats": "ashby",
   "tenant": "jobber",
   "getro_jobs": 39,
-  "pulled": 42,
+  "pulled": 44,
   "error": null
  },
  {
@@ -740,7 +740,7 @@
   "ats": "ashby",
   "tenant": "junipersquare",
   "getro_jobs": 44,
-  "pulled": 44,
+  "pulled": 41,
   "error": null
  },
  {
@@ -748,7 +748,7 @@
   "ats": "greenhouse",
   "tenant": "kasa",
   "getro_jobs": 23,
-  "pulled": 23,
+  "pulled": 24,
   "error": null
  },
  {
@@ -756,7 +756,7 @@
   "ats": "personio",
   "tenant": "kiwi",
   "getro_jobs": 3,
-  "pulled": 3,
+  "pulled": 2,
   "error": null
  },
  {
@@ -813,7 +813,7 @@
   "ats": "eightfold",
   "tenant": "costar.eightfold.ai?domain=costar.com",
   "getro_jobs": 75,
-  "pulled": 83,
+  "pulled": 84,
   "error": null
  },
  {
@@ -855,7 +855,7 @@
   "ats": "workday",
   "tenant": "mrisoftware.wd501.myworkdayjobs.com/External_CareerSite",
   "getro_jobs": 83,
-  "pulled": 85,
+  "pulled": 82,
   "error": null
  },
  {
@@ -914,7 +914,7 @@
   "ats": "greenhouse",
   "tenant": "openspace",
   "getro_jobs": 13,
-  "pulled": 12,
+  "pulled": 11,
   "error": null
  },
  {
@@ -994,7 +994,7 @@
   "ats": "ashby",
   "tenant": "parspec",
   "getro_jobs": 15,
-  "pulled": 15,
+  "pulled": 13,
   "error": null
  },
  {
@@ -1035,7 +1035,7 @@
   "ats": "lever",
   "tenant": "placemakr",
   "getro_jobs": 17,
-  "pulled": 16,
+  "pulled": 15,
   "error": null
  },
  {
@@ -1043,7 +1043,7 @@
   "ats": "greenhouse",
   "tenant": "placerlabs",
   "getro_jobs": 16,
-  "pulled": 16,
+  "pulled": 18,
   "error": null
  },
  {
@@ -1051,7 +1051,7 @@
   "ats": "html",
   "tenant": "https://www.predictap.com/careers",
   "getro_jobs": 1,
-  "pulled": 1,
+  "pulled": 2,
   "error": null
  },
  {
@@ -1059,7 +1059,7 @@
   "ats": "sitemap",
   "tenant": "https://careers.procore.com",
   "getro_jobs": 117,
-  "pulled": 110,
+  "pulled": 105,
   "error": null
  },
  {
@@ -1067,7 +1067,7 @@
   "ats": "lever",
   "tenant": "promiserobotics",
   "getro_jobs": 18,
-  "pulled": 18,
+  "pulled": 19,
   "error": null
  },
  {
@@ -1155,7 +1155,7 @@
   "ats": "greenhouse",
   "tenant": "setpoint",
   "getro_jobs": 8,
-  "pulled": 7,
+  "pulled": 8,
   "error": null
  },
  {
@@ -1171,7 +1171,7 @@
   "ats": "lever",
   "tenant": "sideinc",
   "getro_jobs": 2,
-  "pulled": 2,
+  "pulled": 3,
   "error": null
  },
  {
@@ -1220,7 +1220,7 @@
   "ats": "ashby",
   "tenant": "span",
   "getro_jobs": 42,
-  "pulled": 40,
+  "pulled": 36,
   "error": null
  },
  {
@@ -1252,7 +1252,7 @@
   "ats": "lever",
   "tenant": "workwave",
   "getro_jobs": 19,
-  "pulled": 19,
+  "pulled": 18,
   "error": null
  },
  {
@@ -1316,7 +1316,7 @@
   "ats": "workday",
   "tenant": "itron.wd5.myworkdayjobs.com/Itron",
   "getro_jobs": 74,
-  "pulled": 75,
+  "pulled": 57,
   "error": null
  },
  {
@@ -1324,7 +1324,7 @@
   "ats": "workday",
   "tenant": "itron.wd5.myworkdayjobs.com/Early_Careers",
   "getro_jobs": 14,
-  "pulled": 15,
+  "pulled": 5,
   "error": null
  },
  {
@@ -1396,7 +1396,7 @@
   "ats": "greenhouse",
   "tenant": "vts",
   "getro_jobs": 11,
-  "pulled": 7,
+  "pulled": 8,
   "error": null
  },
  {
@@ -1404,7 +1404,7 @@
   "ats": "greenhouse",
   "tenant": "wheelhouse",
   "getro_jobs": 5,
-  "pulled": 5,
+  "pulled": 1,
   "error": null
  },
  {
@@ -1436,7 +1436,7 @@
   "ats": "workday",
   "tenant": "zillow.wd5.myworkdayjobs.com/Zillow_Group_External",
   "getro_jobs": 198,
-  "pulled": 211,
+  "pulled": 216,
   "error": null
  },
  {

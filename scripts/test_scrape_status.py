@@ -85,6 +85,18 @@ class ScrapeStatusTest(unittest.TestCase):
         self.assertEqual(status["companies"][0]["status"], "ok")
         self.assertEqual(status["summary"]["with_jobs"], 1)
 
+    def test_archived_jobs_excluded_from_counts(self):
+        sources = [{"slug": "acme", "name": "Acme", "feeds": [{"ats": "greenhouse", "tenant": "acme"}]}]
+        report = [{"slug": "acme", "ats": "greenhouse", "tenant": "acme", "pulled": 2, "error": None}]
+        jobs = [
+            {"company_slug": "acme", "id": "gh-1"},
+            {"company_slug": "acme", "id": "gh-old", "archived": True, "archive_reason": "stale"},
+        ]
+        status = scrape.build_scrape_status(sources, report, jobs, generated_at="2026-12-20T00:00:00Z")
+        self.assertEqual(status["companies"][0]["job_count"], 1)
+        self.assertEqual(status["summary"]["total_jobs"], 1)
+        self.assertEqual(status["companies"][0]["status"], "ok")
+
     def test_stable_id_is_deterministic(self):
         self.assertEqual(scrape.stable_id("sitemap", "https://example.com/jobs/a"), scrape.stable_id("sitemap", "https://example.com/jobs/a"))
         self.assertNotEqual(scrape.stable_id("sitemap", "a"), scrape.stable_id("sitemap", "b"))
