@@ -1,5 +1,23 @@
 [
   {
+    "getro_id": 9000001,
+    "name": "1VALET",
+    "slug": "1valet",
+    "logo": "assets/logos/1valet.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "bamboohr",
+        "tenant": "1valet",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "1valet.com"
+  },
+  {
     "getro_id": 8816,
     "name": "75F",
     "slug": "75f",
@@ -106,6 +124,24 @@
     "domain": "altovita.com"
   },
   {
+    "getro_id": 9000002,
+    "name": "Amenify",
+    "slug": "amenify",
+    "logo": "assets/logos/amenify.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "amenify",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "amenify.com"
+  },
+  {
     "getro_id": 57562,
     "name": "Ampd Energy",
     "slug": "ampd-energy",
@@ -161,6 +197,24 @@
       }
     ],
     "domain": "appfolio.com"
+  },
+  {
+    "getro_id": 9000003,
+    "name": "Aquaria",
+    "slug": "aquaria",
+    "logo": "assets/logos/aquaria.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "aquaria",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "aquaria.world"
   },
   {
     "getro_id": 86335,
@@ -263,6 +317,24 @@
       }
     ],
     "domain": "aurorasolar.com"
+  },
+  {
+    "getro_id": 9000004,
+    "name": "Bedrock Robotics",
+    "slug": "bedrock-robotics",
+    "logo": "assets/logos/bedrock-robotics.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "bedrock-robotics",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "bedrockrobotics.com"
   },
   {
     "getro_id": 31446,
@@ -681,6 +753,24 @@
       }
     ],
     "domain": "clutter.com"
+  },
+  {
+    "getro_id": 9000005,
+    "name": "Commonwealth Fusion Systems",
+    "slug": "commonwealth-fusion-systems",
+    "logo": "assets/logos/commonwealth-fusion-systems.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "cfsenergy",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "cfs.energy"
   },
   {
     "getro_id": 427,
@@ -1448,6 +1538,24 @@
     "domain": "gigstreem.com"
   },
   {
+    "getro_id": 9000006,
+    "name": "GoPowerEV",
+    "slug": "gopowerev",
+    "logo": "assets/logos/gopowerev.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "breezy",
+        "tenant": "gopowerev",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "gopowerev.com"
+  },
+  {
     "getro_id": 25298,
     "name": "Gradient",
     "slug": "gradient-2-82a28f52-37a9-4fc3-9057-cbcf87d78e14",
@@ -1938,6 +2046,24 @@
     "domain": "kwant.ai"
   },
   {
+    "getro_id": 9000007,
+    "name": "LAIIER",
+    "slug": "laiier",
+    "logo": "assets/logos/laiier.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "laiier",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "laiier.io"
+  },
+  {
     "getro_id": 9399,
     "name": "Latch",
     "slug": "latch-com",
@@ -2086,6 +2212,24 @@
     "domain": "metropolis.io"
   },
   {
+    "getro_id": 9000008,
+    "name": "Mighty Buildings",
+    "slug": "mighty-buildings",
+    "logo": "assets/logos/mighty-buildings.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "mighty-buildings",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "mightybuildings.com"
+  },
+  {
     "getro_id": 904651,
     "name": "Milo",
     "slug": "milo-2-834719f8-c4ef-475b-a907-f285d2430059",
@@ -2141,6 +2285,24 @@
     "getro_companies_endpoint": 0,
     "feeds": [],
     "domain": "morty.com"
+  },
+  {
+    "getro_id": 9000009,
+    "name": "Moved",
+    "slug": "moved",
+    "logo": "assets/logos/moved.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "moved",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "moved.com"
   },
   {
     "getro_id": 4728070,
@@ -2881,6 +3043,42 @@
     "domain": "realpage.com"
   },
   {
+    "getro_id": 9000010,
+    "name": "Reframe Systems",
+    "slug": "reframe-systems",
+    "logo": "assets/logos/reframe-systems.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "reframesystems",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "reframe.systems"
+  },
+  {
+    "getro_id": 9000011,
+    "name": "Resi",
+    "slug": "resi",
+    "logo": "assets/logos/resi.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "bamboohr",
+        "tenant": "getresi",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "getresi.com"
+  },
+  {
     "getro_id": 60742,
     "name": "RoadRunner",
     "slug": "roadrunner-2",
@@ -3593,6 +3791,24 @@
     "domain": "voliro.com"
   },
   {
+    "getro_id": 9000012,
+    "name": "Voltpost",
+    "slug": "voltpost",
+    "logo": "assets/logos/voltpost.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "breezy",
+        "tenant": "voltpost",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "voltpost.com"
+  },
+  {
     "getro_id": 67355,
     "name": "Vontive",
     "slug": "vontive",
@@ -3727,6 +3943,24 @@
     "getro_companies_endpoint": 0,
     "feeds": [],
     "domain": "zacuaventures.com"
+  },
+  {
+    "getro_id": 9000013,
+    "name": "Zensors",
+    "slug": "zensors",
+    "logo": "assets/logos/zensors.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "Zensors",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "zensors.com"
   },
   {
     "getro_id": 69232,
