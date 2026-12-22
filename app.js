@@ -192,7 +192,10 @@ function clearGroup(group) {
 
 function matchExcept(j, skip) {
   const q = filters.q.trim().toLowerCase();
-  if (skip !== "q" && q && !(j.title + " " + j.company).toLowerCase().includes(q)) return false;
+  if (skip !== "q" && q) {
+    const haystack = (j.title + " " + j.company + " " + jobLocations(j).join(" ")).toLowerCase();
+    if (!haystack.includes(q)) return false;
+  }
 
   if (skip !== "roles" && filters.roles.size && !j.roles.some((r) => filters.roles.has(r))) return false;
 
@@ -739,12 +742,30 @@ document.querySelectorAll("[data-coming-soon]").forEach((el) => {
   });
 });
 
-$("hero-search").addEventListener("submit", (e) => {
-  e.preventDefault();
+function applyHeroSearch(opts = {}) {
   filters.q = $("q").value;
   filters.locationText = $("location-q").value;
   shown = PAGE;
   render();
+  if (opts.scroll) {
+    const target = document.querySelector("#jobs-board .board") || $("jobs-board");
+    if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+}
+
+let searchDebounce = 0;
+function scheduleLiveSearch() {
+  clearTimeout(searchDebounce);
+  searchDebounce = setTimeout(() => applyHeroSearch({ scroll: false }), 120);
+}
+
+$("q").addEventListener("input", scheduleLiveSearch);
+$("location-q").addEventListener("input", scheduleLiveSearch);
+
+$("hero-search").addEventListener("submit", (e) => {
+  e.preventDefault();
+  clearTimeout(searchDebounce);
+  applyHeroSearch({ scroll: true });
 });
 
 $("sort").addEventListener("change", () => {
