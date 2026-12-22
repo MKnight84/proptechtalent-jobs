@@ -1,5 +1,6 @@
 import html
 import json
+import pathlib
 import re
 import sys
 import time
@@ -315,12 +316,28 @@ def main(only):
             jobs += pulled
             row["pulled"] = len(pulled)
     jobs = merge_unique(jobs)
+    archived_n = 0
     if not only:
+        # Re-tag stale / non-job rows so archive flags survive a full scrape rewrite.
+        sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+        from archive_jobs import apply_archive, summarize  # noqa: E402
+
+        jobs, archived = apply_archive(jobs)
+        archived_n = len(archived)
         with open("data/jobs.json", "w") as f:
             json.dump(jobs, f, separators=(",", ":"))
+        with open("data/archived_jobs.json", "w") as f:
+            json.dump(archived, f, indent=2)
+            f.write("\n")
+        summarize(archived)  # keep helper exercised; counts printed below
     with open("evidence/scrape_report.json", "w") as f:
         json.dump(report, f, indent=1)
-    print(len(jobs), "jobs from", sum(1 for r in report if r["pulled"] is not None), "feeds;", sum(1 for r in report if r["error"]), "feeds uncovered or failed;", sum(r.get("carried") or 0 for r in report), "carried")
+    print(
+        len(jobs), "jobs from", sum(1 for r in report if r["pulled"] is not None), "feeds;",
+        sum(1 for r in report if r["error"]), "feeds uncovered or failed;",
+        sum(r.get("carried") or 0 for r in report), "carried;",
+        archived_n, "archived",
+    )
 
 
 if __name__ == "__main__":

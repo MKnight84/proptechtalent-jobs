@@ -11,7 +11,9 @@
 <body>
 <header class="ptt-bar">
   <div class="ptt-inner">
-    <a class="ptt-brand" href="#jobs-board"><img src="assets/logo.png" alt="">proptechtalent</a>
+    <a class="ptt-brand" href="#jobs-board" aria-label="Foundation for Innovation in Real Estate home">
+      <img src="assets/logo.png" alt="Foundation for Innovation in Real Estate" width="103" height="36">
+    </a>
     <nav class="ptt-tabs" id="ptt-tabs" aria-label="Primary">
       <a class="active" href="#jobs-board" data-view="jobs">Find a job</a>
       <a href="#candidates" data-view="candidates">Find candidates</a>
@@ -20,23 +22,30 @@
       <button type="button" class="btn-outline" data-coming-soon="Upload your profile">Upload your profile</button>
       <button type="button" class="btn-solid" data-coming-soon="Post a job">Post a job</button>
     </div>
-    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="ptt-tabs" aria-label="Menu">
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="ptt-actions" aria-label="Menu">
       <span></span><span></span><span></span>
     </button>
   </div>
+  <nav class="ptt-mobile-tabs" id="ptt-mobile-tabs" aria-label="Primary mobile">
+    <a class="active" href="#jobs-board" data-view="jobs">Find a job</a>
+    <a href="#candidates" data-view="candidates">Find candidates</a>
+  </nav>
 </header>
 
 <section class="view" id="jobs-board">
   <section class="hero">
     <div class="hero-inner">
       <h1>Careers to Innovate in Real Estate</h1>
-      <p class="hero-tagline">Innovating the largest industry on Earth</p>
+      <p class="hero-stats" id="hero-stats" aria-live="polite">
+        <span class="hero-stat"><strong id="hero-job-count">–</strong> <span class="hero-stat-label">jobs</span></span>
+        <span class="hero-stat-sep" aria-hidden="true">·</span>
+        <span class="hero-stat"><strong id="hero-company-count">–</strong> <span class="hero-stat-label">companies</span></span>
+      </p>
       <form class="hero-search" id="hero-search" role="search">
         <input id="q" type="search" placeholder="Job title, company or keyword" autocomplete="off" aria-label="Keyword">
         <input id="location-q" type="search" placeholder="City, state or remote" autocomplete="off" aria-label="Location">
         <button type="submit" class="hero-search-btn">Search</button>
       </form>
-      <p class="hero-stats" id="hero-stats">– jobs · – companies</p>
     </div>
   </section>
   <main class="board">
