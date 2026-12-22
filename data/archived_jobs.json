@@ -25,7 +25,8 @@
     "stage": "series_d",
     "logo": "assets/logos/jobber.webp",
     "comp": null,
-    "domain": "getjobber.com",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "non_job"
   },
@@ -55,7 +56,8 @@
     "stage": "series_d",
     "logo": "assets/logos/jobber.webp",
     "comp": null,
-    "domain": "getjobber.com",
+    "first_seen": "2026-11-30",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "non_job"
   },
@@ -84,7 +86,8 @@
     "stage": "series_d",
     "logo": "assets/logos/jobber.webp",
     "comp": null,
-    "domain": "getjobber.com",
+    "first_seen": "2026-11-16",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "non_job"
   },
@@ -110,38 +113,10 @@
     "stage": "series_a",
     "logo": "assets/logos/flex-2-a5851101-9f65-4df0-921c-337b0808faf9.webp",
     "comp": null,
-    "domain": "getflex.com",
+    "first_seen": "2026-09-29",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "non_job"
-  },
-  {
-    "id": "lever-988d9c8d-4167-4cd1-aeb0-ce079f15cd5f",
-    "title": "Product Education Manager",
-    "company": "Entrata",
-    "company_slug": "entrata",
-    "locations": [
-      "United States"
-    ],
-    "remote": true,
-    "url": "https://jobs.lever.co/entrata/988d9c8d-4167-4cd1-aeb0-ce079f15cd5f",
-    "apply_url": "https://jobs.lever.co/entrata/988d9c8d-4167-4cd1-aeb0-ce079f15cd5f/apply",
-    "posted": "2025-05-23",
-    "roles": [
-      "Product"
-    ],
-    "sectors": [],
-    "seniority": null,
-    "stage": "private_equity",
-    "logo": "assets/logos/entrata.webp",
-    "comp": {
-      "currency": "USD",
-      "min": 55800,
-      "max": 88100,
-      "period": "year"
-    },
-    "domain": "entrata.com",
-    "archived": true,
-    "archive_reason": "stale"
   },
   {
     "id": "lever-0b76b68a-a15b-4846-b6c3-9697ccffb52e",
@@ -168,7 +143,8 @@
       "max": 23.65,
       "period": "hour"
     },
-    "domain": "entrata.com",
+    "first_seen": "2025-05-21",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -195,7 +171,8 @@
     "stage": "ipo",
     "logo": "assets/logos/equipmentshare.webp",
     "comp": null,
-    "domain": "equipmentshare.com",
+    "first_seen": "2025-05-21",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -222,7 +199,8 @@
     "stage": "ipo",
     "logo": "assets/logos/equipmentshare.webp",
     "comp": null,
-    "domain": "equipmentshare.com",
+    "first_seen": "2025-05-21",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -249,7 +227,8 @@
     "stage": "ipo",
     "logo": "assets/logos/equipmentshare.webp",
     "comp": null,
-    "domain": "equipmentshare.com",
+    "first_seen": "2025-05-21",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -276,7 +255,8 @@
     "stage": "ipo",
     "logo": "assets/logos/equipmentshare.webp",
     "comp": null,
-    "domain": "equipmentshare.com",
+    "first_seen": "2025-05-21",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -303,7 +283,8 @@
     "stage": "ipo",
     "logo": "assets/logos/equipmentshare.webp",
     "comp": null,
-    "domain": "equipmentshare.com",
+    "first_seen": "2025-05-21",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -330,7 +311,8 @@
     "stage": "ipo",
     "logo": "assets/logos/equipmentshare.webp",
     "comp": null,
-    "domain": "equipmentshare.com",
+    "first_seen": "2025-05-21",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -357,7 +339,8 @@
     "stage": "ipo",
     "logo": "assets/logos/equipmentshare.webp",
     "comp": null,
-    "domain": "equipmentshare.com",
+    "first_seen": "2025-05-21",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -382,7 +365,8 @@
     "stage": "ipo",
     "logo": "assets/logos/equipmentshare.webp",
     "comp": null,
-    "domain": "equipmentshare.com",
+    "first_seen": "2025-05-20",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -409,7 +393,8 @@
     "stage": "ipo",
     "logo": "assets/logos/equipmentshare.webp",
     "comp": null,
-    "domain": "equipmentshare.com",
+    "first_seen": "2025-05-20",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -436,7 +421,8 @@
     "stage": "ipo",
     "logo": "assets/logos/equipmentshare.webp",
     "comp": null,
-    "domain": "equipmentshare.com",
+    "first_seen": "2025-05-20",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -463,7 +449,8 @@
     "stage": "ipo",
     "logo": "assets/logos/equipmentshare.webp",
     "comp": null,
-    "domain": "equipmentshare.com",
+    "first_seen": "2025-05-20",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -490,7 +477,8 @@
     "stage": "ipo",
     "logo": "assets/logos/equipmentshare.webp",
     "comp": null,
-    "domain": "equipmentshare.com",
+    "first_seen": "2025-05-20",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -517,7 +505,8 @@
     "stage": "ipo",
     "logo": "assets/logos/equipmentshare.webp",
     "comp": null,
-    "domain": "equipmentshare.com",
+    "first_seen": "2025-05-20",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -542,7 +531,8 @@
     "stage": "ipo",
     "logo": "assets/logos/equipmentshare.webp",
     "comp": null,
-    "domain": "equipmentshare.com",
+    "first_seen": "2025-05-20",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -566,7 +556,8 @@
     "stage": "ipo",
     "logo": "assets/logos/costar-group-2-b52708fb-0825-4fff-9a74-966b7660dfe0.webp",
     "comp": null,
-    "domain": "costargroup.com",
+    "first_seen": "2025-05-09",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -593,7 +584,8 @@
     "stage": "series_unknown",
     "logo": "assets/logos/handoff-2-2276278c-091f-4396-89e3-0ce7ae0a7121.webp",
     "comp": null,
-    "domain": "handoff.ai",
+    "first_seen": "2025-05-07",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -623,7 +615,8 @@
       "max": 250000,
       "period": "year"
     },
-    "domain": "fieldai.com",
+    "first_seen": "2025-05-02",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -647,7 +640,8 @@
     "stage": "private_equity",
     "logo": "assets/logos/entrata.webp",
     "comp": null,
-    "domain": "entrata.com",
+    "first_seen": "2025-04-29",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -671,7 +665,8 @@
     "stage": "series_d",
     "logo": "assets/logos/blueground.webp",
     "comp": null,
-    "domain": "theblueground.com",
+    "first_seen": "2025-04-23",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -703,7 +698,8 @@
       "max": 262000,
       "period": "year"
     },
-    "domain": "buildops.com",
+    "first_seen": "2025-04-05",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -733,7 +729,8 @@
       "max": 200000,
       "period": "year"
     },
-    "domain": "fieldai.com",
+    "first_seen": "2025-03-11",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -757,7 +754,8 @@
     "stage": "series_c",
     "logo": "assets/logos/built-robotics.webp",
     "comp": null,
-    "domain": "builtrobotics.com",
+    "first_seen": "2025-03-07",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -784,7 +782,8 @@
     "stage": "series_unknown",
     "logo": "assets/logos/placer-ai-2.webp",
     "comp": null,
-    "domain": "placer.ai",
+    "first_seen": "2025-03-06",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -811,7 +810,8 @@
     "stage": "acquisition",
     "logo": "assets/logos/hometree.webp",
     "comp": null,
-    "domain": "hometree.co.uk",
+    "first_seen": "2025-02-28",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -845,7 +845,8 @@
     "stage": "acquisition",
     "logo": "assets/logos/hometree.webp",
     "comp": null,
-    "domain": "hometree.co.uk",
+    "first_seen": "2024-11-18",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -879,7 +880,8 @@
     "stage": "acquisition",
     "logo": "assets/logos/hometree.webp",
     "comp": null,
-    "domain": "hometree.co.uk",
+    "first_seen": "2024-11-18",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -906,7 +908,8 @@
     "stage": "series_c",
     "logo": "assets/logos/placemakr.webp",
     "comp": null,
-    "domain": "placemakr.com",
+    "first_seen": "2024-11-07",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -933,7 +936,8 @@
     "stage": "undisclosed",
     "logo": "assets/logos/orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe.webp",
     "comp": null,
-    "domain": "orchard.com",
+    "first_seen": "2024-10-28",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -960,7 +964,8 @@
     "stage": "undisclosed",
     "logo": "assets/logos/orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe.webp",
     "comp": null,
-    "domain": "orchard.com",
+    "first_seen": "2024-10-28",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -987,7 +992,8 @@
     "stage": "undisclosed",
     "logo": "assets/logos/orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe.webp",
     "comp": null,
-    "domain": "orchard.com",
+    "first_seen": "2024-10-14",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1020,7 +1026,8 @@
       "max": 150000,
       "period": "year"
     },
-    "domain": "trunktools.com",
+    "first_seen": "2024-10-10",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1045,7 +1052,8 @@
     "stage": "ipo",
     "logo": "assets/logos/equipmentshare.webp",
     "comp": null,
-    "domain": "equipmentshare.com",
+    "first_seen": "2024-08-19",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1072,7 +1080,8 @@
     "stage": "series_f",
     "logo": "assets/logos/eliseai.webp",
     "comp": null,
-    "domain": "eliseai.com",
+    "first_seen": "2024-07-24",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1100,7 +1109,8 @@
     "stage": "private_equity",
     "logo": "assets/logos/happyco-2-5b490b28-d0ed-4bc4-8b1c-91c17146a6e8.webp",
     "comp": null,
-    "domain": "happy.co",
+    "first_seen": "2024-03-22",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1125,7 +1135,8 @@
     "stage": "series_unknown",
     "logo": "assets/logos/thalo-labs.webp",
     "comp": null,
-    "domain": "thalolabs.com",
+    "first_seen": "2024-03-21",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "non_job"
   },
@@ -1150,7 +1161,8 @@
     "stage": "series_b",
     "logo": "assets/logos/setpoint-2.webp",
     "comp": null,
-    "domain": "setpoint.io",
+    "first_seen": "2024-01-29",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1179,7 +1191,8 @@
       "max": 135000,
       "period": "year"
     },
-    "domain": "entrata.com",
+    "first_seen": "2024-01-10",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1204,7 +1217,8 @@
     "stage": "ipo",
     "logo": "assets/logos/equipmentshare.webp",
     "comp": null,
-    "domain": "equipmentshare.com",
+    "first_seen": "2024-01-05",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1231,7 +1245,8 @@
     "stage": "series_b",
     "logo": "assets/logos/proper-2.webp",
     "comp": null,
-    "domain": "proper.ai",
+    "first_seen": "2023-12-13",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1259,7 +1274,8 @@
     "stage": "other",
     "logo": "assets/logos/promise-robotics.webp",
     "comp": null,
-    "domain": "promiserobotics.com",
+    "first_seen": "2023-11-10",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1286,7 +1302,8 @@
     "stage": "undisclosed",
     "logo": "assets/logos/orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe.webp",
     "comp": null,
-    "domain": "orchard.com",
+    "first_seen": "2023-11-10",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1313,7 +1330,8 @@
     "stage": "undisclosed",
     "logo": "assets/logos/orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe.webp",
     "comp": null,
-    "domain": "orchard.com",
+    "first_seen": "2023-11-10",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1340,7 +1358,8 @@
     "stage": "undisclosed",
     "logo": "assets/logos/orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe.webp",
     "comp": null,
-    "domain": "orchard.com",
+    "first_seen": "2023-11-10",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1367,7 +1386,8 @@
     "stage": "undisclosed",
     "logo": "assets/logos/orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe.webp",
     "comp": null,
-    "domain": "orchard.com",
+    "first_seen": "2023-11-10",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1394,7 +1414,8 @@
     "stage": "undisclosed",
     "logo": "assets/logos/orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe.webp",
     "comp": null,
-    "domain": "orchard.com",
+    "first_seen": "2023-11-10",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1421,7 +1442,8 @@
     "stage": "undisclosed",
     "logo": "assets/logos/orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe.webp",
     "comp": null,
-    "domain": "orchard.com",
+    "first_seen": "2023-11-10",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1443,7 +1465,8 @@
     "stage": "undisclosed",
     "logo": "assets/logos/path-robotics.webp",
     "comp": null,
-    "domain": "path-robotics.com",
+    "first_seen": "2023-11-06",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1471,7 +1494,8 @@
     "stage": "series_unknown",
     "logo": "assets/logos/bilt-rewards-2.webp",
     "comp": null,
-    "domain": "biltrewards.com",
+    "first_seen": "2023-10-26",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1498,7 +1522,8 @@
     "stage": "ipo",
     "logo": "assets/logos/hippo-insurance-2.webp",
     "comp": null,
-    "domain": "hippo.com",
+    "first_seen": "2023-10-20",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "non_job",
     "talent_pool_outreach": true
@@ -1524,7 +1549,8 @@
     "stage": "ipo",
     "logo": "assets/logos/equipmentshare.webp",
     "comp": null,
-    "domain": "equipmentshare.com",
+    "first_seen": "2023-10-16",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1549,7 +1575,8 @@
     "stage": "series_a",
     "logo": "assets/logos/field-materials-2.webp",
     "comp": null,
-    "domain": "fieldmaterials.com",
+    "first_seen": "2023-07-07",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1574,7 +1601,8 @@
     "stage": "series_a",
     "logo": "assets/logos/field-materials-2.webp",
     "comp": null,
-    "domain": "fieldmaterials.com",
+    "first_seen": "2023-06-27",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1601,7 +1629,8 @@
     "stage": "series_b",
     "logo": "assets/logos/proper-2.webp",
     "comp": null,
-    "domain": "proper.ai",
+    "first_seen": "2023-05-24",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1627,7 +1656,8 @@
     "stage": "series_a",
     "logo": "assets/logos/ecoworks-2.webp",
     "comp": null,
-    "domain": "ecoworks.tech",
+    "first_seen": "2023-05-15",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1652,7 +1682,8 @@
     "stage": "series_a",
     "logo": "assets/logos/paintjet.webp",
     "comp": null,
-    "domain": "paintjet.com",
+    "first_seen": "2023-01-06",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "non_job"
   },
@@ -1677,7 +1708,8 @@
     "stage": "ipo",
     "logo": "assets/logos/equipmentshare.webp",
     "comp": null,
-    "domain": "equipmentshare.com",
+    "first_seen": "2022-10-20",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1707,7 +1739,8 @@
     "stage": "series_e",
     "logo": "assets/logos/vts-2.webp",
     "comp": null,
-    "domain": "vts.com",
+    "first_seen": "2022-07-07",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "non_job",
     "talent_pool_outreach": true
@@ -1738,7 +1771,8 @@
     "stage": "series_e",
     "logo": "assets/logos/vts-2.webp",
     "comp": null,
-    "domain": "vts.com",
+    "first_seen": "2022-07-07",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "non_job",
     "talent_pool_outreach": true
@@ -1765,7 +1799,8 @@
     "stage": "series_unknown",
     "logo": "assets/logos/bilt-rewards-2.webp",
     "comp": null,
-    "domain": "biltrewards.com",
+    "first_seen": "2022-06-08",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1789,7 +1824,8 @@
     "stage": "private_equity",
     "logo": "assets/logos/entrata.webp",
     "comp": null,
-    "domain": "entrata.com",
+    "first_seen": "2022-05-12",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1813,7 +1849,34 @@
     "stage": "private_equity",
     "logo": "assets/logos/entrata.webp",
     "comp": null,
-    "domain": "entrata.com",
+    "first_seen": "2022-05-12",
+    "last_seen": "2026-12-22",
+    "archived": true,
+    "archive_reason": "stale"
+  },
+  {
+    "id": "tt-1da9e74a-17cc-4e53-8be2-4cc46a7d56a7",
+    "title": "Spontanans\u00f6kan",
+    "company": "Pigello",
+    "company_slug": "pigello",
+    "locations": [
+      "Stockholm"
+    ],
+    "remote": false,
+    "url": "https://karriar.pigello.se/jobs/1717562-spontanansokan",
+    "apply_url": "https://karriar.pigello.se/jobs/1717562-spontanansokan",
+    "posted": "2022-04-19",
+    "roles": [],
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "seniority": null,
+    "stage": "seed",
+    "logo": "assets/logos/pigello.webp",
+    "comp": null,
+    "first_seen": "2022-04-19",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1838,7 +1901,8 @@
     "stage": "acquisition",
     "logo": "assets/logos/cherre.webp",
     "comp": null,
-    "domain": "cherre.com",
+    "first_seen": "2022-03-18",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1863,7 +1927,8 @@
     "stage": "series_a",
     "logo": "assets/logos/field-materials-2.webp",
     "comp": null,
-    "domain": "fieldmaterials.com",
+    "first_seen": "2022-01-26",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1888,7 +1953,8 @@
     "stage": "series_a",
     "logo": "assets/logos/field-materials-2.webp",
     "comp": null,
-    "domain": "fieldmaterials.com",
+    "first_seen": "2022-01-26",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1913,7 +1979,8 @@
     "stage": "series_a",
     "logo": "assets/logos/field-materials-2.webp",
     "comp": null,
-    "domain": "fieldmaterials.com",
+    "first_seen": "2022-01-26",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1939,7 +2006,8 @@
     "stage": "private_equity",
     "logo": "assets/logos/happyco-2-5b490b28-d0ed-4bc4-8b1c-91c17146a6e8.webp",
     "comp": null,
-    "domain": "happy.co",
+    "first_seen": "2021-12-22",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -1964,7 +2032,8 @@
     "stage": "acquisition",
     "logo": "assets/logos/75f.webp",
     "comp": null,
-    "domain": "75f.io",
+    "first_seen": "2021-09-20",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "non_job"
   },
@@ -1991,7 +2060,8 @@
     "stage": "series_b",
     "logo": "assets/logos/proper-2.webp",
     "comp": null,
-    "domain": "proper.ai",
+    "first_seen": "2021-09-01",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -2018,7 +2088,8 @@
     "stage": "series_b",
     "logo": "assets/logos/proper-2.webp",
     "comp": null,
-    "domain": "proper.ai",
+    "first_seen": "2021-07-08",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -2045,7 +2116,8 @@
     "stage": "series_b",
     "logo": "assets/logos/proper-2.webp",
     "comp": null,
-    "domain": "proper.ai",
+    "first_seen": "2021-07-08",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -2072,7 +2144,8 @@
     "stage": "series_b",
     "logo": "assets/logos/proper-2.webp",
     "comp": null,
-    "domain": "proper.ai",
+    "first_seen": "2021-07-08",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -2099,7 +2172,8 @@
     "stage": "series_d",
     "logo": "assets/logos/icon.webp",
     "comp": null,
-    "domain": "iconbuild.com",
+    "first_seen": "2021-06-04",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -2126,7 +2200,8 @@
     "stage": "series_b",
     "logo": "assets/logos/proper-2.webp",
     "comp": null,
-    "domain": "proper.ai",
+    "first_seen": "2021-04-28",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -2153,7 +2228,8 @@
     "stage": "series_b",
     "logo": "assets/logos/proper-2.webp",
     "comp": null,
-    "domain": "proper.ai",
+    "first_seen": "2021-04-08",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -2180,7 +2256,8 @@
     "stage": "series_b",
     "logo": "assets/logos/proper-2.webp",
     "comp": null,
-    "domain": "proper.ai",
+    "first_seen": "2021-04-08",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -2207,7 +2284,8 @@
     "stage": "series_b",
     "logo": "assets/logos/proper-2.webp",
     "comp": null,
-    "domain": "proper.ai",
+    "first_seen": "2021-04-08",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -2234,7 +2312,8 @@
     "stage": "series_b",
     "logo": "assets/logos/neighbor.webp",
     "comp": null,
-    "domain": "neighbor.com",
+    "first_seen": "2020-02-12",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -2259,7 +2338,8 @@
     "stage": "acquisition",
     "logo": "assets/logos/industrious.webp",
     "comp": null,
-    "domain": "industriousoffice.com",
+    "first_seen": "2019-10-08",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -2284,7 +2364,8 @@
     "stage": "series_b",
     "logo": "assets/logos/kiwi-2.webp",
     "comp": null,
-    "domain": "kiwi.ki",
+    "first_seen": "2016-06-15",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "stale"
   },
@@ -2338,7 +2419,8 @@
     "stage": "other",
     "logo": "assets/logos/unacast.webp",
     "comp": null,
-    "domain": "unacast.com",
+    "first_seen": "2026-12-20",
+    "last_seen": "2026-12-22",
     "archived": true,
     "archive_reason": "non_job"
   }
