@@ -34,7 +34,6 @@ const DATE_OPTIONS = [
   ["7", "Past 7 days"],
   ["30", "Past 30 days"],
 ];
-const VIEW_IDS = { jobs: "jobs-board", candidates: "candidates", "coming-soon": "coming-soon" };
 
 const $ = (id) => document.getElementById(id);
 const escape = (s) => String(s).replace(/[&<>"']/g, (c) => "&#" + c.charCodeAt(0) + ";");
@@ -48,15 +47,18 @@ const companyInitials = (name) => {
 };
 const daysAgo = (iso) => Math.floor((Date.now() - Date.parse(iso)) / 864e5);
 const hoursAgo = (iso) => (Date.now() - Date.parse(iso)) / 36e5;
+const jobKey = (j) => `${j.company_slug || ""}:${j.id}`;
+const isMobileDrawer = () => window.matchMedia("(max-width: 767px)").matches;
 
 let jobs = [];
 let shown = PAGE;
 let allLocations = [];
 let companies = [];
 let companyCount = 0;
-let currentView = "jobs";
 let syncingUrl = false;
-let comingSoonTitle = "Coming soon";
+let openJobKey = null;
+let drawerTrigger = null;
+let copyResetTimer = 0;
 const expanded = { roles: false, locations: false, sectors: false, companies: false, stages: false, seniority: false };
 const collapsed = {
   roles: false,
@@ -114,6 +116,10 @@ function locationLabel(list) {
   if (!list.length) return "";
   if (list.length <= 2) return list.join(" · ");
   return list.slice(0, 2).join(" · ") + " +" + (list.length - 2);
+}
+
+function workModeLabel(j) {
+  return j.remote ? "Remote" : "On-site";
 }
 
 function dedupeJobs(list) {
@@ -236,6 +242,10 @@ function matchExcept(j, skip) {
 
 const matches = (j) => matchExcept(j, null);
 
+function filteredJobs() {
+  return sortHits(jobs.filter(matches));
+}
+
 function countFor(predicate, skip) {
   let n = 0;
   for (const j of jobs) if (matchExcept(j, skip) && predicate(j)) n += 1;
@@ -324,7 +334,6 @@ function setCsv(params, key, set) {
 
 function stateToParams() {
   const params = new URLSearchParams();
-  if (currentView && currentView !== "jobs") params.set("view", currentView);
   if (filters.q.trim()) params.set("q", filters.q.trim());
   if (filters.locationText.trim()) params.set("loc", filters.locationText.trim());
   if (filters.workplace !== "any") params.set("workplace", filters.workplace);
@@ -336,6 +345,7 @@ function stateToParams() {
   setCsv(params, "seniority", filters.seniority);
   if (filters.datePosted !== "any") params.set("date", filters.datePosted);
   if (sortMode !== "newest") params.set("sort", sortMode);
+  if (openJobKey) params.set("job", openJobKey);
   return params;
 }
 
@@ -345,7 +355,7 @@ function writeUrl(replace) {
   const qs = params.toString();
   const url = qs ? `${location.pathname}?${qs}` : location.pathname;
   const method = replace ? "replaceState" : "pushState";
-  history[method]({ view: currentView }, "", url);
+  history[method]({ job: openJobKey }, "", url);
 }
 
 function parseCsv(params, key) {
@@ -367,13 +377,183 @@ function applyParams(params) {
   filters.seniority = new Set(parseCsv(params, "seniority"));
   filters.datePosted = params.get("date") || "any";
   sortMode = params.get("sort") === "company" ? "company" : "newest";
-  const view = params.get("view") || "jobs";
-  currentView = VIEW_IDS[view] ? view : "jobs";
-  if (currentView === "coming-soon") comingSoonTitle = params.get("soon") || "Coming soon";
+  openJobKey = params.get("job") || null;
 }
 
 function readUrlIntoState() {
   applyParams(new URLSearchParams(location.search));
+}
+
+function findJobByKey(key) {
+  if (!key) return null;
+  return jobs.find((j) => jobKey(j) === key) || null;
+}
+
+function canonicalJobUrl(key) {
+  const params = stateToParams();
+  if (key) params.set("job", key);
+  else params.delete("job");
+  const qs = params.toString();
+  const path = location.pathname + (qs ? `?${qs}` : "");
+  return location.origin + path;
+}
+
+function logoHtml(j, sizeClass) {
+  const initials = escape(companyInitials(j.company));
+  const cls = sizeClass ? `job-logo ${sizeClass}` : "job-logo";
+  if (j.logo) {
+    return `<img class="${cls}" src="${escape(j.logo)}" alt="" loading="lazy" data-initial="${initials}" data-domain="${escape(j.domain || "")}" data-fallback="favicon" onerror="logoFallback(this)">`;
+  }
+  return `<div class="${cls} fallback">${initials}</div>`;
+}
+
+function factCell(label, value) {
+  if (!value) return "";
+  return `<div class="drawer-fact"><dt>${escape(label)}</dt><dd>${escape(value)}</dd></div>`;
+}
+
+function renderDrawerContent(j) {
+  const title = cleanTitle(j.title);
+  const age = j.posted ? posted(j.posted) : "";
+  const locs = locationLabel(jobLocations(j));
+  const mode = workModeLabel(j);
+  const seniority = SENIORITY[j.seniority] || "";
+  const stage = j.stage ? labelStage(j.stage) : "";
+  const comp = j.comp ? pay(j.comp) : "";
+  const facts = [
+    factCell("Location", locs),
+    factCell("Remote / Work mode", mode),
+    factCell("Seniority", seniority),
+    factCell("Stage", stage),
+    factCell("Comp", comp),
+  ].filter(Boolean).join("");
+
+  const roles = (j.roles || []).filter(Boolean);
+  const sectors = jobSectors(j);
+  const rolePills = roles.map((r) => `<span>${escape(r)}</span>`).join("");
+  const sectorPills = sectors.map((s) => `<span>${escape(s)}</span>`).join("");
+
+  $("drawer-body").innerHTML = `
+    <div class="drawer-top">
+      ${logoHtml(j, "drawer-logo")}
+      <div class="drawer-heading">
+        <h2 id="drawer-title" class="drawer-title">${escape(title)}</h2>
+        <p class="drawer-company">${escape(j.company)}</p>
+        ${age ? `<p class="drawer-posted">${escape(age)}</p>` : ""}
+      </div>
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="Close">✕</button>
+    </div>
+    ${facts ? `<dl class="drawer-facts">${facts}</dl>` : ""}
+    ${roles.length ? `<div class="drawer-tags" aria-label="Roles">${rolePills}</div>` : ""}
+    ${sectors.length ? `<div class="drawer-tags" aria-label="Sectors">${sectorPills}</div>` : ""}
+    <p class="drawer-note">Full job description is hosted on ${escape(j.company)}'s application page.</p>
+  `;
+
+  const applyUrl = j.apply_url || j.url;
+  const listingUrl = j.url || "";
+  const showListing = listingUrl && applyUrl && listingUrl !== applyUrl;
+  $("drawer-actions").innerHTML = `
+    <a class="btn-solid drawer-apply" href="${escape(applyUrl)}" target="_blank" rel="noopener noreferrer">Apply at ${escape(j.company)} ↗</a>
+    <button type="button" class="drawer-copy" id="drawer-copy">Copy link</button>
+    ${showListing ? `<a class="drawer-listing" href="${escape(listingUrl)}" target="_blank" rel="noopener noreferrer">View listing ↗</a>` : ""}
+  `;
+}
+
+function syncDrawerChrome() {
+  const drawer = $("job-drawer");
+  const mobile = isMobileDrawer();
+  drawer.setAttribute("aria-modal", mobile ? "true" : "false");
+  document.body.classList.toggle("drawer-open", !!openJobKey);
+  document.body.classList.toggle("drawer-mobile-open", !!openJobKey && mobile);
+}
+
+function openDrawer(j, opts = {}) {
+  if (!j) return;
+  const key = jobKey(j);
+  const wasOpen = !!openJobKey;
+  openJobKey = key;
+  if (opts.trigger) drawerTrigger = opts.trigger;
+
+  // Ensure the opened job is within the currently rendered page window.
+  const hits = filteredJobs();
+  const idx = hits.findIndex((x) => jobKey(x) === key);
+  let needsListRender = false;
+  if (idx >= 0 && idx + 1 > shown) {
+    shown = Math.ceil((idx + 1) / PAGE) * PAGE;
+    needsListRender = true;
+  }
+
+  renderDrawerContent(j);
+  const drawer = $("job-drawer");
+  drawer.hidden = false;
+  syncDrawerChrome();
+  if (needsListRender) render({ pushUrl: false });
+  else highlightActiveCards();
+  if (opts.focusClose !== false) {
+    const closeBtn = $("drawer-close") || $("drawer-back");
+    closeBtn?.focus();
+  }
+  if (opts.pushUrl !== false) writeUrl(!!opts.replaceUrl || wasOpen);
+}
+
+function closeDrawer(opts = {}) {
+  if (!openJobKey && $("job-drawer").hidden) return;
+  openJobKey = null;
+  $("job-drawer").hidden = true;
+  $("drawer-body").innerHTML = "";
+  $("drawer-actions").innerHTML = "";
+  syncDrawerChrome();
+  highlightActiveCards();
+  if (opts.pushUrl !== false) writeUrl(!!opts.replaceUrl);
+  if (opts.restoreFocus !== false && drawerTrigger) {
+    const el = drawerTrigger;
+    drawerTrigger = null;
+    if (el.isConnected) el.focus();
+  } else {
+    drawerTrigger = null;
+  }
+}
+
+function highlightActiveCards() {
+  document.querySelectorAll(".job.is-active").forEach((el) => el.classList.remove("is-active"));
+  if (!openJobKey) return;
+  document.querySelectorAll(`.job[data-job-key="${CSS.escape(openJobKey)}"]`).forEach((el) => {
+    el.classList.add("is-active");
+  });
+}
+
+function stepDrawer(delta) {
+  if (!openJobKey) return;
+  const hits = filteredJobs();
+  if (!hits.length) return;
+  const idx = hits.findIndex((j) => jobKey(j) === openJobKey);
+  if (idx < 0) return;
+  const next = hits[idx + delta];
+  if (!next) return;
+  const key = jobKey(next);
+  if (idx + delta + 1 > shown) {
+    shown = Math.ceil((idx + delta + 1) / PAGE) * PAGE;
+  }
+  openJobKey = key;
+  renderDrawerContent(next);
+  syncDrawerChrome();
+  render({ pushUrl: false });
+  writeUrl(false);
+  $("job-drawer").hidden = false;
+}
+
+function syncOpenJobFromState(opts = {}) {
+  if (!openJobKey) {
+    if (!$("job-drawer").hidden) closeDrawer({ pushUrl: false, restoreFocus: false });
+    return;
+  }
+  const j = findJobByKey(openJobKey);
+  if (!j) {
+    openJobKey = null;
+    closeDrawer({ pushUrl: false, restoreFocus: false });
+    return;
+  }
+  openDrawer(j, { pushUrl: false, replaceUrl: true, focusClose: opts.focusClose });
 }
 
 function renderFilters() {
@@ -511,7 +691,7 @@ window.logoFallback = (img) => {
     return;
   }
   const el = document.createElement("div");
-  el.className = "job-logo fallback";
+  el.className = img.className.includes("drawer-logo") ? "job-logo drawer-logo fallback" : "job-logo fallback";
   el.textContent = img.getAttribute("data-initial") || "?";
   img.replaceWith(el);
 };
@@ -520,16 +700,15 @@ function cardInner(j, showNew) {
   const locs = jobLocations(j);
   const locText = locationLabel(locs);
   const tags = [labelStage(j.stage), ...jobSectors(j), SENIORITY[j.seniority]].filter(Boolean).slice(0, 3);
-  const initials = escape(companyInitials(j.company));
   const title = cleanTitle(j.title);
   const primary = [j.company, locText || null, j.comp ? pay(j.comp) : null].filter(Boolean);
   const age = j.posted ? posted(j.posted) : "";
-  const logo = j.logo
-    ? `<img class="job-logo" src="${escape(j.logo)}" alt="" loading="lazy" data-initial="${initials}" data-domain="${escape(j.domain || "")}" data-fallback="favicon" onerror="logoFallback(this)">`
-    : `<div class="job-logo fallback">${initials}</div>`;
+  const key = jobKey(j);
+  const active = openJobKey === key ? " is-active" : "";
+  const href = j.url || j.apply_url || "#";
   return `
-  <a class="job" href="${escape(j.url)}" target="_blank" rel="noopener">
-    ${logo}
+  <a class="job${active}" href="${escape(href)}" target="_blank" rel="noopener noreferrer" data-job-key="${escape(key)}">
+    ${logoHtml(j)}
     <div class="job-body">
       <div class="job-title-row">
         <h3 class="job-title">${escape(title)}</h3>
@@ -590,7 +769,7 @@ function render(opts = {}) {
   const pushUrl = opts.pushUrl !== false;
   const replaceUrl = !!opts.replaceUrl;
 
-  const hits = sortHits(jobs.filter(matches));
+  const hits = filteredJobs();
   const total = hits.length;
   const folded = foldNewest(hits);
   const newCount = hits.filter(isNewJob).length;
@@ -638,6 +817,7 @@ function render(opts = {}) {
   $("location-q").value = filters.locationText;
   $("sort").value = sortMode;
   renderFilters();
+  highlightActiveCards();
 
   if (pushUrl) writeUrl(replaceUrl);
 }
@@ -689,22 +869,6 @@ function setNavOpen(open) {
   $("nav-toggle")?.classList.toggle("is-open", open);
 }
 
-function showView(id, opts = {}) {
-  const viewKey = id === "jobs-board" ? "jobs" : id === "candidates" ? "candidates" : id === "coming-soon" ? "coming-soon" : "jobs";
-  currentView = viewKey;
-  ["jobs-board", "candidates", "coming-soon"].forEach((vid) => {
-    const el = $(vid);
-    if (el) el.hidden = vid !== (VIEW_IDS[viewKey] || "jobs-board");
-  });
-  if (viewKey === "coming-soon") $("coming-soon-title").textContent = comingSoonTitle;
-  document.querySelectorAll(".ptt-tabs a, .ptt-mobile-tabs a").forEach((a) => {
-    a.classList.toggle("active", a.getAttribute("data-view") === (viewKey === "jobs" ? "jobs" : viewKey === "candidates" ? "candidates" : ""));
-  });
-  setNavOpen(false);
-  if (!opts.skipScroll) window.scrollTo(0, 0);
-  if (opts.pushUrl !== false) writeUrl(!!opts.replaceUrl);
-}
-
 $("nav-toggle").addEventListener("click", (e) => {
   e.stopPropagation();
   const bar = document.querySelector(".ptt-bar");
@@ -719,27 +883,65 @@ document.addEventListener("click", (e) => {
 });
 
 document.addEventListener("keydown", (e) => {
-  if (e.key !== "Escape") return;
-  if (document.querySelector(".ptt-bar")?.classList.contains("open")) setNavOpen(false);
-  if ($("filters")?.classList.contains("open")) setFiltersOpen(false);
+  const tag = (e.target && e.target.tagName) || "";
+  const inField = /^(INPUT|TEXTAREA|SELECT)$/.test(tag) || e.target?.isContentEditable;
+
+  if (e.key !== "Escape") {
+    if (!openJobKey || inField) return;
+    if (e.key === "ArrowDown") {
+      e.preventDefault();
+      stepDrawer(1);
+    } else if (e.key === "ArrowUp") {
+      e.preventDefault();
+      stepDrawer(-1);
+    }
+    return;
+  }
+
+  if (document.querySelector(".ptt-bar")?.classList.contains("open")) {
+    setNavOpen(false);
+    return;
+  }
+  if ($("filters")?.classList.contains("open")) {
+    setFiltersOpen(false);
+    return;
+  }
+  if (openJobKey) {
+    e.preventDefault();
+    closeDrawer();
+  }
 });
 
-document.querySelectorAll("[data-view]").forEach((el) => {
-  el.addEventListener("click", (e) => {
-    const view = el.getAttribute("data-view");
-    if (!view) return;
-    e.preventDefault();
-    if (view === "jobs") showView("jobs-board");
-    else if (view === "candidates") showView("candidates");
-  });
+window.addEventListener("resize", () => {
+  if (openJobKey) syncDrawerChrome();
 });
 
-document.querySelectorAll("[data-coming-soon]").forEach((el) => {
-  el.addEventListener("click", (e) => {
-    e.preventDefault();
-    comingSoonTitle = el.getAttribute("data-coming-soon") || "Coming soon";
-    showView("coming-soon");
-  });
+$("drawer-back").addEventListener("click", () => closeDrawer());
+
+$("job-drawer").addEventListener("click", (e) => {
+  if (e.target.closest("#drawer-close")) {
+    closeDrawer();
+    return;
+  }
+  const copyBtn = e.target.closest("#drawer-copy");
+  if (!copyBtn) return;
+  const url = canonicalJobUrl(openJobKey);
+  const done = () => {
+    copyBtn.textContent = "Copied";
+    clearTimeout(copyResetTimer);
+    copyResetTimer = setTimeout(() => {
+      if (copyBtn.isConnected) copyBtn.textContent = "Copy link";
+    }, 1500);
+  };
+  if (navigator.clipboard?.writeText) {
+    navigator.clipboard.writeText(url).then(done).catch(() => {
+      window.prompt("Copy link", url);
+      done();
+    });
+  } else {
+    window.prompt("Copy link", url);
+    done();
+  }
 });
 
 function applyHeroSearch(opts = {}) {
@@ -786,11 +988,23 @@ $("active-chips").addEventListener("click", (e) => {
 $("jobs").addEventListener("click", (e) => {
   const emptyClear = e.target.closest("#empty-clear");
   if (emptyClear) { clearFilters(); return; }
-  const btn = e.target.closest("[data-expand-company]");
-  if (!btn) return;
+  const expand = e.target.closest("[data-expand-company]");
+  if (expand) {
+    e.preventDefault();
+    expandedCompanies.add(expand.getAttribute("data-expand-company"));
+    render();
+    return;
+  }
+  const cardEl = e.target.closest("a.job[data-job-key]");
+  if (!cardEl) return;
+  // Keep Ctrl/Cmd-click, Shift-click, and non-primary clicks as normal link opens.
+  if (e.defaultPrevented) return;
+  if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
   e.preventDefault();
-  expandedCompanies.add(btn.getAttribute("data-expand-company"));
-  render();
+  const key = cardEl.getAttribute("data-job-key");
+  const j = findJobByKey(key);
+  if (!j) return;
+  openDrawer(j, { trigger: cardEl });
 });
 
 $("clear-overlay").addEventListener("click", () => clearFilters());
@@ -878,8 +1092,8 @@ $("filter-groups").addEventListener("input", (e) => {
 function bootFromUrl() {
   syncingUrl = true;
   readUrlIntoState();
-  showView(VIEW_IDS[currentView] || "jobs-board", { pushUrl: false, skipScroll: true });
   render({ pushUrl: false });
+  syncOpenJobFromState({ focusClose: false });
   syncingUrl = false;
   writeUrl(true);
 }
@@ -888,8 +1102,9 @@ window.addEventListener("popstate", () => {
   syncingUrl = true;
   readUrlIntoState();
   shown = PAGE;
-  showView(VIEW_IDS[currentView] || "jobs-board", { pushUrl: false });
   render({ pushUrl: false });
+  if (openJobKey) syncOpenJobFromState({ focusClose: false });
+  else closeDrawer({ pushUrl: false, restoreFocus: true });
   syncingUrl = false;
 });
 

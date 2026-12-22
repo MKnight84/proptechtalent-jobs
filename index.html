@@ -11,24 +11,24 @@
 <body>
 <header class="ptt-bar">
   <div class="ptt-inner">
-    <a class="ptt-brand" href="#jobs-board" aria-label="Foundation for Innovation in Real Estate home">
+    <a class="ptt-brand" href="./" aria-label="Foundation for Innovation in Real Estate home">
       <img src="assets/logo.png" alt="Foundation for Innovation in Real Estate" width="103" height="36">
     </a>
     <nav class="ptt-tabs" id="ptt-tabs" aria-label="Primary">
-      <a class="active" href="#jobs-board" data-view="jobs">Find a job</a>
-      <a href="#candidates" data-view="candidates">Find candidates</a>
+      <a class="active" href="./">Find a job</a>
+      <a href="find-candidates/">Find candidates</a>
     </nav>
     <div class="ptt-actions">
-      <button type="button" class="btn-outline" data-coming-soon="Upload your profile">Upload your profile</button>
-      <button type="button" class="btn-solid" data-coming-soon="Post a job">Post a job</button>
+      <a class="btn-outline" href="upload-profile/">Upload your profile</a>
+      <a class="btn-solid" href="post-job/">Post a job</a>
     </div>
     <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="ptt-actions" aria-label="Menu">
       <span></span><span></span><span></span>
     </button>
   </div>
   <nav class="ptt-mobile-tabs" id="ptt-mobile-tabs" aria-label="Primary mobile">
-    <a class="active" href="#jobs-board" data-view="jobs">Find a job</a>
-    <a href="#candidates" data-view="candidates">Find candidates</a>
+    <a class="active" href="./">Find a job</a>
+    <a href="find-candidates/">Find candidates</a>
   </nav>
 </header>
 
@@ -84,21 +84,13 @@
   </main>
 </section>
 
-<section class="view placeholder-view" id="candidates" hidden>
-  <div class="placeholder-card">
-    <h1>Find candidates</h1>
-    <p>Coming soon.</p>
-    <a class="btn-solid" href="#jobs-board" data-view="jobs">Back to Find a job</a>
+<div class="job-drawer" id="job-drawer" hidden role="dialog" aria-labelledby="drawer-title" aria-modal="false">
+  <div class="drawer-mobile-top">
+    <button type="button" class="drawer-back" id="drawer-back">← Back to jobs</button>
   </div>
-</section>
-
-<section class="view placeholder-view" id="coming-soon" hidden>
-  <div class="placeholder-card">
-    <h1 id="coming-soon-title">Coming soon</h1>
-    <p>This feature isn’t available yet.</p>
-    <a class="btn-solid" href="#jobs-board" data-view="jobs">Back to Find a job</a>
-  </div>
-</section>
+  <div class="drawer-scroll" id="drawer-body"></div>
+  <div class="drawer-actions" id="drawer-actions"></div>
+</div>
 
 <div class="filters-backdrop" id="filters-backdrop" hidden></div>
 <script src="clean.js"></script>
