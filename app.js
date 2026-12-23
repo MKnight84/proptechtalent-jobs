@@ -59,6 +59,7 @@ let syncingUrl = false;
 let openJobKey = null;
 let drawerTrigger = null;
 let copyResetTimer = 0;
+let searchDebounce = 0;
 const expanded = { roles: false, locations: false, sectors: false, companies: false, stages: false, seniority: false };
 const collapsed = {
   roles: false,
@@ -199,8 +200,7 @@ function clearGroup(group) {
 function matchExcept(j, skip) {
   const q = filters.q.trim().toLowerCase();
   if (skip !== "q" && q) {
-    const haystack = (j.title + " " + j.company + " " + jobLocations(j).join(" ")).toLowerCase();
-    if (!haystack.includes(q)) return false;
+    if (!(j._search || "").includes(q)) return false;
   }
 
   if (skip !== "roles" && filters.roles.size && !j.roles.some((r) => filters.roles.has(r))) return false;
@@ -415,8 +415,10 @@ function factCell(label, value) {
 function renderDrawerContent(j) {
   const title = cleanTitle(j.title);
   const age = j.posted ? posted(j.posted) : "";
-  const locs = locationLabel(jobLocations(j));
   const mode = workModeLabel(j);
+  let locs = locationLabel(jobLocations(j));
+  // Avoid duplicating Remote when Work mode already shows it.
+  if (mode === "Remote" && locs) locs = locs.replace(/\s*·\s*Remote$/i, "");
   const seniority = SENIORITY[j.seniority] || "";
   const stage = j.stage ? labelStage(j.stage) : "";
   const comp = j.comp ? pay(j.comp) : "";
@@ -823,6 +825,7 @@ function render(opts = {}) {
 }
 
 function clearFilters(opts) {
+  clearTimeout(searchDebounce);
   filters.q = "";
   filters.roles.clear();
   filters.workplace = "any";
@@ -898,6 +901,13 @@ document.addEventListener("keydown", (e) => {
     return;
   }
 
+  // Flush any pending live-search debounce immediately.
+  if (e.target === $("q") || e.target === $("location-q") || searchDebounce) {
+    clearTimeout(searchDebounce);
+    searchDebounce = 0;
+    applyHeroSearch({ scroll: false });
+  }
+
   if (document.querySelector(".ptt-bar")?.classList.contains("open")) {
     setNavOpen(false);
     return;
@@ -955,10 +965,12 @@ function applyHeroSearch(opts = {}) {
   }
 }
 
-let searchDebounce = 0;
 function scheduleLiveSearch() {
   clearTimeout(searchDebounce);
-  searchDebounce = setTimeout(() => applyHeroSearch({ scroll: false }), 120);
+  searchDebounce = setTimeout(() => {
+    searchDebounce = 0;
+    applyHeroSearch({ scroll: false });
+  }, 150);
 }
 
 $("q").addEventListener("input", scheduleLiveSearch);
@@ -1111,6 +1123,10 @@ window.addEventListener("popstate", () => {
 fetch("data/jobs.json").then((r) => r.json()).then((data) => {
   const live = data.filter((j) => !j.archived);
   jobs = dedupeJobs(live.map((j) => ({ ...j, title: cleanTitle(j.title) })));
+  // Precompute lowercase keyword haystacks once so live search stays cheap on mobile.
+  jobs.forEach((j) => {
+    j._search = (j.title + " " + j.company + " " + jobLocations(j).join(" ")).toLowerCase();
+  });
   const companyMap = new Map(jobs.map((j) => [j.company_slug, j.company]));
   companies = [...companyMap].map(([slug, name]) => ({ slug, name })).sort((a, b) => a.name.localeCompare(b.name));
   companyCount = companyMap.size;
