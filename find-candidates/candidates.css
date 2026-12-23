@@ -139,6 +139,16 @@
   gap: 8px; min-height: 52px; padding: 8px 16px; border-bottom: 1px solid #f1f1f1;
   background: #fff; position: sticky; top: 0; z-index: 2;
 }
+.drawer-mobile-actions {
+  display: inline-flex; align-items: center; gap: 2px; flex-shrink: 0;
+}
+.drawer-copy-top {
+  border: 0; background: none; color: #6e6d7a; font-size: 13px; font-weight: 500;
+  cursor: pointer; min-height: 44px; padding: 0 10px; border-radius: 8px;
+  white-space: nowrap;
+}
+.drawer-copy-top:hover { color: #c8102e; background: #f3f3f4; }
+.drawer-copy-top.is-copied { color: #166534; }
 .drawer-back {
   border: 0; background: none; color: #0d0c22; font-size: 14px; font-weight: 500;
   cursor: pointer; min-height: 44px; padding: 0 4px; text-align: left;
@@ -267,16 +277,33 @@ body.drawer-open { overflow: hidden; }
   .drawer-header-text h2 { font-size: 20px; }
   .profile-grid { grid-template-columns: 1fr; gap: 14px; }
   .drawer-cta {
-    flex-wrap: wrap; overflow-x: visible;
+    flex-wrap: nowrap; overflow-x: visible; gap: 8px;
     padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px));
   }
-  .drawer-cta .btn-ghost { margin-left: 0; }
-  .resume-callout { margin: 0 0 4px; }
+  .drawer-cta .btn-primary,
+  .drawer-cta .btn-secondary { flex: 1 1 auto; min-width: 0; }
+  .drawer-cta .drawer-copy-desktop { display: none; }
+  .resume-callout { margin: 0 0 4px; flex: 1 0 100%; }
   .cand-line1 { flex-wrap: wrap; }
   .cand-badges { width: 100%; flex-wrap: wrap; }
   .cand-line2 { flex-wrap: nowrap; width: 100%; }
   .cand-role { flex: 1 1 auto; max-width: 100%; }
   .cand-loc { max-width: 38%; flex: 0 1 auto; }
+}
+
+/* Location on its own subtle line so title/company don't truncate each other */
+@media (max-width: 639px) {
+  .cand-line2 {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+  }
+  .cand-role { max-width: 100%; width: 100%; }
+  .cand-loc {
+    max-width: 100%;
+    font-size: 12px;
+    color: #9e9ea7;
+  }
 }
 
 @media (max-width: 1023px) {

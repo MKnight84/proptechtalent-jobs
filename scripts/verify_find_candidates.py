@@ -175,6 +175,27 @@ def run_viewport(page, name, size):
         )
         page.screenshot(path=str(ART / "candidates-drawer-desktop.png"), full_page=False)
     if name == "mobile":
+        check(
+            page.locator("#copy-link-mobile").is_visible()
+            and page.locator("#view-linkedin").is_visible()
+            and page.locator("#request-resume").is_visible()
+            and not page.locator("#copy-link").is_visible(),
+            f"{name}: Copy link in top bar; bottom CTA is LinkedIn + resume only",
+        )
+        # Location on its own line below title/company
+        loc_own_line = page.evaluate(
+            """() => {
+              const card = document.querySelector('.candidate-card');
+              if (!card) return false;
+              const role = card.querySelector('.cand-role');
+              const loc = card.querySelector('.cand-loc');
+              if (!role || !loc) return true;
+              const rr = role.getBoundingClientRect();
+              const lr = loc.getBoundingClientRect();
+              return lr.top >= rr.bottom - 1;
+            }"""
+        )
+        check(loc_own_line, f"{name}: location sits on its own line below title/company")
         page.screenshot(path=str(ART / "candidates-mobile-drawer.png"), full_page=False)
 
     check(page.locator("#candidate-drawer.open").count() == 1, f"{name}: drawer opens")

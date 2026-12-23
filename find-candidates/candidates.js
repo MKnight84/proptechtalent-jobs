@@ -16,6 +16,7 @@ let shown = PAGE;
 let syncingUrl = false;
 let openId = null;
 let resumeCalloutOpen = false;
+let searchDebounce = 0;
 
 const expanded = {
   functions: false,
@@ -215,29 +216,32 @@ function cardHtml(c) {
   </li>`;
 }
 
+function buildSearchHaystack(c) {
+  const slug = linkedinSlug(c.linkedin_url);
+  return [
+    c.name,
+    c.headline,
+    c.current_title,
+    c.current_company,
+    c.location,
+    ...(c.job_functions || []),
+    ...interestLabels(c),
+    slug,
+    slug ? `in/${slug}` : "",
+    ...(c.preferred_locations || []),
+    ...(c.location_cities || []),
+    ...(c.location_countries || []),
+    ...(c.levels || []),
+  ]
+    .filter(Boolean)
+    .join(" ")
+    .toLowerCase();
+}
+
 function matchExcept(c, skip) {
   const q = filters.q.trim().toLowerCase();
   if (skip !== "q" && q) {
-    const slug = linkedinSlug(c.linkedin_url);
-    const hay = [
-      c.name,
-      c.headline,
-      c.current_title,
-      c.current_company,
-      c.location,
-      ...(c.job_functions || []),
-      ...interestLabels(c),
-      slug,
-      slug ? `in/${slug}` : "",
-      ...(c.preferred_locations || []),
-      ...(c.location_cities || []),
-      ...(c.location_countries || []),
-      ...(c.levels || []),
-    ]
-      .filter(Boolean)
-      .join(" ")
-      .toLowerCase();
-    if (!hay.includes(q)) return false;
+    if (!(c._haystack || "").includes(q)) return false;
   }
 
   if (skip !== "functions" && filters.functions.size) {
@@ -331,6 +335,7 @@ function groupHasFilters(group) {
 }
 
 function clearFilters() {
+  clearTimeout(searchDebounce);
   filters.q = "";
   filters.functions.clear();
   filters.levels.clear();
@@ -625,8 +630,14 @@ function renderDrawer() {
     </div>
     <a class="btn-primary" id="view-linkedin" href="${escape(c.linkedin_url)}" target="_blank" rel="noopener noreferrer">View LinkedIn ↗</a>
     ${resumeBtn}
-    <button type="button" class="btn-ghost" id="copy-link">Copy link</button>
+    <button type="button" class="btn-ghost drawer-copy-desktop" id="copy-link">Copy link</button>
   `;
+
+  const copyTop = $("copy-link-mobile");
+  if (copyTop) {
+    copyTop.textContent = "Copy link";
+    copyTop.classList.remove("is-copied");
+  }
 
   drawer.hidden = false;
   drawer.setAttribute("aria-hidden", "false");
@@ -657,22 +668,22 @@ function renderDrawer() {
       }
     } catch (_) {}
   });
-  $("copy-link")?.addEventListener("click", async () => {
-    const url = new URL(window.location.href);
-    url.searchParams.set("candidate", c.id);
-    try {
-      await navigator.clipboard.writeText(url.toString());
-      const btn = $("copy-link");
-      if (btn) {
-        btn.textContent = "Copied";
-        btn.classList.add("is-copied");
-        setTimeout(() => {
-          btn.textContent = "Copy link";
-          btn.classList.remove("is-copied");
-        }, 1500);
-      }
-    } catch (_) {}
-  });
+  $("copy-link")?.addEventListener("click", () => copyCandidateLink($("copy-link")));
+}
+
+async function copyCandidateLink(btn) {
+  if (!btn || !openId) return;
+  const url = new URL(window.location.href);
+  url.searchParams.set("candidate", openId);
+  try {
+    await navigator.clipboard.writeText(url.toString());
+    btn.textContent = "Copied";
+    btn.classList.add("is-copied");
+    setTimeout(() => {
+      btn.textContent = "Copy link";
+      btn.classList.remove("is-copied");
+    }, 1500);
+  } catch (_) {}
 }
 
 function openDrawer(id, { pushUrl = true } = {}) {
@@ -767,10 +778,20 @@ function applySearch(opts = {}) {
   }
 }
 
-let searchDebounce = 0;
 $("q").addEventListener("input", () => {
   clearTimeout(searchDebounce);
-  searchDebounce = setTimeout(() => applySearch({ scroll: false }), 120);
+  searchDebounce = setTimeout(() => applySearch({ scroll: false }), 150);
+});
+$("q").addEventListener("keydown", (e) => {
+  if (e.key !== "Escape") return;
+  if (!$("q").value && !filters.q) return;
+  e.preventDefault();
+  e.stopPropagation();
+  clearTimeout(searchDebounce);
+  $("q").value = "";
+  filters.q = "";
+  shown = PAGE;
+  render();
 });
 $("hero-search").addEventListener("submit", (e) => {
   e.preventDefault();
@@ -834,6 +855,7 @@ $("more").addEventListener("click", () => {
 });
 $("drawer-back").addEventListener("click", closeDrawer);
 $("drawer-close-mobile").addEventListener("click", closeDrawer);
+$("copy-link-mobile")?.addEventListener("click", () => copyCandidateLink($("copy-link-mobile")));
 
 $("filter-groups").addEventListener("click", (e) => {
   const expand = e.target.closest("[data-expand]");
@@ -915,7 +937,10 @@ fetch("../data/candidates.json")
     return r.json();
   })
   .then((data) => {
-    candidates = Array.isArray(data) ? data : [];
+    candidates = (Array.isArray(data) ? data : []).map((c) => ({
+      ...c,
+      _haystack: buildSearchHaystack(c),
+    }));
     syncingUrl = true;
     readUrlIntoState();
     render({ pushUrl: false });
