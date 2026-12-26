@@ -1,0 +1,4022 @@
+[
+  {
+    "getro_id": 9000001,
+    "name": "1VALET",
+    "slug": "1valet",
+    "logo": "assets/logos/1valet.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "bamboohr",
+        "tenant": "1valet",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "1valet.com"
+  },
+  {
+    "getro_id": 8816,
+    "name": "75F",
+    "slug": "75f",
+    "logo": "assets/logos/75f.webp",
+    "sectors": [
+      "All Types",
+      "CRE Technology"
+    ],
+    "stage": "acquisition",
+    "getro_jobs_search": 7,
+    "getro_companies_endpoint": 7,
+    "feeds": [
+      {
+        "ats": "breezy",
+        "tenant": "75f-apac",
+        "getro_jobs": 6
+      },
+      {
+        "ats": "breezy",
+        "tenant": "75f",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "75f.io"
+  },
+  {
+    "getro_id": 56523,
+    "name": "Acelab",
+    "slug": "acelab",
+    "logo": "assets/logos/acelab.webp",
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [],
+    "domain": "acelabusa.com"
+  },
+  {
+    "getro_id": 57549,
+    "name": "Aeroseal",
+    "slug": "aeroseal",
+    "logo": "assets/logos/aeroseal.webp",
+    "sectors": [
+      "CRE Technology",
+      "office",
+      "residential"
+    ],
+    "stage": "series_b",
+    "getro_jobs_search": 8,
+    "getro_companies_endpoint": 8,
+    "feeds": [
+      {
+        "ats": "breezy",
+        "tenant": "aeroseal",
+        "getro_jobs": 8
+      }
+    ],
+    "domain": "aeroseal.com"
+  },
+  {
+    "getro_id": 13413,
+    "name": "ALICE Technologies",
+    "slug": "alice-technologies",
+    "logo": "assets/logos/alice-technologies.webp",
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "stage": "series_unknown",
+    "getro_jobs_search": 1,
+    "getro_companies_endpoint": 1,
+    "feeds": [
+      {
+        "ats": "html",
+        "tenant": "https://www.alicetechnologies.com/careers-2",
+        "query": "heading",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "alicetechnologies.com"
+  },
+  {
+    "getro_id": 89509,
+    "name": "AltoVita",
+    "slug": "altovita",
+    "logo": "assets/logos/altovita.webp",
+    "sectors": [
+      "CRE Technology",
+      "Hotel"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 14,
+    "getro_companies_endpoint": 14,
+    "feeds": [
+      {
+        "ats": "manatal",
+        "tenant": "kravluxe",
+        "getro_jobs": 14
+      }
+    ],
+    "domain": "altovita.com"
+  },
+  {
+    "getro_id": 9000002,
+    "name": "Amenify",
+    "slug": "amenify",
+    "logo": "assets/logos/amenify.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "amenify",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "amenify.com"
+  },
+  {
+    "getro_id": 57562,
+    "name": "Ampd Energy",
+    "slug": "ampd-energy",
+    "logo": "assets/logos/ampd-energy.webp",
+    "sectors": [
+      "CRE Technology",
+      "Industrial"
+    ],
+    "stage": "series_b",
+    "getro_jobs_search": 9,
+    "getro_companies_endpoint": 9,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "ampd-energy",
+        "getro_jobs": 9
+      }
+    ],
+    "domain": "ampd.energy"
+  },
+  {
+    "getro_id": 11981,
+    "name": "Apartment List",
+    "slug": "apartment-list",
+    "logo": "assets/logos/apartment-list.webp",
+    "sectors": [],
+    "stage": "series_d",
+    "getro_jobs_search": 16,
+    "getro_companies_endpoint": 16,
+    "feeds": [
+      {
+        "ats": "gem",
+        "tenant": "apartment-list",
+        "getro_jobs": 16
+      }
+    ],
+    "domain": "apartmentlist.com"
+  },
+  {
+    "getro_id": 4462217,
+    "name": "Appfolio",
+    "slug": "appfolio",
+    "logo": "assets/logos/appfolio.webp",
+    "sectors": [],
+    "stage": "ipo",
+    "getro_jobs_search": 70,
+    "getro_companies_endpoint": 70,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "appfolio",
+        "getro_jobs": 70
+      }
+    ],
+    "domain": "appfolio.com"
+  },
+  {
+    "getro_id": 9000003,
+    "name": "Aquaria",
+    "slug": "aquaria",
+    "logo": "assets/logos/aquaria.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "aquaria",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "aquaria.world"
+  },
+  {
+    "getro_id": 86335,
+    "name": "Arbor",
+    "slug": "arbor-2-740da413-c101-4adc-a7a0-2dd7e72626c8",
+    "logo": "assets/logos/arbor-2-740da413-c101-4adc-a7a0-2dd7e72626c8.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 1,
+    "getro_companies_endpoint": 1,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "Arbor",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "joinarbor.com"
+  },
+  {
+    "getro_id": 23879,
+    "name": "Arcadia",
+    "slug": "arcadia",
+    "logo": "assets/logos/arcadia.webp",
+    "sectors": [
+      "CRE Technology",
+      "Industrial"
+    ],
+    "stage": "series_f",
+    "getro_jobs_search": 23,
+    "getro_companies_endpoint": 23,
+    "feeds": [
+      {
+        "ats": "rippling",
+        "tenant": "arcadiacareers",
+        "getro_jobs": 23
+      }
+    ],
+    "domain": "arcadia.com"
+  },
+  {
+    "getro_id": 33818,
+    "name": "Archipelago Analytics",
+    "slug": "archipelago-analytics",
+    "logo": "assets/logos/archipelago-analytics.webp",
+    "sectors": [],
+    "stage": "series_b",
+    "getro_jobs_search": 4,
+    "getro_companies_endpoint": 4,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "onarchipelago",
+        "getro_jobs": 4
+      }
+    ],
+    "domain": "onarchipelago.com"
+  },
+  {
+    "getro_id": 36472,
+    "name": "Assignar",
+    "slug": "assignar-2",
+    "logo": "assets/logos/assignar-2.webp",
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "stage": "other",
+    "getro_jobs_search": 7,
+    "getro_companies_endpoint": 7,
+    "feeds": [
+      {
+        "ats": "breezy",
+        "tenant": "assignar",
+        "getro_jobs": 7
+      }
+    ],
+    "domain": "assignar.com"
+  },
+  {
+    "getro_id": 8444,
+    "name": "Aurora Solar",
+    "slug": "aurora-solar",
+    "logo": "assets/logos/aurora-solar.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "series_d",
+    "getro_jobs_search": 3,
+    "getro_companies_endpoint": 3,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "aurorasolar",
+        "getro_jobs": 2
+      }
+    ],
+    "domain": "aurorasolar.com"
+  },
+  {
+    "getro_id": 9000004,
+    "name": "Bedrock Robotics",
+    "slug": "bedrock-robotics",
+    "logo": "assets/logos/bedrock-robotics.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "bedrock-robotics",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "bedrockrobotics.com"
+  },
+  {
+    "getro_id": 31446,
+    "name": "Belong",
+    "slug": "belong-2",
+    "logo": "assets/logos/belong-2.webp",
+    "sectors": [
+      "Apartment",
+      "CRE Technology"
+    ],
+    "stage": "series_c",
+    "getro_jobs_search": 5,
+    "getro_companies_endpoint": 5,
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "belong-6",
+        "getro_jobs": 5
+      }
+    ],
+    "domain": "belonghome.com"
+  },
+  {
+    "getro_id": 28117,
+    "name": "Bilt Rewards",
+    "slug": "bilt-rewards-2",
+    "logo": "assets/logos/bilt-rewards-2.webp",
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "residential"
+    ],
+    "stage": "series_unknown",
+    "getro_jobs_search": 31,
+    "getro_companies_endpoint": 31,
+    "feeds": [
+      {
+        "ats": "gem",
+        "tenant": "bilt",
+        "getro_jobs": 31
+      }
+    ],
+    "domain": "biltrewards.com"
+  },
+  {
+    "getro_id": 10274,
+    "name": "Blend",
+    "slug": "blend",
+    "logo": "assets/logos/blend.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "private_equity",
+    "getro_jobs_search": 9,
+    "getro_companies_endpoint": 9,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "blend",
+        "getro_jobs": 9
+      }
+    ],
+    "domain": "blend.com"
+  },
+  {
+    "getro_id": 22060,
+    "name": "BlocPower",
+    "slug": "blocpower-io",
+    "logo": "assets/logos/blocpower-io.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "other",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "html",
+        "tenant": "https://www.blocpower.io/careers",
+        "query": "heading",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "blocpower.io"
+  },
+  {
+    "getro_id": 198652,
+    "name": "Bluebeam, Inc.",
+    "slug": "bluebeam-inc-2",
+    "logo": "assets/logos/bluebeam-inc-2.webp",
+    "sectors": [],
+    "stage": "acquisition",
+    "getro_jobs_search": 9,
+    "getro_companies_endpoint": 9,
+    "feeds": [
+      {
+        "ats": "smartrecruiters",
+        "tenant": "NemetschekSE2",
+        "query": "brand:Bluebeam",
+        "getro_jobs": 9
+      }
+    ],
+    "domain": "bluebeam.com"
+  },
+  {
+    "getro_id": 22786,
+    "name": "Blueground",
+    "slug": "blueground",
+    "logo": "assets/logos/blueground.webp",
+    "sectors": [],
+    "stage": "series_d",
+    "getro_jobs_search": 3,
+    "getro_companies_endpoint": 3,
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "blueground",
+        "getro_jobs": 3
+      }
+    ],
+    "domain": "theblueground.com"
+  },
+  {
+    "getro_id": 27557,
+    "name": "Bowery",
+    "slug": "bowery-2",
+    "logo": "assets/logos/bowery-2.webp",
+    "sectors": [
+      "All Types",
+      "CRE Technology"
+    ],
+    "stage": "series_b",
+    "getro_jobs_search": 4,
+    "getro_companies_endpoint": 4,
+    "feeds": [
+      {
+        "ats": "rippling",
+        "tenant": "bowery-valuation",
+        "getro_jobs": 4
+      }
+    ],
+    "domain": "boweryvaluation.com"
+  },
+  {
+    "getro_id": 10865,
+    "name": "Branch Technology",
+    "slug": "branch-technology",
+    "logo": "assets/logos/branch-technology.webp",
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "stage": "series_unknown",
+    "getro_jobs_search": 3,
+    "getro_companies_endpoint": 3,
+    "feeds": [
+      {
+        "ats": "bamboohr",
+        "tenant": "branchtechnology",
+        "getro_jobs": 3
+      }
+    ],
+    "domain": "branch.technology"
+  },
+  {
+    "getro_id": 4401,
+    "name": "Bridgit",
+    "slug": "bridgit",
+    "logo": "assets/logos/bridgit.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 2,
+    "getro_companies_endpoint": 2,
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "bridgit",
+        "getro_jobs": 2
+      }
+    ],
+    "domain": "gobridgit.com"
+  },
+  {
+    "getro_id": 283826,
+    "name": "Buildertrend",
+    "slug": "buildertrend-2",
+    "logo": "assets/logos/buildertrend-2.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "workday",
+        "tenant": "buildertrend.wd108.myworkdayjobs.com/External_Careers",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "buildertrend.com"
+  },
+  {
+    "getro_id": 26731,
+    "name": "Building Engines",
+    "slug": "building-engines-2-0eb35a3b-778b-4892-a632-2e498e373794",
+    "logo": "assets/logos/building-engines-2-0eb35a3b-778b-4892-a632-2e498e373794.webp",
+    "sectors": [],
+    "stage": "acquisition",
+    "getro_jobs_search": 5,
+    "getro_companies_endpoint": 5,
+    "feeds": [
+      {
+        "ats": "workday",
+        "tenant": "jll.wd1.myworkdayjobs.com/jllcareers",
+        "getro_jobs": 5,
+        "query": "building engines"
+      }
+    ],
+    "domain": "buildingengines.com"
+  },
+  {
+    "getro_id": 19445,
+    "name": "BuildOps",
+    "slug": "buildops",
+    "logo": "assets/logos/buildops.webp",
+    "sectors": [
+      "CRE Technology",
+      "Industrial"
+    ],
+    "stage": "series_c",
+    "getro_jobs_search": 22,
+    "getro_companies_endpoint": 22,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "buildops",
+        "getro_jobs": 13
+      }
+    ],
+    "domain": "buildops.com"
+  },
+  {
+    "getro_id": 19935,
+    "name": "Buildots",
+    "slug": "buildots",
+    "logo": "assets/logos/buildots.webp",
+    "sectors": [],
+    "stage": "series_e",
+    "getro_jobs_search": 23,
+    "getro_companies_endpoint": 23,
+    "feeds": [
+      {
+        "ats": "comeet",
+        "tenant": "buildots/36.004",
+        "getro_jobs": 23
+      }
+    ],
+    "domain": "buildots.com"
+  },
+  {
+    "getro_id": 25088,
+    "name": "Built Robotics",
+    "slug": "built-robotics",
+    "logo": "assets/logos/built-robotics.webp",
+    "sectors": [],
+    "stage": "series_c",
+    "getro_jobs_search": 1,
+    "getro_companies_endpoint": 1,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "built-robotics",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "builtrobotics.com"
+  },
+  {
+    "getro_id": 14925,
+    "name": "Built Technologies",
+    "slug": "built-technologies",
+    "logo": "assets/logos/built-technologies.webp",
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "stage": "series_unknown",
+    "getro_jobs_search": 18,
+    "getro_companies_endpoint": 18,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "getbuilt",
+        "getro_jobs": 18
+      }
+    ],
+    "domain": "getbuilt.com"
+  },
+  {
+    "getro_id": 25081,
+    "name": "ButterflyMX",
+    "slug": "butterflymx",
+    "logo": "assets/logos/butterflymx.webp",
+    "sectors": [],
+    "stage": "private_equity",
+    "getro_jobs_search": 8,
+    "getro_companies_endpoint": 8,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "butterflymx",
+        "getro_jobs": 8
+      }
+    ],
+    "domain": "butterflymx.com"
+  },
+  {
+    "getro_id": 19965,
+    "name": "CarbonCure Technologies",
+    "slug": "carboncure-technologies",
+    "logo": "assets/logos/carboncure-technologies.webp",
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "bamboohr",
+        "tenant": "carboncure",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "carboncure.com"
+  },
+  {
+    "getro_id": 26847,
+    "name": "Cherre",
+    "slug": "cherre",
+    "logo": "assets/logos/cherre.webp",
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "stage": "acquisition",
+    "getro_jobs_search": 1,
+    "getro_companies_endpoint": 1,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "cherre",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "cherre.com"
+  },
+  {
+    "getro_id": 27528,
+    "name": "Circuit (formerly Freeride)",
+    "slug": "circuit-formerly-freeride",
+    "logo": "assets/logos/circuit-formerly-freeride.webp",
+    "sectors": [],
+    "stage": "series_b",
+    "getro_jobs_search": 6,
+    "getro_companies_endpoint": 6,
+    "feeds": [
+      {
+        "ats": "paylocity",
+        "tenant": "8fd19852-1c86-4dc6-b447-a9d04e59f12e/Circuit-Transit",
+        "getro_jobs": 6
+      }
+    ],
+    "domain": "thefreeride.com"
+  },
+  {
+    "getro_id": 628258,
+    "name": "Clearstory",
+    "slug": "clearstory",
+    "logo": "assets/logos/clearstory.webp",
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "stage": "series_b",
+    "getro_jobs_search": 12,
+    "getro_companies_endpoint": 12,
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "clearstory",
+        "getro_jobs": 12
+      }
+    ],
+    "domain": "clearstory.build"
+  },
+  {
+    "getro_id": 2389,
+    "name": "Clutter",
+    "slug": "clutter",
+    "logo": "assets/logos/clutter.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "acquisition",
+    "getro_jobs_search": 305,
+    "getro_companies_endpoint": 305,
+    "feeds": [
+      {
+        "ats": "workday",
+        "tenant": "ironmountain.wd5.myworkdayjobs.com/iron-mountain-jobs",
+        "getro_jobs": 305
+      }
+    ],
+    "domain": "clutter.com"
+  },
+  {
+    "getro_id": 9000005,
+    "name": "Commonwealth Fusion Systems",
+    "slug": "commonwealth-fusion-systems",
+    "logo": "assets/logos/commonwealth-fusion-systems.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "cfsenergy",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "cfs.energy"
+  },
+  {
+    "getro_id": 427,
+    "name": "Compass",
+    "slug": "compass-2",
+    "logo": "assets/logos/compass-2.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "other",
+    "getro_jobs_search": 130,
+    "getro_companies_endpoint": 130,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "urbancompass",
+        "getro_jobs": 130
+      }
+    ],
+    "domain": "compass.com"
+  },
+  {
+    "getro_id": 26835,
+    "name": "CompStak",
+    "slug": "compstak",
+    "logo": "assets/logos/compstak.webp",
+    "sectors": [
+      "All Types",
+      "CRE Technology"
+    ],
+    "stage": "series_c",
+    "getro_jobs_search": 3,
+    "getro_companies_endpoint": 3,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "compstak",
+        "getro_jobs": 3
+      }
+    ],
+    "domain": "compstak.com"
+  },
+  {
+    "getro_id": 860268,
+    "name": "Concrete4Change",
+    "slug": "concrete4change-2",
+    "logo": "assets/logos/concrete4change-2.webp",
+    "sectors": [],
+    "stage": "seed",
+    "getro_jobs_search": 5,
+    "getro_companies_endpoint": 5,
+    "feeds": [
+      {
+        "ats": "html",
+        "tenant": "https://vateris.com/careers",
+        "query": "heading",
+        "getro_jobs": 5
+      }
+    ],
+    "domain": "concrete4change.com"
+  },
+  {
+    "getro_id": 82376,
+    "name": "Contilio",
+    "slug": "contilio",
+    "logo": "assets/logos/contilio.webp",
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "stage": "series_unknown",
+    "getro_jobs_search": 6,
+    "getro_companies_endpoint": 6,
+    "feeds": [
+      {
+        "ats": "html",
+        "tenant": "https://contilio.com/careers.php",
+        "query": "pairs",
+        "getro_jobs": 6
+      }
+    ],
+    "domain": "contilio.com"
+  },
+  {
+    "getro_id": 61314,
+    "name": "Convex",
+    "slug": "convex-2",
+    "logo": "assets/logos/convex-2.webp",
+    "sectors": [],
+    "stage": "acquisition",
+    "getro_jobs_search": 75,
+    "getro_companies_endpoint": 75,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "ServiceTitan",
+        "getro_jobs": 75
+      }
+    ],
+    "domain": "convex.com"
+  },
+  {
+    "getro_id": 1449995,
+    "name": "CoStar Group",
+    "slug": "costar-group-2-b52708fb-0825-4fff-9a74-966b7660dfe0",
+    "logo": "assets/logos/costar-group-2-b52708fb-0825-4fff-9a74-966b7660dfe0.webp",
+    "sectors": [],
+    "stage": "ipo",
+    "getro_jobs_search": 399,
+    "getro_companies_endpoint": 399,
+    "feeds": [
+      {
+        "ats": "eightfold",
+        "tenant": "costar.eightfold.ai?domain=costar.com",
+        "getro_jobs": 399
+      }
+    ],
+    "domain": "costargroup.com"
+  },
+  {
+    "getro_id": 3478091,
+    "name": "cove",
+    "slug": "cove-2-eac0b1cd-cbda-4930-a3f9-2ac7854f42b6",
+    "logo": "assets/logos/cove-2-eac0b1cd-cbda-4930-a3f9-2ac7854f42b6.webp",
+    "sectors": [
+      "All Types",
+      "CRE Technology"
+    ],
+    "stage": "series_b",
+    "getro_jobs_search": 2,
+    "getro_companies_endpoint": 2,
+    "feeds": [
+      {
+        "ats": "rippling",
+        "tenant": "cove",
+        "getro_jobs": 2
+      }
+    ],
+    "domain": "cove.inc"
+  },
+  {
+    "getro_id": 2842,
+    "name": "Crexi",
+    "slug": "crexi",
+    "logo": "assets/logos/crexi.webp",
+    "sectors": [
+      "All Types",
+      "CRE Technology"
+    ],
+    "stage": "other",
+    "getro_jobs_search": 16,
+    "getro_companies_endpoint": 16,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "crexi",
+        "getro_jobs": 16
+      }
+    ],
+    "domain": "crexi.com"
+  },
+  {
+    "getro_id": 729648,
+    "name": "Crow Holdings",
+    "slug": "crow-holdings-2",
+    "logo": "assets/logos/crow-holdings-2.webp",
+    "sectors": [],
+    "stage": "other",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [],
+    "domain": "crowholdings.com"
+  },
+  {
+    "getro_id": 11657,
+    "name": "Dandelion Energy",
+    "slug": "dandelion-energy",
+    "logo": "assets/logos/dandelion-energy.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "pre_seed",
+    "getro_jobs_search": 11,
+    "getro_companies_endpoint": 11,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "dandelion",
+        "getro_jobs": 11
+      }
+    ],
+    "domain": "dandelionenergy.com"
+  },
+  {
+    "getro_id": 29935,
+    "name": "Darwin Homes",
+    "slug": "darwin-homes",
+    "logo": "assets/logos/darwin-homes.webp",
+    "sectors": [],
+    "stage": "acquisition",
+    "getro_jobs_search": 1,
+    "getro_companies_endpoint": 1,
+    "feeds": [
+      {
+        "ats": "rippling",
+        "tenant": "darwin-homes",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "darwinhomes.com"
+  },
+  {
+    "getro_id": 17013,
+    "name": "Dealpath",
+    "slug": "dealpath",
+    "logo": "assets/logos/dealpath.webp",
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "office"
+    ],
+    "stage": "series_c",
+    "getro_jobs_search": 7,
+    "getro_companies_endpoint": 7,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "dealpath",
+        "getro_jobs": 7
+      }
+    ],
+    "domain": "dealpath.com"
+  },
+  {
+    "getro_id": 10978,
+    "name": "Density",
+    "slug": "density",
+    "logo": "assets/logos/density.webp",
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "stage": "series_d",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [],
+    "domain": "density.io"
+  },
+  {
+    "getro_id": 160454,
+    "name": "Divcowest",
+    "slug": "divcowest-2",
+    "logo": "assets/logos/divcowest-2.webp",
+    "sectors": [],
+    "stage": "other",
+    "getro_jobs_search": 2,
+    "getro_companies_endpoint": 2,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "divcowest",
+        "getro_jobs": 2
+      }
+    ],
+    "domain": "divcowest.com"
+  },
+  {
+    "getro_id": 22210,
+    "name": "Docsumo",
+    "slug": "docsumo",
+    "logo": "assets/logos/docsumo.webp",
+    "sectors": [
+      "CRE Technology",
+      "Industrial",
+      "office"
+    ],
+    "stage": "seed",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [],
+    "domain": "docsumo.com"
+  },
+  {
+    "getro_id": 58779,
+    "name": "Doma",
+    "slug": "doma",
+    "logo": "assets/logos/doma.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "series_b",
+    "getro_jobs_search": 6,
+    "getro_companies_endpoint": 6,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "doma",
+        "getro_jobs": 6
+      }
+    ],
+    "domain": "doma.com"
+  },
+  {
+    "getro_id": 112863,
+    "name": "Doorloop",
+    "slug": "doorloop",
+    "logo": "assets/logos/doorloop.webp",
+    "sectors": [],
+    "stage": "series_b",
+    "getro_jobs_search": 12,
+    "getro_companies_endpoint": 12,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "doorloop",
+        "getro_jobs": 12
+      }
+    ],
+    "domain": "doorloop.com"
+  },
+  {
+    "getro_id": 22973,
+    "name": "Doorstead",
+    "slug": "doorstead",
+    "logo": "assets/logos/doorstead.webp",
+    "sectors": [
+      "Apartment",
+      "CRE Technology"
+    ],
+    "stage": "series_b",
+    "getro_jobs_search": 74,
+    "getro_companies_endpoint": 74,
+    "feeds": [
+      {
+        "ats": "breezy",
+        "tenant": "doorstead",
+        "getro_jobs": 74
+      }
+    ],
+    "domain": "doorstead.com"
+  },
+  {
+    "getro_id": 8451,
+    "name": "Doxel",
+    "slug": "doxel-2-8fb6ad5f-0382-4d0d-b4d7-4338c9597d7d",
+    "logo": "assets/logos/doxel-2-8fb6ad5f-0382-4d0d-b4d7-4338c9597d7d.webp",
+    "sectors": [],
+    "stage": "series_b",
+    "getro_jobs_search": 11,
+    "getro_companies_endpoint": 11,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "doxel",
+        "getro_jobs": 11
+      }
+    ],
+    "domain": "doxel.ai"
+  },
+  {
+    "getro_id": 13419,
+    "name": "Dusty Robotics",
+    "slug": "dusty-robotics",
+    "logo": "assets/logos/dusty-robotics.webp",
+    "sectors": [],
+    "stage": "series_b",
+    "getro_jobs_search": 2,
+    "getro_companies_endpoint": 2,
+    "feeds": [
+      {
+        "ats": "rippling",
+        "tenant": "dusty-robotics-inc",
+        "getro_jobs": 2
+      }
+    ],
+    "domain": "dustyrobotics.com"
+  },
+  {
+    "getro_id": 68546,
+    "name": "ecoworks",
+    "slug": "ecoworks-2",
+    "logo": "assets/logos/ecoworks-2.webp",
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "residential"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 1,
+    "getro_companies_endpoint": 2,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "ecoworks",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "ecoworks.tech"
+  },
+  {
+    "getro_id": 88907,
+    "name": "Elephant Energy",
+    "slug": "elephant-energy",
+    "logo": "assets/logos/elephant-energy.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [],
+    "domain": "elephantenergy.com"
+  },
+  {
+    "getro_id": 121255,
+    "name": "EliseAI",
+    "slug": "eliseai",
+    "logo": "assets/logos/eliseai.webp",
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "stage": "series_f",
+    "getro_jobs_search": 118,
+    "getro_companies_endpoint": 118,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "EliseAI",
+        "getro_jobs": 118
+      }
+    ],
+    "domain": "eliseai.com"
+  },
+  {
+    "getro_id": 60,
+    "name": "Enertiv",
+    "slug": "enertiv",
+    "logo": "assets/logos/enertiv.webp",
+    "sectors": [
+      "All Types",
+      "CRE Technology"
+    ],
+    "stage": "series_unknown",
+    "getro_jobs_search": 1,
+    "getro_companies_endpoint": 1,
+    "feeds": [
+      {
+        "ats": "rippling",
+        "tenant": "enertiv-jobs",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "enertiv.com"
+  },
+  {
+    "getro_id": 63216,
+    "name": "Engrain",
+    "slug": "engrain",
+    "logo": "assets/logos/engrain.webp",
+    "sectors": [
+      "CRE Technology",
+      "Industrial"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 5,
+    "getro_companies_endpoint": 5,
+    "feeds": [
+      {
+        "ats": "paylocity",
+        "tenant": "c2c0ff61-5736-4aa6-83c5-24823d01d605/Engrain-Inc",
+        "getro_jobs": 5
+      }
+    ],
+    "domain": "engrain.com"
+  },
+  {
+    "getro_id": 71564,
+    "name": "Entrata",
+    "slug": "entrata",
+    "logo": "assets/logos/entrata.webp",
+    "sectors": [],
+    "stage": "private_equity",
+    "getro_jobs_search": 33,
+    "getro_companies_endpoint": 33,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "entrata",
+        "getro_jobs": 33
+      }
+    ],
+    "domain": "entrata.com"
+  },
+  {
+    "getro_id": 16798,
+    "name": "Envoy",
+    "slug": "envoy",
+    "logo": "assets/logos/envoy.webp",
+    "sectors": [],
+    "stage": "series_c",
+    "getro_jobs_search": 23,
+    "getro_companies_endpoint": 23,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "Envoy",
+        "getro_jobs": 23
+      }
+    ],
+    "domain": "envoy.com"
+  },
+  {
+    "getro_id": 5703,
+    "name": "EquipmentShare",
+    "slug": "equipmentshare",
+    "logo": "assets/logos/equipmentshare.webp",
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "stage": "ipo",
+    "getro_jobs_search": 1039,
+    "getro_companies_endpoint": 1039,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "equipmentsharecom",
+        "getro_jobs": 1039
+      }
+    ],
+    "domain": "equipmentshare.com"
+  },
+  {
+    "getro_id": 69414,
+    "name": "Facilio",
+    "slug": "facilio",
+    "logo": "assets/logos/facilio.webp",
+    "sectors": [],
+    "stage": "series_b",
+    "getro_jobs_search": 1,
+    "getro_companies_endpoint": 1,
+    "feeds": [
+      {
+        "ats": "html",
+        "tenant": "https://facilio.com/careers/",
+        "query": "link:/careers/",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "facilio.com"
+  },
+  {
+    "getro_id": 1701023,
+    "name": "Field Ai",
+    "slug": "field-ai-2-3bbdf553-940e-4863-822c-a4fae3d7bdbb",
+    "logo": "assets/logos/field-ai-2-3bbdf553-940e-4863-822c-a4fae3d7bdbb.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 69,
+    "getro_companies_endpoint": 69,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "field-ai",
+        "getro_jobs": 69
+      }
+    ],
+    "domain": "fieldai.com"
+  },
+  {
+    "getro_id": 439426,
+    "name": "Field Materials",
+    "slug": "field-materials-2",
+    "logo": "assets/logos/field-materials-2.webp",
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 13,
+    "getro_companies_endpoint": 13,
+    "feeds": [
+      {
+        "ats": "freshteam",
+        "tenant": "fieldmaterials",
+        "getro_jobs": 7
+      },
+      {
+        "ats": "ashby",
+        "tenant": "fieldmaterials",
+        "getro_jobs": 6
+      }
+    ],
+    "domain": "fieldmaterials.com"
+  },
+  {
+    "getro_id": 617236,
+    "name": "Fifth Dimension AI",
+    "slug": "fifth-dimension-ai",
+    "logo": "assets/logos/fifth-dimension-ai.webp",
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 5,
+    "getro_companies_endpoint": 5,
+    "feeds": [
+      {
+        "ats": "teamtailor",
+        "tenant": "careers.fifthdimensionai.com",
+        "getro_jobs": 5
+      }
+    ],
+    "domain": "fifthdimensionai.com"
+  },
+  {
+    "getro_id": 11454,
+    "name": "Figure",
+    "slug": "figure",
+    "logo": "assets/logos/figure.webp",
+    "sectors": [],
+    "stage": "other",
+    "getro_jobs_search": 29,
+    "getro_companies_endpoint": 29,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "figure",
+        "getro_jobs": 29
+      }
+    ],
+    "domain": "figure.com"
+  },
+  {
+    "getro_id": 73183,
+    "name": "FlashParking",
+    "slug": "flashparking",
+    "logo": "assets/logos/flashparking.webp",
+    "sectors": [
+      "CRE Technology",
+      "Industrial"
+    ],
+    "stage": "pre_seed",
+    "getro_jobs_search": 7,
+    "getro_companies_endpoint": 7,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "flash",
+        "getro_jobs": 7
+      }
+    ],
+    "domain": "flashparking.com"
+  },
+  {
+    "getro_id": 27456,
+    "name": "Flex",
+    "slug": "flex-2-a5851101-9f65-4df0-921c-337b0808faf9",
+    "logo": "assets/logos/flex-2-a5851101-9f65-4df0-921c-337b0808faf9.webp",
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "office"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 86,
+    "getro_companies_endpoint": 86,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "flex",
+        "getro_jobs": 43
+      }
+    ],
+    "domain": "getflex.com"
+  },
+  {
+    "getro_id": 583,
+    "name": "Fundrise",
+    "slug": "fundrise",
+    "logo": "assets/logos/fundrise.webp",
+    "sectors": [
+      "All Types",
+      "CRE Technology"
+    ],
+    "stage": "other",
+    "getro_jobs_search": 1,
+    "getro_companies_endpoint": 1,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "fundrise",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "fundrise.com"
+  },
+  {
+    "getro_id": 25412,
+    "name": "Funnel Leasing",
+    "slug": "funnel-leasing-2",
+    "logo": "assets/logos/funnel-leasing-2.webp",
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "office"
+    ],
+    "stage": "series_b",
+    "getro_jobs_search": 5,
+    "getro_companies_endpoint": 5,
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "funnel-leasing",
+        "getro_jobs": 5
+      }
+    ],
+    "domain": "funnelleasing.com"
+  },
+  {
+    "getro_id": 60755,
+    "name": "Get Covered",
+    "slug": "get-covered",
+    "logo": "assets/logos/get-covered.webp",
+    "sectors": [],
+    "stage": "series_b",
+    "getro_jobs_search": 4,
+    "getro_companies_endpoint": 4,
+    "feeds": [
+      {
+        "ats": "rippling",
+        "tenant": "get-covered-insurance",
+        "getro_jobs": 4
+      }
+    ],
+    "domain": "getcovered.io"
+  },
+  {
+    "getro_id": 61219,
+    "name": "GiGstreem",
+    "slug": "gigstreem",
+    "logo": "assets/logos/gigstreem.webp",
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "office",
+      "residential"
+    ],
+    "stage": "other",
+    "getro_jobs_search": 3,
+    "getro_companies_endpoint": 3,
+    "feeds": [
+      {
+        "ats": "adp",
+        "tenant": "f8c1db06-b34b-4e23-aa98-06aa442464da/9201825946172_3",
+        "getro_jobs": 3
+      }
+    ],
+    "domain": "gigstreem.com"
+  },
+  {
+    "getro_id": 9000006,
+    "name": "GoPowerEV",
+    "slug": "gopowerev",
+    "logo": "assets/logos/gopowerev.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "breezy",
+        "tenant": "gopowerev",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "gopowerev.com"
+  },
+  {
+    "getro_id": 25298,
+    "name": "Gradient",
+    "slug": "gradient-2-82a28f52-37a9-4fc3-9057-cbcf87d78e14",
+    "logo": "assets/logos/gradient-2-82a28f52-37a9-4fc3-9057-cbcf87d78e14.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "rippling",
+        "tenant": "gradientcomfort",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "gradientcomfort.com"
+  },
+  {
+    "getro_id": 26714,
+    "name": "Habi",
+    "slug": "habi",
+    "logo": "assets/logos/habi.webp",
+    "sectors": [],
+    "stage": "other",
+    "getro_jobs_search": 15,
+    "getro_companies_endpoint": 15,
+    "feeds": [
+      {
+        "ats": "other",
+        "tenant": "magneto365.com",
+        "getro_jobs": 15
+      }
+    ],
+    "domain": "habi.co"
+  },
+  {
+    "getro_id": 1416975,
+    "name": "Handoff",
+    "slug": "handoff-2-2276278c-091f-4396-89e3-0ce7ae0a7121",
+    "logo": "assets/logos/handoff-2-2276278c-091f-4396-89e3-0ce7ae0a7121.webp",
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "stage": "series_unknown",
+    "getro_jobs_search": 14,
+    "getro_companies_endpoint": 14,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "handoff",
+        "getro_jobs": 12
+      }
+    ],
+    "domain": "handoff.ai"
+  },
+  {
+    "getro_id": 13358,
+    "name": "HappyCo",
+    "slug": "happyco-2-5b490b28-d0ed-4bc4-8b1c-91c17146a6e8",
+    "logo": "assets/logos/happyco-2-5b490b28-d0ed-4bc4-8b1c-91c17146a6e8.webp",
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "office"
+    ],
+    "stage": "private_equity",
+    "getro_jobs_search": 5,
+    "getro_companies_endpoint": 5,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "happyco",
+        "getro_jobs": 5
+      }
+    ],
+    "domain": "happy.co"
+  },
+  {
+    "getro_id": 3584892,
+    "name": "Hardhat Robotics",
+    "slug": "hardhat-robotics-2",
+    "logo": "assets/logos/hardhat-robotics-2.webp",
+    "sectors": [],
+    "stage": "other",
+    "getro_jobs_search": 3,
+    "getro_companies_endpoint": 3,
+    "feeds": [
+      {
+        "ats": "html",
+        "tenant": "https://hardhat-robotics.com/careers",
+        "query": "heading",
+        "getro_jobs": 3
+      }
+    ],
+    "domain": "hardhat-robotics.com"
+  },
+  {
+    "getro_id": 16667,
+    "name": "Higharc",
+    "slug": "higharc",
+    "logo": "assets/logos/higharc.webp",
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "stage": "series_c",
+    "getro_jobs_search": 7,
+    "getro_companies_endpoint": 7,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "Higharc",
+        "getro_jobs": 7
+      }
+    ],
+    "domain": "higharc.com"
+  },
+  {
+    "getro_id": 25133,
+    "name": "Hippo Insurance",
+    "slug": "hippo-insurance-2",
+    "logo": "assets/logos/hippo-insurance-2.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "ipo",
+    "getro_jobs_search": 18,
+    "getro_companies_endpoint": 18,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "hippo70",
+        "getro_jobs": 18
+      }
+    ],
+    "domain": "hippo.com"
+  },
+  {
+    "getro_id": 17678,
+    "name": "Homebound",
+    "slug": "homebound",
+    "logo": "assets/logos/homebound.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "undisclosed",
+    "getro_jobs_search": 7,
+    "getro_companies_endpoint": 7,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "Homebound",
+        "getro_jobs": 7
+      }
+    ],
+    "domain": "homebound.com"
+  },
+  {
+    "getro_id": 32717,
+    "name": "Hometree",
+    "slug": "hometree",
+    "logo": "assets/logos/hometree.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "acquisition",
+    "getro_jobs_search": 10,
+    "getro_companies_endpoint": 10,
+    "feeds": [
+      {
+        "ats": "teamtailor",
+        "tenant": "hometree-1690194722.teamtailor.com",
+        "getro_jobs": 10
+      }
+    ],
+    "domain": "hometree.co.uk"
+  },
+  {
+    "getro_id": 26716,
+    "name": "Honest Networks",
+    "slug": "honest-networks",
+    "logo": "assets/logos/honest-networks.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "private_equity",
+    "getro_jobs_search": 11,
+    "getro_companies_endpoint": 11,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "honestnetworks",
+        "getro_jobs": 11
+      }
+    ],
+    "domain": "honest.net"
+  },
+  {
+    "getro_id": 26808,
+    "name": "HouseCanary",
+    "slug": "housecanary",
+    "logo": "assets/logos/housecanary.webp",
+    "sectors": [],
+    "stage": "series_c",
+    "getro_jobs_search": 1,
+    "getro_companies_endpoint": 1,
+    "feeds": [
+      {
+        "ats": "other",
+        "tenant": "housecanary.com",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "housecanary.com"
+  },
+  {
+    "getro_id": 57940,
+    "name": "Huspy",
+    "slug": "huspy",
+    "logo": "assets/logos/huspy.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "series_b",
+    "getro_jobs_search": 31,
+    "getro_companies_endpoint": 31,
+    "feeds": [
+      {
+        "ats": "other",
+        "tenant": "revolutpeople.com",
+        "getro_jobs": 31
+      }
+    ],
+    "domain": "huspy.com"
+  },
+  {
+    "getro_id": 33631,
+    "name": "ICON",
+    "slug": "icon",
+    "logo": "assets/logos/icon.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "series_d",
+    "getro_jobs_search": 55,
+    "getro_companies_endpoint": 55,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "iconcareers",
+        "getro_jobs": 54
+      },
+      {
+        "ats": "other",
+        "tenant": "proptechtalent.org",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "iconbuild.com"
+  },
+  {
+    "getro_id": 61165,
+    "name": "Industrious",
+    "slug": "industrious",
+    "logo": "assets/logos/industrious.webp",
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "stage": "acquisition",
+    "getro_jobs_search": 83,
+    "getro_companies_endpoint": 83,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "industrious",
+        "getro_jobs": 83
+      }
+    ],
+    "domain": "industriousoffice.com"
+  },
+  {
+    "getro_id": 36580,
+    "name": "Infogrid",
+    "slug": "infogrid",
+    "logo": "assets/logos/infogrid.webp",
+    "sectors": [
+      "CRE Technology",
+      "Industrial",
+      "office"
+    ],
+    "stage": "series_b",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "infogrid",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "infogrid.io"
+  },
+  {
+    "getro_id": 10631,
+    "name": "Jobber",
+    "slug": "jobber",
+    "logo": "assets/logos/jobber.webp",
+    "sectors": [
+      "CRE Technology",
+      "Industrial"
+    ],
+    "stage": "series_d",
+    "getro_jobs_search": 39,
+    "getro_companies_endpoint": 39,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "jobber",
+        "getro_jobs": 39
+      }
+    ],
+    "domain": "getjobber.com"
+  },
+  {
+    "getro_id": 21333,
+    "name": "Join Digital",
+    "slug": "join-digital-2-c3eb4167-1c82-4aad-a606-99fc5e0c50f0",
+    "logo": "assets/logos/join-digital-2-c3eb4167-1c82-4aad-a606-99fc5e0c50f0.webp",
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "stage": "other",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "bamboohr",
+        "tenant": "joindigital",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "joindigital.com"
+  },
+  {
+    "getro_id": 10867,
+    "name": "Jones",
+    "slug": "jones",
+    "logo": "assets/logos/jones.webp",
+    "sectors": [
+      "CRE Technology",
+      "Industrial",
+      "office",
+      "Retail"
+    ],
+    "stage": "series_b",
+    "getro_jobs_search": 4,
+    "getro_companies_endpoint": 4,
+    "feeds": [
+      {
+        "ats": "other",
+        "tenant": "linkedin.com",
+        "getro_jobs": 2
+      },
+      {
+        "ats": "other",
+        "tenant": "sv.linkedin.com",
+        "getro_jobs": 1
+      },
+      {
+        "ats": "other",
+        "tenant": "il.linkedin.com",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "getjones.com"
+  },
+  {
+    "getro_id": 24182,
+    "name": "Juniper Square",
+    "slug": "juniper-square",
+    "logo": "assets/logos/juniper-square.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 44,
+    "getro_companies_endpoint": 44,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "junipersquare",
+        "getro_jobs": 44
+      }
+    ],
+    "domain": "junipersquare.com"
+  },
+  {
+    "getro_id": 61137,
+    "name": "Kasa Living",
+    "slug": "kasa-living",
+    "logo": "assets/logos/kasa-living.webp",
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "residential"
+    ],
+    "stage": "series_unknown",
+    "getro_jobs_search": 23,
+    "getro_companies_endpoint": 23,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "kasa",
+        "getro_jobs": 23
+      }
+    ],
+    "domain": "kasa.com"
+  },
+  {
+    "getro_id": 27529,
+    "name": "KIWI",
+    "slug": "kiwi-2",
+    "logo": "assets/logos/kiwi-2.webp",
+    "sectors": [
+      "CRE Technology",
+      "Industrial"
+    ],
+    "stage": "series_b",
+    "getro_jobs_search": 3,
+    "getro_companies_endpoint": 3,
+    "feeds": [
+      {
+        "ats": "personio",
+        "tenant": "kiwi",
+        "getro_jobs": 3
+      }
+    ],
+    "domain": "kiwi.ki"
+  },
+  {
+    "getro_id": 142539,
+    "name": "Knotel",
+    "slug": "knotel-2",
+    "logo": "assets/logos/knotel-2.webp",
+    "sectors": [],
+    "stage": "acquisition",
+    "getro_jobs_search": 1,
+    "getro_companies_endpoint": 1,
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "knotel",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "knotel.com"
+  },
+  {
+    "getro_id": 10878,
+    "name": "Kwant.ai",
+    "slug": "kwant-ai",
+    "logo": "assets/logos/kwant-ai.webp",
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "stage": "seed",
+    "getro_jobs_search": 1,
+    "getro_companies_endpoint": 1,
+    "feeds": [
+      {
+        "ats": "html",
+        "tenant": "https://www.kwant.ai/careers",
+        "query": "h4-job",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "kwant.ai"
+  },
+  {
+    "getro_id": 9000007,
+    "name": "LAIIER",
+    "slug": "laiier",
+    "logo": "assets/logos/laiier.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "laiier",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "laiier.io"
+  },
+  {
+    "getro_id": 9399,
+    "name": "Latch",
+    "slug": "latch-com",
+    "logo": "assets/logos/latch-com.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "ipo",
+    "getro_jobs_search": 5,
+    "getro_companies_endpoint": 5,
+    "feeds": [
+      {
+        "ats": "rippling",
+        "tenant": "door",
+        "getro_jobs": 5
+      }
+    ],
+    "domain": "latch.com"
+  },
+  {
+    "getro_id": 66130,
+    "name": "Leko Labs",
+    "slug": "leko-labs",
+    "logo": "assets/logos/leko-labs.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 12,
+    "getro_companies_endpoint": 12,
+    "feeds": [
+      {
+        "ats": "other",
+        "tenant": "tally.so",
+        "getro_jobs": 12
+      }
+    ],
+    "domain": "lekolabs.com"
+  },
+  {
+    "getro_id": 31417,
+    "name": "Lessen",
+    "slug": "lessen",
+    "logo": "assets/logos/lessen.webp",
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "office"
+    ],
+    "stage": "series_unknown",
+    "getro_jobs_search": 90,
+    "getro_companies_endpoint": 90,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "lessen",
+        "getro_jobs": 90
+      }
+    ],
+    "domain": "lessen.com"
+  },
+  {
+    "getro_id": 100884,
+    "name": "LuxWall",
+    "slug": "luxwall-2",
+    "logo": "assets/logos/luxwall-2.svg",
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "stage": "other",
+    "getro_jobs_search": 13,
+    "getro_companies_endpoint": 13,
+    "feeds": [
+      {
+        "ats": "html",
+        "tenant": "https://www.luxwall.com/careers/",
+        "query": "prismhr",
+        "getro_jobs": 6
+      }
+    ],
+    "domain": "luxwall.com"
+  },
+  {
+    "getro_id": 2482,
+    "name": "Matterport",
+    "slug": "matterport",
+    "logo": "assets/logos/matterport.webp",
+    "sectors": [
+      "CRE Technology",
+      "Hotel",
+      "office"
+    ],
+    "stage": "acquisition",
+    "getro_jobs_search": 75,
+    "getro_companies_endpoint": 75,
+    "feeds": [
+      {
+        "ats": "eightfold",
+        "tenant": "costar.eightfold.ai?domain=costar.com",
+        "getro_jobs": 75,
+        "query": "matterport"
+      }
+    ],
+    "domain": "matterport.com"
+  },
+  {
+    "getro_id": 11575,
+    "name": "Measurabl",
+    "slug": "measurabl",
+    "logo": "assets/logos/measurabl.webp",
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "stage": "series_d",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "rippling",
+        "tenant": "measurabljobs",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "measurabl.com"
+  },
+  {
+    "getro_id": 19536,
+    "name": "Metropolis",
+    "slug": "metropolis-2",
+    "logo": "assets/logos/metropolis-2.webp",
+    "sectors": [
+      "CRE Technology",
+      "Industrial"
+    ],
+    "stage": "series_d",
+    "getro_jobs_search": 80,
+    "getro_companies_endpoint": 80,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "metropolis",
+        "getro_jobs": 80
+      }
+    ],
+    "domain": "metropolis.io"
+  },
+  {
+    "getro_id": 9000008,
+    "name": "Mighty Buildings",
+    "slug": "mighty-buildings",
+    "logo": "assets/logos/mighty-buildings.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "mighty-buildings",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "mightybuildings.com"
+  },
+  {
+    "getro_id": 904651,
+    "name": "Milo",
+    "slug": "milo-2-834719f8-c4ef-475b-a907-f285d2430059",
+    "logo": "assets/logos/milo-2-834719f8-c4ef-475b-a907-f285d2430059.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "other",
+    "getro_jobs_search": 2,
+    "getro_companies_endpoint": 2,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "milocredit",
+        "getro_jobs": 2
+      }
+    ],
+    "domain": "milo.io"
+  },
+  {
+    "getro_id": 71546,
+    "name": "Mission Zero",
+    "slug": "mission-zero-2",
+    "logo": "assets/logos/mission-zero-2.webp",
+    "sectors": [
+      "CRE Technology",
+      "Industrial"
+    ],
+    "stage": "other",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "rippling",
+        "tenant": "mission-zero-technologies",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "missionzero.tech"
+  },
+  {
+    "getro_id": 19776,
+    "name": "Morty",
+    "slug": "morty",
+    "logo": "assets/logos/morty.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [],
+    "domain": "morty.com"
+  },
+  {
+    "getro_id": 9000009,
+    "name": "Moved",
+    "slug": "moved",
+    "logo": "assets/logos/moved.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "moved",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "moved.com"
+  },
+  {
+    "getro_id": 4728070,
+    "name": "Mri Software",
+    "slug": "mri-software",
+    "logo": "assets/logos/mri-software.webp",
+    "sectors": [],
+    "stage": "other",
+    "getro_jobs_search": 83,
+    "getro_companies_endpoint": 83,
+    "feeds": [
+      {
+        "ats": "workday",
+        "tenant": "mrisoftware.wd501.myworkdayjobs.com/External_CareerSite",
+        "getro_jobs": 83
+      }
+    ],
+    "domain": "mrisoftware.com"
+  },
+  {
+    "getro_id": 101827,
+    "name": "Naya Homes",
+    "slug": "naya-homes",
+    "logo": "assets/logos/naya-homes.webp",
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "Hotel"
+    ],
+    "stage": "acquisition",
+    "getro_jobs_search": 1,
+    "getro_companies_endpoint": 1,
+    "feeds": [
+      {
+        "ats": "manatal",
+        "tenant": "naya-homes",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "nayahomes.co"
+  },
+  {
+    "getro_id": 8560,
+    "name": "Neighbor",
+    "slug": "neighbor",
+    "logo": "assets/logos/neighbor.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "series_b",
+    "getro_jobs_search": 10,
+    "getro_companies_endpoint": 10,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "neighbor",
+        "getro_jobs": 10
+      }
+    ],
+    "domain": "neighbor.com"
+  },
+  {
+    "getro_id": 11642,
+    "name": "Nesto",
+    "slug": "nesto",
+    "logo": "assets/logos/nesto.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "series_e",
+    "getro_jobs_search": 26,
+    "getro_companies_endpoint": 26,
+    "feeds": [
+      {
+        "ats": "rippling",
+        "tenant": "nesto",
+        "getro_jobs": 26
+      }
+    ],
+    "domain": "nesto.ca"
+  },
+  {
+    "getro_id": 21312,
+    "name": "Novarc Technologies",
+    "slug": "novarc-technologies",
+    "logo": "assets/logos/novarc-technologies.webp",
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "stage": "pre_seed",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [],
+    "domain": "novarctech.com"
+  },
+  {
+    "getro_id": 94663,
+    "name": "Obie",
+    "slug": "obie-2-19ff8df1-8ba3-4459-b7b6-3792ced58766",
+    "logo": "assets/logos/obie-2-19ff8df1-8ba3-4459-b7b6-3792ced58766.webp",
+    "sectors": [
+      "All Types",
+      "CRE Technology"
+    ],
+    "stage": "acquisition",
+    "getro_jobs_search": 4,
+    "getro_companies_endpoint": 4,
+    "feeds": [
+      {
+        "ats": "rippling",
+        "tenant": "obie",
+        "getro_jobs": 4
+      }
+    ],
+    "domain": "obieinsurance.com"
+  },
+  {
+    "getro_id": 82382,
+    "name": "OfficeRnD",
+    "slug": "officernd",
+    "logo": "assets/logos/officernd.webp",
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "stage": "series_unknown",
+    "getro_jobs_search": 5,
+    "getro_companies_endpoint": 5,
+    "feeds": [
+      {
+        "ats": "bamboohr",
+        "tenant": "officernd",
+        "getro_jobs": 5
+      }
+    ],
+    "domain": "officernd.com"
+  },
+  {
+    "getro_id": 82383,
+    "name": "Okibo",
+    "slug": "okibo",
+    "logo": "assets/logos/okibo.webp",
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "stage": "seed",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [],
+    "domain": "okibo.com"
+  },
+  {
+    "getro_id": 2431,
+    "name": "Opendoor",
+    "slug": "opendoor",
+    "logo": "assets/logos/opendoor.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "ipo",
+    "getro_jobs_search": 59,
+    "getro_companies_endpoint": 59,
+    "feeds": [
+      {
+        "ats": "rippling",
+        "tenant": "opendoor",
+        "getro_jobs": 59
+      }
+    ],
+    "domain": "opendoor.com"
+  },
+  {
+    "getro_id": 9384,
+    "name": "OpenSpace",
+    "slug": "openspace",
+    "logo": "assets/logos/openspace.webp",
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "stage": "series_d",
+    "getro_jobs_search": 13,
+    "getro_companies_endpoint": 13,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "openspace",
+        "getro_jobs": 13
+      }
+    ],
+    "domain": "openspace.ai"
+  },
+  {
+    "getro_id": 811503,
+    "name": "Optiwatt",
+    "slug": "optiwatt-2",
+    "logo": "assets/logos/optiwatt-2.webp",
+    "sectors": [
+      "CRE Technology",
+      "residential"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "optiwatt",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "optiwatt.com"
+  },
+  {
+    "getro_id": 26638,
+    "name": "Orchard",
+    "slug": "orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe",
+    "logo": "assets/logos/orchard-2-1e96983a-13d2-461f-a464-136bf6422ffe.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "undisclosed",
+    "getro_jobs_search": 31,
+    "getro_companies_endpoint": 31,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "orchard",
+        "getro_jobs": 31
+      }
+    ],
+    "domain": "orchard.com"
+  },
+  {
+    "getro_id": 4100277,
+    "name": "Outcome",
+    "slug": "outcome-2-26ad76b4-4ef0-4904-ae71-f6e87bc0f14f",
+    "logo": "assets/logos/outcome-2-26ad76b4-4ef0-4904-ae71-f6e87bc0f14f.webp",
+    "sectors": [],
+    "stage": "other",
+    "getro_jobs_search": 4,
+    "getro_companies_endpoint": 4,
+    "feeds": [
+      {
+        "ats": "other",
+        "tenant": "octo.apps.dev.outcomelabs.ai",
+        "getro_jobs": 2
+      },
+      {
+        "ats": "other",
+        "tenant": "outcomelabs.ai",
+        "getro_jobs": 2
+      }
+    ],
+    "domain": "outcomelabs.ai"
+  },
+  {
+    "getro_id": 27462,
+    "name": "Pacaso",
+    "slug": "pacaso",
+    "logo": "assets/logos/pacaso.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "undisclosed",
+    "getro_jobs_search": 5,
+    "getro_companies_endpoint": 5,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "pacaso",
+        "getro_jobs": 5
+      }
+    ],
+    "domain": "pacaso.com"
+  },
+  {
+    "getro_id": 94676,
+    "name": "Paces (YC S22)",
+    "slug": "paces-yc-s22-2",
+    "logo": "assets/logos/paces-yc-s22-2.webp",
+    "sectors": [
+      "CRE Technology",
+      "Industrial"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 7,
+    "getro_companies_endpoint": 7,
+    "feeds": [
+      {
+        "ats": "gem",
+        "tenant": "paces",
+        "getro_jobs": 7
+      }
+    ],
+    "domain": "paces.com"
+  },
+  {
+    "getro_id": 12091,
+    "name": "PadSplit",
+    "slug": "padsplit",
+    "logo": "assets/logos/padsplit.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "padsplitinc",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "padsplit.com"
+  },
+  {
+    "getro_id": 58911,
+    "name": "PaintJet",
+    "slug": "paintjet",
+    "logo": "assets/logos/paintjet.webp",
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 1,
+    "getro_companies_endpoint": 1,
+    "feeds": [
+      {
+        "ats": "breezy",
+        "tenant": "paintjet",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "paintjet.com"
+  },
+  {
+    "getro_id": 19791,
+    "name": "Parity",
+    "slug": "paritygo-com",
+    "logo": "assets/logos/paritygo-com.webp",
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "Hotel"
+    ],
+    "stage": "series_b",
+    "getro_jobs_search": 3,
+    "getro_companies_endpoint": 4,
+    "feeds": [
+      {
+        "ats": "jazzhr",
+        "tenant": "parity",
+        "getro_jobs": 3
+      }
+    ],
+    "domain": "paritygo.com"
+  },
+  {
+    "getro_id": 60665,
+    "name": "Parspec",
+    "slug": "parspec",
+    "logo": "assets/logos/parspec.webp",
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 15,
+    "getro_companies_endpoint": 15,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "parspec",
+        "getro_jobs": 15
+      }
+    ],
+    "domain": "parspec.io"
+  },
+  {
+    "getro_id": 15789,
+    "name": "Path Robotics",
+    "slug": "path-robotics",
+    "logo": "assets/logos/path-robotics.webp",
+    "sectors": [],
+    "stage": "undisclosed",
+    "getro_jobs_search": 71,
+    "getro_companies_endpoint": 72,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "pathrobotics",
+        "getro_jobs": 71
+      }
+    ],
+    "domain": "path-robotics.com"
+  },
+  {
+    "getro_id": 116595,
+    "name": "PermitFlow",
+    "slug": "permitflow",
+    "logo": "assets/logos/permitflow.webp",
+    "sectors": [],
+    "stage": "series_b",
+    "getro_jobs_search": 27,
+    "getro_companies_endpoint": 27,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "permitflow",
+        "getro_jobs": 27
+      }
+    ],
+    "domain": "permitflow.com"
+  },
+  {
+    "getro_id": 58285,
+    "name": "PetScreening",
+    "slug": "petscreening-2",
+    "logo": "assets/logos/petscreening-2.webp",
+    "sectors": [
+      "CRE Technology",
+      "residential"
+    ],
+    "stage": "series_b",
+    "getro_jobs_search": 2,
+    "getro_companies_endpoint": 2,
+    "feeds": [
+      {
+        "ats": "rippling",
+        "tenant": "pet-screening-job-board",
+        "getro_jobs": 2
+      }
+    ],
+    "domain": "petscreening.com"
+  },
+  {
+    "getro_id": 1610055,
+    "name": "Pigello",
+    "slug": "pigello",
+    "logo": "assets/logos/pigello.webp",
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "stage": "seed",
+    "getro_jobs_search": 2,
+    "getro_companies_endpoint": 2,
+    "feeds": [
+      {
+        "ats": "teamtailor",
+        "tenant": "karriar.pigello.se",
+        "getro_jobs": 2
+      }
+    ],
+    "domain": "pigello.se"
+  },
+  {
+    "getro_id": 9313,
+    "name": "Placemakr",
+    "slug": "placemakr",
+    "logo": "assets/logos/placemakr.webp",
+    "sectors": [
+      "CRE Technology",
+      "Hotel"
+    ],
+    "stage": "series_c",
+    "getro_jobs_search": 17,
+    "getro_companies_endpoint": 17,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "placemakr",
+        "getro_jobs": 17
+      }
+    ],
+    "domain": "placemakr.com"
+  },
+  {
+    "getro_id": 17780,
+    "name": "Placer.ai",
+    "slug": "placer-ai-2",
+    "logo": "assets/logos/placer-ai-2.webp",
+    "sectors": [
+      "All Types",
+      "CRE Technology"
+    ],
+    "stage": "series_unknown",
+    "getro_jobs_search": 16,
+    "getro_companies_endpoint": 16,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "placerlabs",
+        "getro_jobs": 16
+      }
+    ],
+    "domain": "placer.ai"
+  },
+  {
+    "getro_id": 57825,
+    "name": "Plentify",
+    "slug": "plentify",
+    "logo": "assets/logos/plentify.webp",
+    "sectors": [
+      "CRE Technology",
+      "office",
+      "residential"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [],
+    "domain": "plentify.io"
+  },
+  {
+    "getro_id": 49807,
+    "name": "Polly",
+    "slug": "polly",
+    "logo": "assets/logos/polly.webp",
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [],
+    "domain": "polly.io"
+  },
+  {
+    "getro_id": 544140,
+    "name": "PredictAP",
+    "slug": "predictap",
+    "logo": "assets/logos/predictap.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 1,
+    "getro_companies_endpoint": 1,
+    "feeds": [
+      {
+        "ats": "html",
+        "tenant": "https://www.predictap.com/careers",
+        "query": "link:resources.predictap.com",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "predictap.com"
+  },
+  {
+    "getro_id": 17014,
+    "name": "Procore",
+    "slug": "procore-2",
+    "logo": "assets/logos/procore-2.webp",
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "stage": "other",
+    "getro_jobs_search": 117,
+    "getro_companies_endpoint": 117,
+    "feeds": [
+      {
+        "ats": "sitemap",
+        "tenant": "https://careers.procore.com",
+        "query": "/jobs/",
+        "getro_jobs": 117
+      }
+    ],
+    "domain": "procore.com"
+  },
+  {
+    "getro_id": 31738,
+    "name": "Promise Robotics",
+    "slug": "promise-robotics",
+    "logo": "assets/logos/promise-robotics.webp",
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "stage": "other",
+    "getro_jobs_search": 18,
+    "getro_companies_endpoint": 18,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "promiserobotics",
+        "getro_jobs": 18
+      }
+    ],
+    "domain": "promiserobotics.com"
+  },
+  {
+    "getro_id": 72360,
+    "name": "Pronto Housing",
+    "slug": "pronto-housing",
+    "logo": "assets/logos/pronto-housing.webp",
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "residential"
+    ],
+    "stage": "seed",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [],
+    "domain": "prontohousing.com"
+  },
+  {
+    "getro_id": 1786066,
+    "name": "Proof",
+    "slug": "proof-2-a240648d-0d16-487f-8365-5b6001d51bcd",
+    "logo": "assets/logos/proof-2-a240648d-0d16-487f-8365-5b6001d51bcd.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "series_unknown",
+    "getro_jobs_search": 3,
+    "getro_companies_endpoint": 3,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "proof",
+        "getro_jobs": 3
+      }
+    ],
+    "domain": "proof.com"
+  },
+  {
+    "getro_id": 58914,
+    "name": "Proper",
+    "slug": "proper-2",
+    "logo": "assets/logos/proper-2.webp",
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "stage": "series_b",
+    "getro_jobs_search": 13,
+    "getro_companies_endpoint": 13,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "proper",
+        "getro_jobs": 13
+      }
+    ],
+    "domain": "proper.ai"
+  },
+  {
+    "getro_id": 16519,
+    "name": "Qualis Flow",
+    "slug": "qualis-flow",
+    "logo": "assets/logos/qualis-flow.webp",
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "stage": "other",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "html",
+        "tenant": "https://www.qualisflow.com/careers",
+        "query": "eh",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "qualisflow.com"
+  },
+  {
+    "getro_id": 68544,
+    "name": "Re-Leased",
+    "slug": "re-leased-2",
+    "logo": "assets/logos/re-leased-2.webp",
+    "sectors": [
+      "All Types",
+      "CRE Technology"
+    ],
+    "stage": "series_unknown",
+    "getro_jobs_search": 9,
+    "getro_companies_endpoint": 9,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "released",
+        "getro_jobs": 9
+      }
+    ],
+    "domain": "re-leased.com"
+  },
+  {
+    "getro_id": 1691171,
+    "name": "Real Estate Business Analytics",
+    "slug": "real-estate-business-analytics",
+    "logo": "assets/logos/real-estate-business-analytics.webp",
+    "sectors": [],
+    "stage": "private_equity",
+    "getro_jobs_search": 2,
+    "getro_companies_endpoint": 2,
+    "feeds": [
+      {
+        "ats": "other",
+        "tenant": "getreba.com",
+        "getro_jobs": 2
+      }
+    ],
+    "domain": "getreba.com"
+  },
+  {
+    "getro_id": 37793,
+    "name": "RealPage",
+    "slug": "realpage",
+    "logo": "assets/logos/realpage.webp",
+    "sectors": [],
+    "stage": "ipo",
+    "getro_jobs_search": 33,
+    "getro_companies_endpoint": 29,
+    "feeds": [
+      {
+        "ats": "other",
+        "tenant": "careers-realpagepms.icims.com",
+        "getro_jobs": 33
+      }
+    ],
+    "domain": "realpage.com"
+  },
+  {
+    "getro_id": 9000010,
+    "name": "Reframe Systems",
+    "slug": "reframe-systems",
+    "logo": "assets/logos/reframe-systems.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "reframesystems",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "reframe.systems"
+  },
+  {
+    "getro_id": 9000011,
+    "name": "Resi",
+    "slug": "resi",
+    "logo": "assets/logos/resi.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "bamboohr",
+        "tenant": "getresi",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "getresi.com"
+  },
+  {
+    "getro_id": 60742,
+    "name": "RoadRunner",
+    "slug": "roadrunner-2",
+    "logo": "assets/logos/roadrunner-2.webp",
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "stage": "series_d",
+    "getro_jobs_search": 2,
+    "getro_companies_endpoint": 2,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "roadrunner",
+        "getro_jobs": 2
+      }
+    ],
+    "domain": "roadrunnerwm.com"
+  },
+  {
+    "getro_id": 8242,
+    "name": "Roofstock ",
+    "slug": "roofstock-2",
+    "logo": "assets/logos/roofstock-2.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "series_e",
+    "getro_jobs_search": 11,
+    "getro_companies_endpoint": 11,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "roofstock",
+        "getro_jobs": 11
+      }
+    ],
+    "domain": "roofstock.com"
+  },
+  {
+    "getro_id": 32690,
+    "name": "Runwise",
+    "slug": "runwise-2",
+    "logo": "assets/logos/runwise-2.webp",
+    "sectors": [
+      "CRE Technology",
+      "Industrial",
+      "office"
+    ],
+    "stage": "series_b",
+    "getro_jobs_search": 4,
+    "getro_companies_endpoint": 4,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "runwise",
+        "getro_jobs": 4
+      }
+    ],
+    "domain": "runwise.com"
+  },
+  {
+    "getro_id": 21516,
+    "name": "Scythe Robotics",
+    "slug": "scythe-robotics",
+    "logo": "assets/logos/scythe-robotics.webp",
+    "sectors": [],
+    "stage": "other",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [],
+    "domain": "scytherobotics.com"
+  },
+  {
+    "getro_id": 8960,
+    "name": "ServiceTitan",
+    "slug": "servicetitan",
+    "logo": "assets/logos/servicetitan.webp",
+    "sectors": [],
+    "stage": "ipo",
+    "getro_jobs_search": 1,
+    "getro_companies_endpoint": 1,
+    "feeds": [
+      {
+        "ats": "workday",
+        "tenant": "servicetitan.wd1.myworkdayjobs.com/ServiceTitan",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "servicetitan.com"
+  },
+  {
+    "getro_id": 109436,
+    "name": "Setpoint",
+    "slug": "setpoint-2",
+    "logo": "assets/logos/setpoint-2.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "series_b",
+    "getro_jobs_search": 8,
+    "getro_companies_endpoint": 8,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "setpoint",
+        "getro_jobs": 8
+      }
+    ],
+    "domain": "setpoint.io"
+  },
+  {
+    "getro_id": 10884,
+    "name": "Showroom",
+    "slug": "showroom-2",
+    "logo": "assets/logos/showroom-2.webp",
+    "sectors": [],
+    "stage": "series_a",
+    "getro_jobs_search": 27,
+    "getro_companies_endpoint": 27,
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "vestahome",
+        "getro_jobs": 27
+      }
+    ],
+    "domain": "by-showroom.com"
+  },
+  {
+    "getro_id": 30982,
+    "name": "SHYFT Power Solutions",
+    "slug": "shyft-power-solutions",
+    "logo": "assets/logos/shyft-power-solutions.webp",
+    "sectors": [
+      "All Types",
+      "CRE Technology"
+    ],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [],
+    "domain": "shyftpower.com"
+  },
+  {
+    "getro_id": 10874,
+    "name": "Side",
+    "slug": "side-2-ca83d1f5-ca36-44bf-a69a-cd68545259b7",
+    "logo": "assets/logos/side-2-ca83d1f5-ca36-44bf-a69a-cd68545259b7.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 2,
+    "getro_companies_endpoint": 2,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "sideinc",
+        "getro_jobs": 2
+      }
+    ],
+    "domain": "side.com"
+  },
+  {
+    "getro_id": 12958,
+    "name": "SmartRent",
+    "slug": "smartrent",
+    "logo": "assets/logos/smartrent.webp",
+    "sectors": [
+      "CRE Technology",
+      "residential"
+    ],
+    "stage": "ipo",
+    "getro_jobs_search": 6,
+    "getro_companies_endpoint": 6,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "smartrent",
+        "getro_jobs": 6
+      }
+    ],
+    "domain": "smartrent.com"
+  },
+  {
+    "getro_id": 2858,
+    "name": "Snapdocs",
+    "slug": "snapdocs",
+    "logo": "assets/logos/snapdocs.webp",
+    "sectors": [],
+    "stage": "series_d",
+    "getro_jobs_search": 3,
+    "getro_companies_endpoint": 3,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "snapdocs",
+        "getro_jobs": 3
+      }
+    ],
+    "domain": "snapdocs.com"
+  },
+  {
+    "getro_id": 32872,
+    "name": "Snappt",
+    "slug": "snappt",
+    "logo": "assets/logos/snappt.webp",
+    "sectors": [],
+    "stage": "other",
+    "getro_jobs_search": 2,
+    "getro_companies_endpoint": 2,
+    "feeds": [
+      {
+        "ats": "jazzhr",
+        "tenant": "snapptinc",
+        "getro_jobs": 2
+      }
+    ],
+    "domain": "snappt.com"
+  },
+  {
+    "getro_id": 472848,
+    "name": "Snaptrude",
+    "slug": "snaptrude-2",
+    "logo": "assets/logos/snaptrude-2.webp",
+    "sectors": [],
+    "stage": "series_a",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [],
+    "domain": "snaptrude.com"
+  },
+  {
+    "getro_id": 69837,
+    "name": "SOLARCYCLE",
+    "slug": "solarcycle",
+    "logo": "assets/logos/solarcycle.webp",
+    "sectors": [
+      "CRE Technology",
+      "Industrial"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [],
+    "domain": "solarcycle.us"
+  },
+  {
+    "getro_id": 9195,
+    "name": "Sonder",
+    "slug": "sonder",
+    "logo": "assets/logos/sonder.webp",
+    "sectors": [],
+    "stage": "ipo",
+    "getro_jobs_search": 39,
+    "getro_companies_endpoint": 39,
+    "feeds": [
+      {
+        "ats": "workday",
+        "tenant": "sonder.wd1.myworkdayjobs.com/Join_Sonder",
+        "getro_jobs": 39
+      }
+    ],
+    "domain": "sonder.com"
+  },
+  {
+    "getro_id": 58917,
+    "name": "Source",
+    "slug": "source-2-a9212292-2aac-48d8-9776-c1b285d105e6",
+    "logo": "assets/logos/source-2-a9212292-2aac-48d8-9776-c1b285d105e6.webp",
+    "sectors": [
+      "construction (hardware)",
+      "Construction Technology"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 8,
+    "getro_companies_endpoint": 8,
+    "feeds": [
+      {
+        "ats": "rippling",
+        "tenant": "source",
+        "getro_jobs": 8
+      }
+    ],
+    "domain": "tothesource.com"
+  },
+  {
+    "getro_id": 18741,
+    "name": "SPAN",
+    "slug": "span-2",
+    "logo": "assets/logos/span-2.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "other",
+    "getro_jobs_search": 82,
+    "getro_companies_endpoint": 82,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "span",
+        "getro_jobs": 42
+      }
+    ],
+    "domain": "span.io"
+  },
+  {
+    "getro_id": 1450017,
+    "name": "Stackpoint Ventures",
+    "slug": "stackpoint-ventures",
+    "logo": "assets/logos/stackpoint-ventures.webp",
+    "sectors": [],
+    "stage": "other",
+    "getro_jobs_search": 3,
+    "getro_companies_endpoint": 3,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "stackpointstudioinc",
+        "getro_jobs": 3
+      }
+    ],
+    "domain": "stackpoint.com"
+  },
+  {
+    "getro_id": 124618,
+    "name": "Steadily",
+    "slug": "steadily",
+    "logo": "assets/logos/steadily.webp",
+    "sectors": [],
+    "stage": "series_c",
+    "getro_jobs_search": 28,
+    "getro_companies_endpoint": 28,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "Steadily",
+        "getro_jobs": 28
+      }
+    ],
+    "domain": "steadily.com"
+  },
+  {
+    "getro_id": 17960,
+    "name": "Sundae",
+    "slug": "sundae",
+    "logo": "assets/logos/sundae.webp",
+    "sectors": [],
+    "stage": "series_c",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "bamboohr",
+        "tenant": "sundae",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "sundae.com"
+  },
+  {
+    "getro_id": 6215,
+    "name": "TaskEasy",
+    "slug": "taskeasy",
+    "logo": "assets/logos/taskeasy.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "acquisition",
+    "getro_jobs_search": 19,
+    "getro_companies_endpoint": 19,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "workwave",
+        "getro_jobs": 19
+      }
+    ],
+    "domain": "taskeasy.com"
+  },
+  {
+    "getro_id": 89510,
+    "name": "Thalo Labs",
+    "slug": "thalo-labs",
+    "logo": "assets/logos/thalo-labs.webp",
+    "sectors": [
+      "CRE Technology",
+      "Industrial"
+    ],
+    "stage": "series_unknown",
+    "getro_jobs_search": 3,
+    "getro_companies_endpoint": 3,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "thalolabs",
+        "getro_jobs": 3
+      }
+    ],
+    "domain": "thalolabs.com"
+  },
+  {
+    "getro_id": 27914,
+    "name": "Tomo",
+    "slug": "tomo-3-652fd7ab-7a2a-40ce-8fd9-f4461ea484f4",
+    "logo": "assets/logos/tomo-3-652fd7ab-7a2a-40ce-8fd9-f4461ea484f4.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 11,
+    "getro_companies_endpoint": 11,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "tomo",
+        "getro_jobs": 11
+      }
+    ],
+    "domain": "tomo.com"
+  },
+  {
+    "getro_id": 16014,
+    "name": "TOOLBX",
+    "slug": "toolbx",
+    "logo": "assets/logos/toolbx.webp",
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 9,
+    "getro_companies_endpoint": 9,
+    "feeds": [
+      {
+        "ats": "bamboohr",
+        "tenant": "toolbx",
+        "getro_jobs": 9
+      }
+    ],
+    "domain": "toolbx.com"
+  },
+  {
+    "getro_id": 58923,
+    "name": "Travtus",
+    "slug": "travtus-2",
+    "logo": "assets/logos/travtus-2.webp",
+    "sectors": [
+      "CRE Technology",
+      "residential"
+    ],
+    "stage": "seed",
+    "getro_jobs_search": 3,
+    "getro_companies_endpoint": 3,
+    "feeds": [
+      {
+        "ats": "teamtailor",
+        "tenant": "travtus.teamtailor.com",
+        "getro_jobs": 3
+      }
+    ],
+    "domain": "travtus.com"
+  },
+  {
+    "getro_id": 58924,
+    "name": "Truehold",
+    "slug": "truehold",
+    "logo": "assets/logos/truehold.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "seed",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [],
+    "domain": "truehold.com"
+  },
+  {
+    "getro_id": 178599,
+    "name": "Trunk Tools",
+    "slug": "trunk-tools-2-e8102c0f-040a-40ca-84f3-0079f44031a4",
+    "logo": "assets/logos/trunk-tools-2-e8102c0f-040a-40ca-84f3-0079f44031a4.webp",
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "stage": "series_b",
+    "getro_jobs_search": 10,
+    "getro_companies_endpoint": 10,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "Trunk%20Tools",
+        "getro_jobs": 10
+      }
+    ],
+    "domain": "trunktools.com"
+  },
+  {
+    "getro_id": 8335,
+    "name": "Unacast",
+    "slug": "unacast",
+    "logo": "assets/logos/unacast.webp",
+    "sectors": [
+      "CRE Technology",
+      "office",
+      "Retail"
+    ],
+    "stage": "other",
+    "getro_jobs_search": 1,
+    "getro_companies_endpoint": 1,
+    "feeds": [
+      {
+        "ats": "bamboohr",
+        "tenant": "unacast",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "unacast.com"
+  },
+  {
+    "getro_id": 59997,
+    "name": "UpCodes",
+    "slug": "upcodes",
+    "logo": "assets/logos/upcodes.webp",
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 4,
+    "getro_companies_endpoint": 4,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "UpCodes",
+        "getro_jobs": 4
+      }
+    ],
+    "domain": "up.codes"
+  },
+  {
+    "getro_id": 14678,
+    "name": "Urbint",
+    "slug": "urbint",
+    "logo": "assets/logos/urbint.webp",
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "stage": "acquisition",
+    "getro_jobs_search": 88,
+    "getro_companies_endpoint": 88,
+    "feeds": [
+      {
+        "ats": "workday",
+        "tenant": "itron.wd5.myworkdayjobs.com/Itron",
+        "getro_jobs": 74
+      },
+      {
+        "ats": "workday",
+        "tenant": "itron.wd5.myworkdayjobs.com/Early_Careers",
+        "getro_jobs": 14
+      }
+    ],
+    "domain": "urbint.com"
+  },
+  {
+    "getro_id": 57979,
+    "name": "Urbio",
+    "slug": "urbio",
+    "logo": "assets/logos/urbio.webp",
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "stage": "pre_seed",
+    "getro_jobs_search": 1,
+    "getro_companies_endpoint": 1,
+    "feeds": [
+      {
+        "ats": "other",
+        "tenant": "urb.io",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "urb.io"
+  },
+  {
+    "getro_id": 32902,
+    "name": "Valon Technologies",
+    "slug": "valon-technologies",
+    "logo": "assets/logos/valon-technologies.webp",
+    "sectors": [],
+    "stage": "series_c",
+    "getro_jobs_search": 28,
+    "getro_companies_endpoint": 28,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "Valon",
+        "getro_jobs": 28
+      }
+    ],
+    "domain": "valon.com"
+  },
+  {
+    "getro_id": 17650,
+    "name": "Veev",
+    "slug": "veev",
+    "logo": "assets/logos/veev.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "acquisition",
+    "getro_jobs_search": 5,
+    "getro_companies_endpoint": 5,
+    "feeds": [
+      {
+        "ats": "breezy",
+        "tenant": "veev",
+        "getro_jobs": 5
+      }
+    ],
+    "domain": "veev.com"
+  },
+  {
+    "getro_id": 64072,
+    "name": "VendorPM",
+    "slug": "vendorpm",
+    "logo": "assets/logos/vendorpm.webp",
+    "sectors": [
+      "construction (software)",
+      "Construction Technology"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "workable",
+        "tenant": "vendorpm",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "vendorpm.com"
+  },
+  {
+    "getro_id": 13902,
+    "name": "VergeSense",
+    "slug": "vergesense",
+    "logo": "assets/logos/vergesense.webp",
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "stage": "series_c",
+    "getro_jobs_search": 2,
+    "getro_companies_endpoint": 2,
+    "feeds": [
+      {
+        "ats": "lever",
+        "tenant": "vergesense",
+        "getro_jobs": 2
+      }
+    ],
+    "domain": "vergesense.com"
+  },
+  {
+    "getro_id": 65338,
+    "name": "Vesta",
+    "slug": "vesta-2-dff8cb60-f56a-4af2-820b-f1c130e10fd7",
+    "logo": "assets/logos/vesta-2-dff8cb60-f56a-4af2-820b-f1c130e10fd7.webp",
+    "sectors": [],
+    "stage": "other",
+    "getro_jobs_search": 9,
+    "getro_companies_endpoint": 9,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "vesta",
+        "getro_jobs": 9
+      }
+    ],
+    "domain": "usevesta.com"
+  },
+  {
+    "getro_id": 1610053,
+    "name": "Voliro",
+    "slug": "voliro",
+    "logo": "assets/logos/voliro.webp",
+    "sectors": [
+      "CRE Technology",
+      "Industrial"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 1,
+    "getro_companies_endpoint": 2,
+    "feeds": [
+      {
+        "ats": "bamboohr",
+        "tenant": "voliroar",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "voliro.com"
+  },
+  {
+    "getro_id": 9000012,
+    "name": "Voltpost",
+    "slug": "voltpost",
+    "logo": "assets/logos/voltpost.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "breezy",
+        "tenant": "voltpost",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "voltpost.com"
+  },
+  {
+    "getro_id": 67355,
+    "name": "Vontive",
+    "slug": "vontive",
+    "logo": "assets/logos/vontive.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 7,
+    "getro_companies_endpoint": 7,
+    "feeds": [
+      {
+        "ats": "breezy",
+        "tenant": "vontive",
+        "getro_jobs": 7
+      }
+    ],
+    "domain": "vontive.com"
+  },
+  {
+    "getro_id": 4466,
+    "name": "VTS",
+    "slug": "vts-2",
+    "logo": "assets/logos/vts-2.webp",
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "Industrial",
+      "office",
+      "Retail"
+    ],
+    "stage": "series_e",
+    "getro_jobs_search": 11,
+    "getro_companies_endpoint": 11,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "vts",
+        "getro_jobs": 11
+      }
+    ],
+    "domain": "vts.com"
+  },
+  {
+    "getro_id": 69552,
+    "name": "Wheelhouse",
+    "slug": "wheelhouse",
+    "logo": "assets/logos/wheelhouse.webp",
+    "sectors": [
+      "Apartment",
+      "CRE Technology",
+      "Hotel"
+    ],
+    "stage": "series_a",
+    "getro_jobs_search": 5,
+    "getro_companies_endpoint": 5,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "wheelhouse",
+        "getro_jobs": 5
+      }
+    ],
+    "domain": "usewheelhouse.com"
+  },
+  {
+    "getro_id": 69424,
+    "name": "WiredScore",
+    "slug": "wiredscore",
+    "logo": "assets/logos/wiredscore.webp",
+    "sectors": [
+      "CRE Technology",
+      "office"
+    ],
+    "stage": "acquisition",
+    "getro_jobs_search": 7,
+    "getro_companies_endpoint": 7,
+    "feeds": [
+      {
+        "ats": "other",
+        "tenant": "wiredscore.careers.hibob.com",
+        "getro_jobs": 7
+      }
+    ],
+    "domain": "wiredscore.com"
+  },
+  {
+    "getro_id": 1781430,
+    "name": "Yardi",
+    "slug": "yardi-2-b0871c04-9f9d-4ed4-a421-a5f22298da74",
+    "logo": "assets/logos/yardi-2-b0871c04-9f9d-4ed4-a421-a5f22298da74.webp",
+    "sectors": [],
+    "stage": "other",
+    "getro_jobs_search": 60,
+    "getro_companies_endpoint": 60,
+    "feeds": [
+      {
+        "ats": "other",
+        "tenant": "careers.yardi.com",
+        "getro_jobs": 60
+      }
+    ],
+    "domain": "yardi.com"
+  },
+  {
+    "getro_id": 72595,
+    "name": "Yave",
+    "slug": "yave-2",
+    "logo": "assets/logos/yave-2.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "acquisition",
+    "getro_jobs_search": 1,
+    "getro_companies_endpoint": 1,
+    "feeds": [
+      {
+        "ats": "other",
+        "tenant": "app.worky.mx",
+        "getro_jobs": 1
+      }
+    ],
+    "domain": "yave.mx"
+  },
+  {
+    "getro_id": 1450020,
+    "name": "Zacua Ventures",
+    "slug": "zacua-ventures-2",
+    "logo": "assets/logos/zacua-ventures-2.webp",
+    "sectors": [],
+    "stage": "other",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [],
+    "domain": "zacuaventures.com"
+  },
+  {
+    "getro_id": 9000013,
+    "name": "Zensors",
+    "slug": "zensors",
+    "logo": "assets/logos/zensors.webp",
+    "sectors": [],
+    "stage": "series_unknown",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "ashby",
+        "tenant": "Zensors",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "zensors.com"
+  },
+  {
+    "getro_id": 69232,
+    "name": "Zillow",
+    "slug": "zillow",
+    "logo": "assets/logos/zillow.webp",
+    "sectors": [],
+    "stage": "ipo",
+    "getro_jobs_search": 198,
+    "getro_companies_endpoint": 198,
+    "feeds": [
+      {
+        "ats": "workday",
+        "tenant": "zillow.wd5.myworkdayjobs.com/Zillow_Group_External",
+        "getro_jobs": 198
+      }
+    ],
+    "domain": "zillow.com"
+  },
+  {
+    "getro_id": 63047,
+    "name": "Zuma",
+    "slug": "zuma",
+    "logo": "assets/logos/zuma.webp",
+    "sectors": [],
+    "stage": "acquisition",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "greenhouse",
+        "tenant": "venncity",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "getzuma.com"
+  },
+  {
+    "getro_id": 23457,
+    "name": "Zumper",
+    "slug": "zumper",
+    "logo": "assets/logos/zumper.webp",
+    "sectors": [
+      "residential",
+      "Residential Technology"
+    ],
+    "stage": "series_d",
+    "getro_jobs_search": 0,
+    "getro_companies_endpoint": 0,
+    "feeds": [
+      {
+        "ats": "rippling",
+        "tenant": "zumper",
+        "getro_jobs": 0
+      }
+    ],
+    "domain": "zumper.com"
+  }
+]
