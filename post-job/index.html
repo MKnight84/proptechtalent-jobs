@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Post a Job · proptechtalent</title>
+<link rel="icon" href="../assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="ptt-bar">
+  <div class="ptt-inner">
+    <a class="ptt-brand" href="../" aria-label="Foundation for Innovation in Real Estate home">
+      <img src="../assets/logo.png" alt="Foundation for Innovation in Real Estate" width="103" height="36">
+    </a>
+    <nav class="ptt-tabs" aria-label="Primary">
+      <a href="../">Find a Job</a>
+      <a href="../find-candidates/">Find a Candidate</a>
+    </nav>
+    <div class="ptt-actions">
+      <a class="btn-outline" href="../upload-profile/">Upload Your Profile</a>
+      <a class="btn-solid" href="../post-job/">Post a Job</a>
+    </div>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="ptt-actions" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="ptt-mobile-tabs" aria-label="Primary mobile">
+    <a href="../">Find a Job</a>
+    <a href="../find-candidates/">Find a Candidate</a>
+  </nav>
+</header>
+
+<section class="placeholder-view">
+  <div class="placeholder-card">
+    <h1>Post a Job</h1>
+    <p>Employer job posting isn’t available yet. Browse the current board or check back soon.</p>
+    <a class="btn-solid" href="../">Back to Find a Job</a>
+  </div>
+</section>
+
+<script>
+document.getElementById("nav-toggle")?.addEventListener("click", (e) => {
+  e.stopPropagation();
+  const bar = document.querySelector(".ptt-bar");
+  const open = !bar.classList.contains("open");
+  bar.classList.toggle("open", open);
+  e.currentTarget.setAttribute("aria-expanded", open ? "true" : "false");
+  e.currentTarget.classList.toggle("is-open", open);
+});
+document.addEventListener("click", (e) => {
+  const bar = document.querySelector(".ptt-bar");
+  if (!bar?.classList.contains("open") || bar.contains(e.target)) return;
+  bar.classList.remove("open");
+  const t = document.getElementById("nav-toggle");
+  t?.setAttribute("aria-expanded", "false");
+  t?.classList.remove("is-open");
+});
+</script>
+</body>
+</html>
