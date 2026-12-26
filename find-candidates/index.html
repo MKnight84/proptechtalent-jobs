@@ -7,16 +7,17 @@
 <link rel="icon" href="../assets/favicon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
 <link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="candidates.css">
 </head>
-<body>
+<body class="candidates-page">
 <header class="ptt-bar">
   <div class="ptt-inner">
     <a class="ptt-brand" href="../" aria-label="Foundation for Innovation in Real Estate home">
       <img src="../assets/logo.png" alt="Foundation for Innovation in Real Estate" width="103" height="36">
     </a>
-    <nav class="ptt-tabs" aria-label="Primary">
+    <nav class="ptt-tabs" id="ptt-tabs" aria-label="Primary">
       <a href="../">Find a Job</a>
-      <a class="active" href="../find-candidates/">Find a Candidate</a>
+      <a class="active" href="./">Find a Candidate</a>
     </nav>
     <div class="ptt-actions">
       <a class="btn-outline" href="../upload-profile/">Upload Your Profile</a>
@@ -26,37 +27,67 @@
       <span></span><span></span><span></span>
     </button>
   </div>
-  <nav class="ptt-mobile-tabs" aria-label="Primary mobile">
+  <nav class="ptt-mobile-tabs" id="ptt-mobile-tabs" aria-label="Primary mobile">
     <a href="../">Find a Job</a>
-    <a class="active" href="../find-candidates/">Find a Candidate</a>
+    <a class="active" href="./">Find a Candidate</a>
   </nav>
 </header>
 
-<section class="placeholder-view">
-  <div class="placeholder-card">
-    <h1>Find a Candidate</h1>
-    <p>The candidate directory is coming soon. Browse open roles on the job board in the meantime.</p>
-    <a class="btn-solid" href="../">Back to Find a Job</a>
+<section class="hero">
+  <div class="hero-inner">
+    <h1>Find PropTech Candidates</h1>
+    <p class="hero-stats" id="hero-stats" aria-live="polite">
+      <span class="hero-stat"><strong id="hero-candidate-count">768</strong> <span class="hero-stat-label">candidates</span></span>
+    </p>
+    <form class="hero-search candidates-hero-search" id="hero-search" role="search">
+      <input id="q" type="search" placeholder="Name, title, company, location or keyword" autocomplete="off" aria-label="Keyword">
+      <button type="submit" class="hero-search-btn">Search</button>
+    </form>
   </div>
 </section>
 
-<script>
-document.getElementById("nav-toggle")?.addEventListener("click", (e) => {
-  e.stopPropagation();
-  const bar = document.querySelector(".ptt-bar");
-  const open = !bar.classList.contains("open");
-  bar.classList.toggle("open", open);
-  e.currentTarget.setAttribute("aria-expanded", open ? "true" : "false");
-  e.currentTarget.classList.toggle("is-open", open);
-});
-document.addEventListener("click", (e) => {
-  const bar = document.querySelector(".ptt-bar");
-  if (!bar?.classList.contains("open") || bar.contains(e.target)) return;
-  bar.classList.remove("open");
-  const t = document.getElementById("nav-toggle");
-  t?.setAttribute("aria-expanded", "false");
-  t?.classList.remove("is-open");
-});
-</script>
+<main class="board">
+  <div class="board-layout">
+    <section class="board-main">
+      <div class="results-bar">
+        <div class="results-meta">
+          <span id="showing">Showing 0 of 768 candidates</span>
+        </div>
+        <button type="button" class="filters-open" id="filters-open">Filters</button>
+      </div>
+      <div class="active-chips" id="active-chips" hidden></div>
+      <ul id="candidates" class="jobs candidates-list" aria-label="Candidates"></ul>
+      <button type="button" id="more" class="more" hidden>Show 20 more</button>
+    </section>
+    <aside class="filters" id="filters" aria-label="Filters">
+      <div class="filters-sheet">
+        <div class="filters-header">
+          <button type="button" class="clear-filters" id="clear-overlay">Clear all</button>
+          <h2>Filters</h2>
+          <button type="button" class="filters-close" id="filters-close" aria-label="Close filters">×</button>
+        </div>
+        <div id="filter-groups"></div>
+      </div>
+      <button type="button" class="filters-apply" id="filters-apply">Show 0 candidates</button>
+    </aside>
+  </div>
+</main>
+
+<aside class="candidate-drawer" id="candidate-drawer" hidden aria-hidden="true">
+  <div class="drawer-panel" role="dialog" aria-modal="false" aria-labelledby="drawer-name">
+    <div class="drawer-mobile-top">
+      <button type="button" class="drawer-back" id="drawer-back">← Back to candidates</button>
+      <div class="drawer-mobile-actions">
+        <button type="button" class="drawer-copy-top" id="copy-link-mobile">Copy link</button>
+        <button type="button" class="drawer-close" id="drawer-close-mobile" aria-label="Close">✕</button>
+      </div>
+    </div>
+    <div class="drawer-scroll" id="drawer-body"></div>
+    <div class="drawer-cta" id="drawer-cta"></div>
+  </div>
+</aside>
+
+<div class="filters-backdrop" id="filters-backdrop" hidden></div>
+<script src="candidates.js"></script>
 </body>
 </html>
