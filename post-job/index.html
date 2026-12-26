@@ -40,8 +40,8 @@
   </div>
 
   <div class="mode-toggle" role="tablist" aria-label="Posting mode">
-    <button type="button" class="is-on" id="mode-single" data-mode="single_role" role="tab" aria-selected="true">Post a Single Role</button>
-    <button type="button" id="mode-careers" data-mode="careers_page" role="tab" aria-selected="false">Add Your Whole Careers Page (Free)</button>
+    <button type="button" class="is-on" id="mode-single" data-mode="single_role" role="tab" aria-selected="true"><span class="mode-full">Post a Single Role</span><span class="mode-short">Single Role</span></button>
+    <button type="button" id="mode-careers" data-mode="careers_page" role="tab" aria-selected="false"><span class="mode-full">Add Your Whole Careers Page (Free)</span><span class="mode-short">Whole Careers Page</span></button>
   </div>
 
   <form class="form-card" id="job-form" novalidate>
@@ -67,7 +67,7 @@
             <input id="location" name="location" type="text" placeholder="City, state or Remote" required>
             <p class="field-error" id="location-error" hidden></p>
           </div>
-          <div class="field">
+          <div class="field work-style-field">
             <span class="field-label">Work Style</span>
             <div class="choice-row" id="work_style" role="group" aria-label="Work Style">
               <button type="button" class="choice-chip" data-value="Remote" aria-pressed="false">Remote</button>

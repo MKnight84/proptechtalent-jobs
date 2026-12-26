@@ -27,9 +27,9 @@
 .field select,
 .field textarea {
   width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid #e7e7e9; border-radius: 8px;
-  background: #fff; color: #0d0c22; font-size: 15px;
+  background: #fff; color: #0d0c22; font-size: 15px; font-family: inherit;
 }
-.field textarea { min-height: 96px; resize: vertical; line-height: 1.45; }
+.field textarea { min-height: 96px; resize: vertical; line-height: 1.45; font-family: inherit; }
 .field input:focus, .field select:focus, .field textarea:focus {
   outline: none; border-color: #c8102e;
 }
@@ -37,7 +37,11 @@
 .helper { margin: 6px 0 0; font-size: 13px; line-height: 1.4; color: #6e6d7a; }
 .field-error { margin: 6px 0 0; font-size: 13px; color: #c8102e; }
 .field-error[hidden] { display: none; }
-.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; margin: 0 0 16px; }
+.field-row .field { margin-bottom: 0; }
+.field-row .work-style-field .choice-row {
+  min-height: 44px; align-items: center;
+}
 
 .choice-row, .chip-select { display: flex; flex-wrap: wrap; gap: 8px; }
 .choice-chip {
@@ -47,9 +51,10 @@
 .choice-chip:hover { border-color: #c8102e; }
 .choice-chip.is-on { border-color: #c8102e; background: #c8102e; color: #fff; }
 
+.field label.dropzone,
 .dropzone {
   position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center;
-  gap: 6px; min-height: 132px; padding: 20px 16px; border: 1.5px dashed #d4d4d8; border-radius: 10px;
+  gap: 4px; min-height: 96px; margin: 0; padding: 16px; border: 1.5px dashed #d4d4d8; border-radius: 10px;
   background: #fafafa; text-align: center; cursor: pointer;
 }
 .dropzone:hover, .dropzone.is-drag { border-color: #c8102e; background: #fff7f8; }
@@ -67,8 +72,11 @@
 .pdf-status.is-warn { background: #fff7ed; color: #9a3412; }
 .pdf-tip { margin-top: 10px; }
 .pdf-tip summary {
-  cursor: pointer; font-size: 13px; font-weight: 500; color: #c8102e; min-height: 32px;
-  display: flex; align-items: center;
+  cursor: pointer; font-size: 13px; font-weight: 500; color: #345A6E; min-height: 32px;
+  display: flex; align-items: center; text-decoration: underline; text-underline-offset: 2px;
+}
+.profile-fields {
+  margin-top: 20px; padding-top: 20px; border-top: 1px solid #e7e7e9;
 }
 .pdf-tip p { margin: 6px 0 0; font-size: 13px; line-height: 1.45; color: #6e6d7a; }
 .attach-row { display: none; margin-top: 12px; }
@@ -94,13 +102,15 @@
 .form-actions .btn-solid:disabled { opacity: .7; cursor: wait; }
 
 .mode-toggle {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0 0 20px;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 0 0 20px;
+  padding: 4px; border: 1px solid #e7e7e9; border-radius: 10px; background: #fff;
 }
 .mode-toggle button {
-  min-height: 48px; padding: 8px 12px; border: 1px solid #e7e7e9; border-radius: 10px;
-  background: #fff; color: #0d0c22; font-size: 14px; font-weight: 500; cursor: pointer;
+  min-height: 40px; padding: 6px 10px; border: 0; border-radius: 8px;
+  background: transparent; color: #0d0c22; font-size: 14px; font-weight: 500; cursor: pointer;
 }
-.mode-toggle button.is-on { border-color: #c8102e; background: #c8102e; color: #fff; }
+.mode-toggle button.is-on { background: #c8102e; color: #fff; }
+.mode-toggle .mode-short { display: none; }
 
 .confirm-view { display: none; }
 .confirm-view.is-on { display: block; }
@@ -155,7 +165,10 @@
   .form-wrap { padding: 20px 16px 56px; }
   .form-intro h1 { font-size: 24px; }
   .form-card, .confirm-card { padding: 20px 16px; }
-  .field-row { grid-template-columns: 1fr; }
-  .mode-toggle { grid-template-columns: 1fr; }
+  .field-row { grid-template-columns: 1fr; gap: 16px; margin-bottom: 16px; }
+  .mode-toggle { grid-template-columns: 1fr 1fr; }
+  .mode-toggle button { min-height: 36px; padding: 6px 8px; font-size: 13px; }
+  .mode-toggle .mode-full { display: none; }
+  .mode-toggle .mode-short { display: inline; }
   .form-page { min-height: calc(100vh - 96px); }
 }
