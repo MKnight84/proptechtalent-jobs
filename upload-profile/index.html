@@ -7,56 +7,193 @@
 <link rel="icon" href="../assets/favicon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
 <link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../forms.css">
 </head>
-<body>
+<body class="form-page">
 <header class="ptt-bar">
   <div class="ptt-inner">
     <a class="ptt-brand" href="../" aria-label="Foundation for Innovation in Real Estate home">
       <img src="../assets/logo.png" alt="Foundation for Innovation in Real Estate" width="103" height="36">
     </a>
-    <nav class="ptt-tabs" aria-label="Primary">
+    <nav class="ptt-tabs" id="ptt-tabs" aria-label="Primary">
       <a href="../">Find a Job</a>
       <a href="../find-candidates/">Find a Candidate</a>
     </nav>
-    <div class="ptt-actions">
-      <a class="btn-outline" href="../upload-profile/">Upload Your Profile</a>
+    <div class="ptt-actions" id="ptt-actions">
+      <a class="btn-outline is-current" href="./" aria-current="page">Upload Your Profile</a>
       <a class="btn-solid" href="../post-job/">Post a Job</a>
     </div>
     <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="ptt-actions" aria-label="Menu">
       <span></span><span></span><span></span>
     </button>
   </div>
-  <nav class="ptt-mobile-tabs" aria-label="Primary mobile">
+  <nav class="ptt-mobile-tabs" id="ptt-mobile-tabs" aria-label="Primary mobile">
     <a href="../">Find a Job</a>
     <a href="../find-candidates/">Find a Candidate</a>
   </nav>
 </header>
 
-<section class="placeholder-view">
-  <div class="placeholder-card">
+<main class="form-wrap">
+  <div class="form-intro">
     <h1>Upload Your Profile</h1>
-    <p>Profile uploads aren’t available yet. Check back soon, or browse open roles on the job board.</p>
-    <a class="btn-solid" href="../">Back to Find a Job</a>
+    <p>A fast extension of your LinkedIn profile. Paste your URL, optionally drop a LinkedIn PDF, then add the preferences LinkedIn doesn’t show cleanly.</p>
   </div>
-</section>
 
-<script>
-document.getElementById("nav-toggle")?.addEventListener("click", (e) => {
-  e.stopPropagation();
-  const bar = document.querySelector(".ptt-bar");
-  const open = !bar.classList.contains("open");
-  bar.classList.toggle("open", open);
-  e.currentTarget.setAttribute("aria-expanded", open ? "true" : "false");
-  e.currentTarget.classList.toggle("is-open", open);
-});
-document.addEventListener("click", (e) => {
-  const bar = document.querySelector(".ptt-bar");
-  if (!bar?.classList.contains("open") || bar.contains(e.target)) return;
-  bar.classList.remove("open");
-  const t = document.getElementById("nav-toggle");
-  t?.setAttribute("aria-expanded", "false");
-  t?.classList.remove("is-open");
-});
-</script>
+  <form class="form-card" id="profile-form" novalidate>
+    <div class="form-banner" id="form-banner" hidden></div>
+
+    <section class="form-section">
+      <h2>Start with LinkedIn</h2>
+      <p class="section-copy">Your public LinkedIn URL is the source of truth. A PDF is optional and stays in your browser unless you choose to attach it privately for FIRE.</p>
+
+      <div class="field">
+        <label for="linkedin_url">LinkedIn Profile URL <span class="req">*</span></label>
+        <input id="linkedin_url" name="linkedin_url" type="url" inputmode="url" autocomplete="url" placeholder="https://www.linkedin.com/in/your-name" required>
+        <p class="field-error" id="linkedin_url-error" hidden></p>
+      </div>
+
+      <div class="field">
+        <span class="field-label">LinkedIn “Save to PDF” or resume PDF <span class="helper" style="display:inline;margin:0">(optional)</span></span>
+        <label class="dropzone" id="dropzone">
+          <strong id="dropzone-title">Drop a PDF here, or click to browse</strong>
+          <span>Parsed in your browser · 5 MB max</span>
+          <input id="pdf_file" name="pdf_file" type="file" accept="application/pdf,.pdf">
+        </label>
+        <div class="pdf-status" id="pdf-status" role="status"></div>
+        <details class="pdf-tip">
+          <summary>How to save your LinkedIn profile as a PDF (2 clicks)</summary>
+          <p>On your LinkedIn profile, open <strong>Resources</strong> (or <strong>More</strong>) and choose <strong>Save to PDF</strong>. Then drop that file here.</p>
+        </details>
+        <div class="attach-row" id="attach-row">
+          <label class="check-row">
+            <input type="checkbox" id="attach_resume" name="attach_resume">
+            <span>Also attach this PDF privately as my resume for FIRE</span>
+          </label>
+        </div>
+        <p class="field-error" id="pdf_file-error" hidden></p>
+      </div>
+
+      <div class="profile-fields">
+        <div class="field-row">
+          <div class="field">
+            <label for="full_name">Full Name <span class="req">*</span></label>
+            <input id="full_name" name="full_name" type="text" autocomplete="name" required>
+            <p class="field-error" id="full_name-error" hidden></p>
+          </div>
+          <div class="field">
+            <label for="location">Location</label>
+            <input id="location" name="location" type="text" autocomplete="address-level2" placeholder="City, state or country">
+          </div>
+        </div>
+        <div class="field">
+          <label for="headline">Headline</label>
+          <input id="headline" name="headline" type="text" placeholder="How you describe yourself on LinkedIn">
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="current_title">Current Title</label>
+            <input id="current_title" name="current_title" type="text" autocomplete="organization-title">
+          </div>
+          <div class="field">
+            <label for="current_company">Current Company</label>
+            <input id="current_company" name="current_company" type="text" autocomplete="organization">
+          </div>
+        </div>
+        <div class="field">
+          <label for="years_experience">Years of Experience</label>
+          <input id="years_experience" name="years_experience" type="number" min="0" max="60" step="1" inputmode="numeric" placeholder="e.g. 8">
+        </div>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <h2>Quick extension fields</h2>
+      <p class="section-copy">These match the Find a Candidate filters so employers can find you after review.</p>
+
+      <div class="field">
+        <span class="field-label">Job Search Status <span class="req">*</span></span>
+        <div class="choice-row" id="search_status" role="group" aria-label="Job Search Status">
+          <button type="button" class="choice-chip" data-value="actively_looking" aria-pressed="false">Actively looking</button>
+          <button type="button" class="choice-chip" data-value="open" aria-pressed="false">Open to opportunities</button>
+          <button type="button" class="choice-chip" data-value="not_looking" aria-pressed="false">Not looking right now</button>
+        </div>
+        <p class="field-error" id="search_status-error" hidden></p>
+      </div>
+
+      <div class="field">
+        <span class="field-label">Job Function</span>
+        <div class="chip-select" id="job_functions" role="group" aria-label="Job Function"></div>
+      </div>
+
+      <div class="field">
+        <span class="field-label">Seniority Level</span>
+        <div class="choice-row" id="seniority" role="group" aria-label="Seniority Level"></div>
+      </div>
+
+      <div class="field">
+        <span class="field-label">Work Style</span>
+        <div class="choice-row" id="work_style" role="group" aria-label="Work Style">
+          <button type="button" class="choice-chip" data-value="remote" aria-pressed="false">Remote</button>
+          <button type="button" class="choice-chip" data-value="hybrid" aria-pressed="false">Hybrid</button>
+          <button type="button" class="choice-chip" data-value="onsite" aria-pressed="false">On-site</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="preferred_locations">Preferred Location(s)</label>
+        <input id="preferred_locations" name="preferred_locations" type="text" placeholder="e.g. New York, Remote, Austin">
+        <p class="helper">Separate multiple locations with commas.</p>
+      </div>
+
+      <div class="field">
+        <span class="field-label">PropTech / Real Estate Interests</span>
+        <div class="chip-select" id="interests" role="group" aria-label="PropTech / Real Estate Interests"></div>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <h2>Private contact &amp; consent</h2>
+      <div class="field">
+        <label for="email">Email <span class="req">*</span></label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <p class="helper">Kept private by FIRE. Never shown publicly on the directory.</p>
+        <p class="field-error" id="email-error" hidden></p>
+      </div>
+      <div class="field">
+        <label class="check-row">
+          <input type="checkbox" id="public_consent" name="public_consent" required>
+          <span>List my public profile (name, LinkedIn, role, and preferences — never my email or resume) in the FIRE PropTech Talent directory after review.</span>
+        </label>
+        <p class="field-error" id="public_consent-error" hidden></p>
+      </div>
+    </section>
+
+    <div class="hp-field" aria-hidden="true">
+      <label for="website_url">Website</label>
+      <input id="website_url" name="website_url" type="text" tabindex="-1" autocomplete="off">
+    </div>
+
+    <div class="form-actions">
+      <button type="submit" class="btn-solid">Submit profile</button>
+    </div>
+  </form>
+
+  <section class="confirm-view" id="confirm-view" aria-live="polite">
+    <div class="confirm-card">
+      <h1>Profile submitted</h1>
+      <p>Thanks — FIRE will review your profile before it appears in the directory. Your email and resume stay private.</p>
+      <p class="preview-label">Preview of your public card</p>
+      <div id="profile-preview"></div>
+      <div class="confirm-actions">
+        <a class="btn-solid" href="../find-candidates/">Browse candidates</a>
+        <a class="btn-outline-dark" href="../">Find a Job</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="../submit-config.js"></script>
+<script src="../submit.js"></script>
+<script src="upload.js"></script>
 </body>
 </html>
