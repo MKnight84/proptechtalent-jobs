@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T14:00:21Z",
+  "generated_at": "2026-12-30T05:02:16Z",
   "summary": {
     "total_sources": 203,
-    "with_jobs": 153,
-    "zero_jobs": 17,
+    "with_jobs": 151,
+    "zero_jobs": 19,
     "unconfigured": 17,
     "unsupported": 12,
     "errors": 4,
-    "total_jobs": 4742
+    "total_jobs": 4683
   },
   "companies": [
     {
@@ -97,7 +97,7 @@
       "status": "ok",
       "ats": "ashby",
       "feed_url": "https://api.ashbyhq.com/posting-api/job-board/appfolio",
-      "job_count": 38,
+      "job_count": 36,
       "error": null
     },
     {
@@ -112,10 +112,10 @@
     {
       "slug": "arbor-2-740da413-c101-4adc-a7a0-2dd7e72626c8",
       "name": "Arbor",
-      "status": "ok",
+      "status": "zero_jobs",
       "ats": "ashby",
       "feed_url": "https://api.ashbyhq.com/posting-api/job-board/Arbor",
-      "job_count": 1,
+      "job_count": 0,
       "error": null
     },
     {
@@ -178,7 +178,7 @@
       "status": "ok",
       "ats": "gem",
       "feed_url": "https://jobs.gem.com/bilt",
-      "job_count": 31,
+      "job_count": 32,
       "error": null
     },
     {
@@ -187,7 +187,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/blend/jobs",
-      "job_count": 7,
+      "job_count": 8,
       "error": null
     },
     {
@@ -205,7 +205,7 @@
       "status": "ok",
       "ats": "smartrecruiters",
       "feed_url": "https://jobs.smartrecruiters.com/NemetschekSE2",
-      "job_count": 16,
+      "job_count": 17,
       "error": null
     },
     {
@@ -250,7 +250,7 @@
       "status": "ok",
       "ats": "workday",
       "feed_url": "https://buildertrend.wd108.myworkdayjobs.com/External_Careers",
-      "job_count": 9,
+      "job_count": 8,
       "error": null
     },
     {
@@ -277,7 +277,7 @@
       "status": "ok",
       "ats": "comeet",
       "feed_url": "https://www.comeet.com/jobs/buildots/36.004",
-      "job_count": 20,
+      "job_count": 19,
       "error": null
     },
     {
@@ -295,7 +295,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/getbuilt/jobs",
-      "job_count": 19,
+      "job_count": 20,
       "error": null
     },
     {
@@ -304,7 +304,7 @@
       "status": "ok",
       "ats": "ashby",
       "feed_url": "https://api.ashbyhq.com/posting-api/job-board/butterflymx",
-      "job_count": 5,
+      "job_count": 7,
       "error": null
     },
     {
@@ -331,7 +331,7 @@
       "status": "ok",
       "ats": "paylocity",
       "feed_url": "https://recruiting.paylocity.com/recruiting/jobs/All/8fd19852-1c86-4dc6-b447-a9d04e59f12e/Circuit-Transit",
-      "job_count": 8,
+      "job_count": 1,
       "error": null
     },
     {
@@ -349,7 +349,7 @@
       "status": "ok",
       "ats": "workday",
       "feed_url": "https://ironmountain.wd5.myworkdayjobs.com/iron-mountain-jobs",
-      "job_count": 321,
+      "job_count": 286,
       "error": null
     },
     {
@@ -358,7 +358,7 @@
       "status": "ok",
       "ats": "lever",
       "feed_url": "https://api.lever.co/v0/postings/cfsenergy",
-      "job_count": 138,
+      "job_count": 134,
       "error": null
     },
     {
@@ -367,7 +367,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/urbancompass/jobs",
-      "job_count": 64,
+      "job_count": 75,
       "error": null
     },
     {
@@ -403,7 +403,7 @@
       "status": "ok",
       "ats": "ashby",
       "feed_url": "https://api.ashbyhq.com/posting-api/job-board/ServiceTitan",
-      "job_count": 81,
+      "job_count": 76,
       "error": null
     },
     {
@@ -412,7 +412,7 @@
       "status": "ok",
       "ats": "eightfold",
       "feed_url": "https://costar.eightfold.ai/careers?domain=costar.com",
-      "job_count": 418,
+      "job_count": 425,
       "error": null
     },
     {
@@ -466,7 +466,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/dealpath/jobs",
-      "job_count": 7,
+      "job_count": 6,
       "error": null
     },
     {
@@ -502,7 +502,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/doma/jobs",
-      "job_count": 4,
+      "job_count": 3,
       "error": null
     },
     {
@@ -511,7 +511,7 @@
       "status": "ok",
       "ats": "ashby",
       "feed_url": "https://api.ashbyhq.com/posting-api/job-board/doorloop",
-      "job_count": 14,
+      "job_count": 17,
       "error": null
     },
     {
@@ -520,7 +520,7 @@
       "status": "ok",
       "ats": "breezy",
       "feed_url": "https://doorstead.breezy.hr/",
-      "job_count": 78,
+      "job_count": 79,
       "error": null
     },
     {
@@ -565,7 +565,7 @@
       "status": "ok",
       "ats": "ashby",
       "feed_url": "https://api.ashbyhq.com/posting-api/job-board/EliseAI",
-      "job_count": 121,
+      "job_count": 119,
       "error": null
     },
     {
@@ -592,7 +592,7 @@
       "status": "ok",
       "ats": "lever",
       "feed_url": "https://api.lever.co/v0/postings/entrata",
-      "job_count": 34,
+      "job_count": 33,
       "error": null
     },
     {
@@ -601,7 +601,7 @@
       "status": "ok",
       "ats": "ashby",
       "feed_url": "https://api.ashbyhq.com/posting-api/job-board/Envoy",
-      "job_count": 24,
+      "job_count": 25,
       "error": null
     },
     {
@@ -610,7 +610,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/equipmentsharecom/jobs",
-      "job_count": 1034,
+      "job_count": 1017,
       "error": null
     },
     {
@@ -655,7 +655,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/figure/jobs",
-      "job_count": 25,
+      "job_count": 27,
       "error": null
     },
     {
@@ -664,7 +664,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/flash/jobs",
-      "job_count": 7,
+      "job_count": 9,
       "error": null
     },
     {
@@ -673,16 +673,16 @@
       "status": "ok",
       "ats": "greenhouse",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/flex/jobs",
-      "job_count": 47,
+      "job_count": 45,
       "error": null
     },
     {
       "slug": "fundrise",
       "name": "Fundrise",
-      "status": "ok",
+      "status": "zero_jobs",
       "ats": "lever",
       "feed_url": "https://api.lever.co/v0/postings/fundrise",
-      "job_count": 1,
+      "job_count": 0,
       "error": null
     },
     {
@@ -745,7 +745,7 @@
       "status": "ok",
       "ats": "lever",
       "feed_url": "https://api.lever.co/v0/postings/handoff",
-      "job_count": 13,
+      "job_count": 17,
       "error": null
     },
     {
@@ -781,7 +781,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/hippo70/jobs",
-      "job_count": 24,
+      "job_count": 26,
       "error": null
     },
     {
@@ -835,7 +835,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/iconcareers/jobs",
-      "job_count": 58,
+      "job_count": 57,
       "error": null
     },
     {
@@ -862,7 +862,7 @@
       "status": "ok",
       "ats": "ashby",
       "feed_url": "https://api.ashbyhq.com/posting-api/job-board/jobber",
-      "job_count": 44,
+      "job_count": 45,
       "error": null
     },
     {
@@ -889,7 +889,7 @@
       "status": "ok",
       "ats": "ashby",
       "feed_url": "https://api.ashbyhq.com/posting-api/job-board/junipersquare",
-      "job_count": 41,
+      "job_count": 43,
       "error": null
     },
     {
@@ -898,7 +898,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/kasa/jobs",
-      "job_count": 24,
+      "job_count": 22,
       "error": null
     },
     {
@@ -961,7 +961,7 @@
       "status": "ok",
       "ats": "lever",
       "feed_url": "https://api.lever.co/v0/postings/lessen",
-      "job_count": 90,
+      "job_count": 88,
       "error": null
     },
     {
@@ -979,7 +979,7 @@
       "status": "ok",
       "ats": "eightfold",
       "feed_url": "https://costar.eightfold.ai/careers?domain=costar.com",
-      "job_count": 84,
+      "job_count": 83,
       "error": null
     },
     {
@@ -997,7 +997,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/metropolis/jobs",
-      "job_count": 94,
+      "job_count": 93,
       "error": null
     },
     {
@@ -1051,7 +1051,7 @@
       "status": "ok",
       "ats": "workday",
       "feed_url": "https://mrisoftware.wd501.myworkdayjobs.com/External_CareerSite",
-      "job_count": 83,
+      "job_count": 85,
       "error": null
     },
     {
@@ -1132,7 +1132,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/openspace/jobs",
-      "job_count": 11,
+      "job_count": 13,
       "error": null
     },
     {
@@ -1168,7 +1168,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/pacaso/jobs",
-      "job_count": 5,
+      "job_count": 6,
       "error": null
     },
     {
@@ -1186,7 +1186,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/padsplitinc/jobs",
-      "job_count": 4,
+      "job_count": 5,
       "error": null
     },
     {
@@ -1222,7 +1222,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/pathrobotics/jobs",
-      "job_count": 79,
+      "job_count": 88,
       "error": null
     },
     {
@@ -1231,7 +1231,7 @@
       "status": "ok",
       "ats": "ashby",
       "feed_url": "https://api.ashbyhq.com/posting-api/job-board/permitflow",
-      "job_count": 26,
+      "job_count": 18,
       "error": null
     },
     {
@@ -1258,7 +1258,7 @@
       "status": "ok",
       "ats": "lever",
       "feed_url": "https://api.lever.co/v0/postings/placemakr",
-      "job_count": 15,
+      "job_count": 12,
       "error": null
     },
     {
@@ -1267,7 +1267,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/placerlabs/jobs",
-      "job_count": 18,
+      "job_count": 16,
       "error": null
     },
     {
@@ -1303,7 +1303,7 @@
       "status": "ok",
       "ats": "sitemap",
       "feed_url": "https://careers.procore.com",
-      "job_count": 105,
+      "job_count": 95,
       "error": null
     },
     {
@@ -1330,7 +1330,7 @@
       "status": "ok",
       "ats": "lever",
       "feed_url": "https://api.lever.co/v0/postings/proof",
-      "job_count": 3,
+      "job_count": 4,
       "error": null
     },
     {
@@ -1456,7 +1456,7 @@
       "status": "ok",
       "ats": "workable",
       "feed_url": "https://apply.workable.com/vestahome/",
-      "job_count": 29,
+      "job_count": 31,
       "error": null
     },
     {
@@ -1546,7 +1546,7 @@
       "status": "ok",
       "ats": "ashby",
       "feed_url": "https://api.ashbyhq.com/posting-api/job-board/span",
-      "job_count": 36,
+      "job_count": 37,
       "error": null
     },
     {
@@ -1609,7 +1609,7 @@
       "status": "ok",
       "ats": "bamboohr",
       "feed_url": "https://toolbx.bamboohr.com/careers",
-      "job_count": 10,
+      "job_count": 9,
       "error": null
     },
     {
@@ -1636,7 +1636,7 @@
       "status": "ok",
       "ats": "ashby",
       "feed_url": "https://api.ashbyhq.com/posting-api/job-board/Trunk%20Tools",
-      "job_count": 10,
+      "job_count": 9,
       "error": null
     },
     {
@@ -1654,7 +1654,7 @@
       "status": "ok",
       "ats": "ashby",
       "feed_url": "https://api.ashbyhq.com/posting-api/job-board/UpCodes",
-      "job_count": 4,
+      "job_count": 3,
       "error": null
     },
     {
@@ -1663,7 +1663,7 @@
       "status": "ok",
       "ats": "workday",
       "feed_url": "https://itron.wd5.myworkdayjobs.com/Itron",
-      "job_count": 62,
+      "job_count": 59,
       "error": null
     },
     {
@@ -1681,7 +1681,7 @@
       "status": "ok",
       "ats": "ashby",
       "feed_url": "https://api.ashbyhq.com/posting-api/job-board/Valon",
-      "job_count": 28,
+      "job_count": 27,
       "error": null
     },
     {
@@ -1753,7 +1753,7 @@
       "status": "ok",
       "ats": "greenhouse",
       "feed_url": "https://boards-api.greenhouse.io/v1/boards/vts/jobs",
-      "job_count": 8,
+      "job_count": 7,
       "error": null
     },
     {
@@ -1816,7 +1816,7 @@
       "status": "ok",
       "ats": "workday",
       "feed_url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External",
-      "job_count": 216,
+      "job_count": 215,
       "error": null
     },
     {

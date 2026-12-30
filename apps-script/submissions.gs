@@ -58,6 +58,15 @@ var JOB_HEADERS = [
   "notes",
 ];
 
+var ALERT_HEADERS = [
+  "id",
+  "submitted_at",
+  "status",
+  "email",
+  "query",
+  "filters",
+];
+
 var MAX_RESUME_BYTES = 5 * 1024 * 1024;
 
 function doGet() {
@@ -76,6 +85,7 @@ function doPost(e) {
     var type = String(data.type || "").trim();
     if (type === "candidate") return handleCandidate_(data);
     if (type === "job") return handleJob_(data);
+    if (type === "alert") return handleAlert_(data);
     return json_({ ok: false, error: "Unknown submission type." });
   } catch (err) {
     return json_({ ok: false, error: "Could not read submission." });
@@ -141,6 +151,26 @@ function handleCandidate_(data) {
       "Status: pending",
       "Sheet row id: " + id,
     ].join("\n")
+  );
+  return json_({ ok: true, id: id });
+}
+
+function handleAlert_(data) {
+  var email = String(data.email || "").trim();
+  if (!isEmail_(email)) return json_({ ok: false, error: "A valid email is required." });
+  var id = newId_("alert");
+  var submittedAt = new Date().toISOString();
+  appendRow_("Alerts", ALERT_HEADERS, [
+    id,
+    submittedAt,
+    "pending",
+    email,
+    String(data.query || "").trim(),
+    String(data.filters || "").trim(),
+  ]);
+  notify_(
+    "New job alert signup",
+    ["A job alert signup is waiting.", "Email: " + email, "Sheet row id: " + id].join("\n")
   );
   return json_({ ok: true, id: id });
 }
