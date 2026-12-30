@@ -52,6 +52,12 @@ class BoardStateTest(unittest.TestCase):
         self.assertIn("shouldUnfoldCompany", APP)
         self.assertIn("filters.companies.size === 1", APP)
 
+    def test_drawer_loads_job_detail_files(self):
+        self.assertIn("Loading job details", APP)
+        self.assertIn("data/jobs/", APP)
+        self.assertIn("sanitizeHtml", APP)
+        self.assertIn("Full job description is hosted on", APP)
+
 
 if __name__ == "__main__":
     unittest.main()

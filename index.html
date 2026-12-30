@@ -3,7 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>proptechtalent job board</title>
+<title>Find a Job · FIRE job board</title>
+<meta name="description" content="Search real estate technology jobs from company career sites. Read the full posting, pay, and company details on FIRE.">
+<link rel="canonical" href="./">
+<meta property="og:title" content="Find a Job · FIRE job board">
+<meta property="og:description" content="Search real estate technology jobs from company career sites. Read the full posting, pay, and company details on FIRE.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/logo.png">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="assets/favicon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
 <link rel="stylesheet" href="style.css">
@@ -16,9 +23,10 @@
     </a>
     <nav class="ptt-tabs" id="ptt-tabs" aria-label="Primary">
       <a class="active" href="./">Find a Job</a>
-      <a href="find-candidates/">Find a Candidate</a>
+      <a href="companies/">Companies</a>
     </nav>
     <div class="ptt-actions">
+      <a class="btn-outline" href="alerts/" id="alert-from-search">Job alerts</a>
       <a class="btn-outline" href="upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="post-job/">Post a Job</a>
     </div>
@@ -27,22 +35,23 @@
     </button>
   </div>
   <nav class="ptt-mobile-tabs" id="ptt-mobile-tabs" aria-label="Primary mobile">
-    <a class="active" href="./">Find a Job</a>
-    <a href="find-candidates/">Find a Candidate</a>
-  </nav>
+      <a class="active" href="./">Find a Job</a>
+      <a href="companies/">Companies</a>
+    </nav>
 </header>
 
 <section class="view" id="jobs-board">
   <section class="hero">
     <div class="hero-inner">
       <h1>Careers to Innovate in Real Estate</h1>
+      <p class="hero-sub">Open roles from company career sites, with the full posting on this board.</p>
       <p class="hero-stats" id="hero-stats" aria-live="polite">
         <span class="hero-stat"><strong id="hero-job-count">–</strong> <span class="hero-stat-label">jobs</span></span>
         <span class="hero-stat-sep" aria-hidden="true">·</span>
         <span class="hero-stat"><strong id="hero-company-count">–</strong> <span class="hero-stat-label">companies</span></span>
       </p>
       <form class="hero-search" id="hero-search" role="search">
-        <input id="q" type="search" placeholder="Job title, company or keyword" autocomplete="off" aria-label="Keyword">
+        <input id="q" type="search" placeholder="Job title, company, skill or keyword" autocomplete="off" aria-label="Keyword">
         <input id="location-q" type="search" placeholder="City, state or remote" autocomplete="off" aria-label="Location">
         <button type="submit" class="hero-search-btn">Search</button>
       </form>
@@ -93,6 +102,14 @@
 </div>
 
 <div class="filters-backdrop" id="filters-backdrop" hidden></div>
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <a href="https://innovatere.org/">Foundation for Innovation in Real Estate</a>
+    <a href="privacy/">Privacy</a>
+    <a href="alerts/" id="alert-from-search-footer">Job alerts</a>
+    <span>© FIRE</span>
+  </div>
+</footer>
 <script src="clean.js"></script>
 <script src="app.js"></script>
 </body>
