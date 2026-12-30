@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AltoVita jobs</title>
+<meta name="description" content="AltoVita is a Corporate Accommodation Platform designed to help global mobility and travel managers source and book vetted extended accommodations">
+<link rel="canonical" href="companies/altovita/">
+<meta property="og:title" content="AltoVita jobs">
+<meta property="og:description" content="AltoVita is a Corporate Accommodation Platform designed to help global mobility and travel managers source and book vetted extended accommodations">
+<meta property="og:type" content="website">
+<meta property="og:url" content="companies/altovita/">
+<meta property="og:image" content="../../assets/logo.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AltoVita jobs">
+<meta name="twitter:description" content="AltoVita is a Corporate Accommodation Platform designed to help global mobility and travel managers source and book vetted extended accommodations">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="../../style.css">
+
+</head>
+<body>
+<header class="ptt-bar">
+  <div class="ptt-inner">
+    <a class="ptt-brand" href="../../" aria-label="Foundation for Innovation in Real Estate home">
+      <img src="../../assets/logo.png" alt="Foundation for Innovation in Real Estate" width="103" height="36">
+    </a>
+    <nav class="ptt-tabs" aria-label="Primary">
+      <a href="../../">Find a Job</a>
+      <a href="../../companies/">Companies</a>
+    </nav>
+    <div class="ptt-actions">
+      <a class="btn-outline" href="../../alerts/">Job alerts</a>
+      <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
+      <a class="btn-solid" href="../../post-job/">Post a Job</a>
+    </div>
+  </div>
+</header>
+
+<main class="page-wrap">
+  <p class="crumb"><a href="../../companies/">Companies</a></p>
+  <article class="job-page">
+    <div class="drawer-top">
+      <img class="job-logo" src="../../assets/logos/altovita.png" alt="">
+      <div class="drawer-heading">
+        <h1 class="drawer-title">AltoVita</h1>
+        <p class="drawer-company"><a href="https://altovita.com" target="_blank" rel="noopener noreferrer">https://altovita.com</a></p>
+      </div>
+    </div>
+    <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>London, United Kingdom · Dubai, United Arab Emirates · Houston, Texas, United States · New York, NY, USA · Seattle, Washington, United States · Singapore · Washington, Washington, United States</dd></div></dl>
+    <section class="drawer-block"><h2>About</h2><p>AltoVita is a Corporate Accommodation Platform designed to help global mobility and travel managers source and book vetted extended accommodations</p></section>
+    
+    <section class="drawer-block">
+      <h2>Open jobs</h2>
+      <p><label>Search jobs at AltoVita <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
+      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/altovita__manatal-4607223/">AI Product &amp; Automation Engineer [Remote]</a> · London, United Kingdom</li><li><a href="../../jobs/altovita__manatal-4589170/">InfoSec Analyst [Remote]</a> · London, United Kingdom</li><li><a href="../../jobs/altovita__manatal-4559073/">Reservations Manager, Dubai</a> · Dubai, United Arab Emirates</li><li><a href="../../jobs/altovita__manatal-4499300/">Sales Development Representative, US</a> · Houston, Texas, United States</li><li><a href="../../jobs/altovita__manatal-4499299/">Sales/Deal Enablement Manager</a> · London, United Kingdom</li><li><a href="../../jobs/altovita__manatal-4499295/">Director of Sales, US [East Coast]</a> · New York, NY, USA</li><li><a href="../../jobs/altovita__manatal-4499294/">Director of Sales, US [Central/Mid West or South East]</a> · Houston, Texas, United States</li><li><a href="../../jobs/altovita__manatal-4499280/">Director of Sales, US [West Coast]</a> · Seattle, Washington, United States</li><li><a href="../../jobs/altovita__manatal-4499272/">Director of Sales, UK</a> · London, United Kingdom</li><li><a href="../../jobs/altovita__manatal-4499269/">Director of Sales, Middle East</a> · Dubai, United Arab Emirates</li><li><a href="../../jobs/altovita__manatal-4441405/">Hospitality Growth Manager, APAC</a> · Singapore</li><li><a href="../../jobs/altovita__manatal-4425980/">Customer Success Manager, EMEA [Remote]</a> · London, United Kingdom</li><li><a href="../../jobs/altovita__manatal-4303846/">Financial Reporting &amp; Control Manager</a> · London, United Kingdom</li><li><a href="../../jobs/altovita__manatal-3902088/">Supply Chain Coordinator, US</a> · Washington, Washington, United States</li></ul>
+    </section>
+  </article>
+</main>
+<script>
+const q = document.getElementById("company-job-q");
+if (q) q.addEventListener("input", () => {
+  const needle = q.value.trim().toLowerCase();
+  document.querySelectorAll("#company-jobs li").forEach((li) => {
+    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  });
+});
+</script>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <a href="https://innovatere.org/">Foundation for Innovation in Real Estate</a>
+    <a href="../../privacy/">Privacy</a>
+    <a href="../../alerts/">Job alerts</a>
+    <span>© FIRE</span>
+  </div>
+</footer>
+</body>
+</html>

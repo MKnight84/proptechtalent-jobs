@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SmartRent jobs</title>
+<meta name="description" content="SmartRent is a robust, end-to-end smart home automation company that develops enterprise software, builds industry specific hardware, provides 24/7 support, and">
+<link rel="canonical" href="companies/smartrent/">
+<meta property="og:title" content="SmartRent jobs">
+<meta property="og:description" content="SmartRent is a robust, end-to-end smart home automation company that develops enterprise software, builds industry specific hardware, provides 24/7 support, and">
+<meta property="og:type" content="website">
+<meta property="og:url" content="companies/smartrent/">
+<meta property="og:image" content="../../assets/logo.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="SmartRent jobs">
+<meta name="twitter:description" content="SmartRent is a robust, end-to-end smart home automation company that develops enterprise software, builds industry specific hardware, provides 24/7 support, and">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="../../style.css">
+
+</head>
+<body>
+<header class="ptt-bar">
+  <div class="ptt-inner">
+    <a class="ptt-brand" href="../../" aria-label="Foundation for Innovation in Real Estate home">
+      <img src="../../assets/logo.png" alt="Foundation for Innovation in Real Estate" width="103" height="36">
+    </a>
+    <nav class="ptt-tabs" aria-label="Primary">
+      <a href="../../">Find a Job</a>
+      <a href="../../companies/">Companies</a>
+    </nav>
+    <div class="ptt-actions">
+      <a class="btn-outline" href="../../alerts/">Job alerts</a>
+      <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
+      <a class="btn-solid" href="../../post-job/">Post a Job</a>
+    </div>
+  </div>
+</header>
+
+<main class="page-wrap">
+  <p class="crumb"><a href="../../companies/">Companies</a></p>
+  <article class="job-page">
+    <div class="drawer-top">
+      <img class="job-logo" src="../../assets/logos/smartrent.png" alt="">
+      <div class="drawer-heading">
+        <h1 class="drawer-title">SmartRent</h1>
+        <p class="drawer-company"><a href="https://smartrent.com" target="_blank" rel="noopener noreferrer">https://smartrent.com</a></p>
+      </div>
+    </div>
+    <dl class="drawer-facts"><div class="drawer-fact"><dt>Headquarters</dt><dd>Phoenix, AZ, US</dd></div><div class="drawer-fact"><dt>Locations</dt><dd>Phoenix, Arizona · United States</dd></div></dl>
+    <section class="drawer-block"><h2>About</h2><p>SmartRent is a robust, end-to-end smart home automation company that develops enterprise software, builds industry specific hardware, provides 24/7 support, and performs white glove installation for the multifamily industry.</p></section>
+    <section class="drawer-block"><h2>Social profiles</h2><ul class="plain-list"><li><a href="https://www.facebook.com/smartrentdotcom/" target="_blank" rel="noopener noreferrer">https://www.facebook.com/smartrentdotcom/</a></li><li><a href="https://twitter.com/SmartRentdotcom" target="_blank" rel="noopener noreferrer">https://twitter.com/SmartRentdotcom</a></li><li><a href="https://www.youtube.com/channel/UCTuPaf8565CmMP12vfmjjFg" target="_blank" rel="noopener noreferrer">https://www.youtube.com/channel/UCTuPaf8565CmMP12vfmjjFg</a></li><li><a href="https://www.linkedin.com/company/smartrent.com/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/company/smartrent.com/</a></li></ul></section>
+    <section class="drawer-block">
+      <h2>Open jobs</h2>
+      <p><label>Search jobs at SmartRent <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
+      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/smartrent__gh-6262712004/">Client Project Manager II</a> · Phoenix, Arizona</li><li><a href="../../jobs/smartrent__gh-6178917004/">Access Control Manager</a> · United States</li><li><a href="../../jobs/smartrent__gh-6251130004/">Lead Data Scientist</a> · Phoenix, Arizona</li><li><a href="../../jobs/smartrent__gh-6250702004/">Data Engineer</a> · Phoenix, Arizona</li><li><a href="../../jobs/smartrent__gh-6192943004/">Senior Software Engineer</a> · Phoenix, Arizona</li></ul>
+    </section>
+  </article>
+</main>
+<script>
+const q = document.getElementById("company-job-q");
+if (q) q.addEventListener("input", () => {
+  const needle = q.value.trim().toLowerCase();
+  document.querySelectorAll("#company-jobs li").forEach((li) => {
+    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  });
+});
+</script>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <a href="https://innovatere.org/">Foundation for Innovation in Real Estate</a>
+    <a href="../../privacy/">Privacy</a>
+    <a href="../../alerts/">Job alerts</a>
+    <span>© FIRE</span>
+  </div>
+</footer>
+</body>
+</html>

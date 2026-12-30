@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job alerts · FIRE job board</title>
+<meta name="description" content="Get an email when new FIRE job board listings match your search.">
+<link rel="canonical" href="../alerts/">
+<meta property="og:title" content="Job alerts · FIRE job board">
+<meta property="og:description" content="Get an email when new FIRE job board listings match your search.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../forms.css">
+</head>
+<body class="form-page">
+<header class="ptt-bar">
+  <div class="ptt-inner">
+    <a class="ptt-brand" href="../" aria-label="Foundation for Innovation in Real Estate home">
+      <img src="../assets/logo.png" alt="Foundation for Innovation in Real Estate" width="103" height="36">
+    </a>
+    <nav class="ptt-tabs" aria-label="Primary">
+      <a href="../">Find a Job</a>
+      <a href="../companies/">Companies</a>
+    </nav>
+    <div class="ptt-actions">
+      <a class="btn-outline is-current" href="./">Job alerts</a>
+      <a class="btn-outline" href="../upload-profile/">Upload Your Profile</a>
+      <a class="btn-solid" href="../post-job/">Post a Job</a>
+    </div>
+  </div>
+</header>
+<main class="form-wrap">
+  <div class="form-intro">
+    <h1>Job alerts</h1>
+    <p>Save the search you are using now. FIRE stores the signup privately. Alert emails stay off until go-live is approved.</p>
+  </div>
+  <form class="form-card" id="alert-form" novalidate>
+    <div class="form-banner" hidden></div>
+    <div class="field">
+      <label for="alert-email">Email <span class="req">*</span></label>
+      <input id="alert-email" name="email" type="email" autocomplete="email" required>
+      <p class="field-error" id="alert-email-error" hidden></p>
+    </div>
+    <div class="field">
+      <label for="alert-query">Search to watch</label>
+      <input id="alert-query" name="query" type="text" placeholder="Keyword, company, or skill">
+      <p class="helper" id="alert-summary">Uses the current job-board search when you open this page from Find a Job.</p>
+    </div>
+    <input type="hidden" id="alert-filters" name="filters" value="">
+    <div class="field" hidden>
+      <label for="website_url">Website</label>
+      <input id="website_url" name="website_url" type="text" tabindex="-1" autocomplete="off">
+    </div>
+    <p class="helper">Read the <a href="../privacy/">privacy page</a> for storage and deletion.</p>
+    <button type="submit" class="btn-solid">Save job alert</button>
+  </form>
+  <section class="confirm-view" id="alert-confirm" hidden>
+    <div class="confirm-card">
+      <h1>Alert saved</h1>
+      <p>FIRE stored this signup privately. No email is sent until the owner turns alerts on.</p>
+      <p><a class="btn-solid" href="../">Back to jobs</a></p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <a href="https://innovatere.org/">Foundation for Innovation in Real Estate</a>
+    <a href="../privacy/">Privacy</a>
+    <span>© FIRE</span>
+  </div>
+</footer>
+<script src="../submit-config.js"></script>
+<script src="../submit.js"></script>
+<script src="alerts.js"></script>
+</body>
+</html>

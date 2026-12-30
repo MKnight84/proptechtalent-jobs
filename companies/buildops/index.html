@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BuildOps jobs</title>
+<meta name="description" content="The only commercial management software built specifically for commercial trade businesses. Improve efficiency and increase profitability with BuildOps.">
+<link rel="canonical" href="companies/buildops/">
+<meta property="og:title" content="BuildOps jobs">
+<meta property="og:description" content="The only commercial management software built specifically for commercial trade businesses. Improve efficiency and increase profitability with BuildOps.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="companies/buildops/">
+<meta property="og:image" content="../../assets/logo.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="BuildOps jobs">
+<meta name="twitter:description" content="The only commercial management software built specifically for commercial trade businesses. Improve efficiency and increase profitability with BuildOps.">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="../../style.css">
+
+</head>
+<body>
+<header class="ptt-bar">
+  <div class="ptt-inner">
+    <a class="ptt-brand" href="../../" aria-label="Foundation for Innovation in Real Estate home">
+      <img src="../../assets/logo.png" alt="Foundation for Innovation in Real Estate" width="103" height="36">
+    </a>
+    <nav class="ptt-tabs" aria-label="Primary">
+      <a href="../../">Find a Job</a>
+      <a href="../../companies/">Companies</a>
+    </nav>
+    <div class="ptt-actions">
+      <a class="btn-outline" href="../../alerts/">Job alerts</a>
+      <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
+      <a class="btn-solid" href="../../post-job/">Post a Job</a>
+    </div>
+  </div>
+</header>
+
+<main class="page-wrap">
+  <p class="crumb"><a href="../../companies/">Companies</a></p>
+  <article class="job-page">
+    <div class="drawer-top">
+      <img class="job-logo" src="../../assets/logos/buildops.webp" alt="">
+      <div class="drawer-heading">
+        <h1 class="drawer-title">BuildOps</h1>
+        <p class="drawer-company"><a href="https://buildops.com" target="_blank" rel="noopener noreferrer">https://buildops.com</a></p>
+      </div>
+    </div>
+    <dl class="drawer-facts"><div class="drawer-fact"><dt>Headquarters</dt><dd>Santa Monica, CA, US</dd></div><div class="drawer-fact"><dt>Locations</dt><dd>Toronto · US - Remote · San Francisco · Los Angeles · Raleigh</dd></div></dl>
+    <section class="drawer-block"><h2>About</h2><p>The only commercial management software built specifically for commercial trade businesses. Improve efficiency and increase profitability with BuildOps.</p></section>
+    <section class="drawer-block"><h2>Social profiles</h2><ul class="plain-list"><li><a href="https://www.linkedin.com/company/buildops" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/company/buildops</a></li><li><a href="https://www.facebook.com/GoBuildOps" target="_blank" rel="noopener noreferrer">https://www.facebook.com/GoBuildOps</a></li><li><a href="https://www.instagram.com/gobuildops" target="_blank" rel="noopener noreferrer">https://www.instagram.com/gobuildops</a></li><li><a href="https://x.com/gobuildops" target="_blank" rel="noopener noreferrer">https://x.com/gobuildops</a></li></ul></section>
+    <section class="drawer-block">
+      <h2>Open jobs</h2>
+      <p><label>Search jobs at BuildOps <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
+      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/buildops__ashby-d08546a7-7538-47f4-8ec5-658a1e33669e/">Staff Product Manager, Accounting</a> · Toronto</li><li><a href="../../jobs/buildops__ashby-7e60d112-8720-4f0b-99cc-941ea1dcef2d/">Account Executive, Commercial</a> · US - Remote</li><li><a href="../../jobs/buildops__ashby-525c59f6-0160-43a5-84c7-7cf5eb26525b/">Field Marketing Manager, Contract</a> · US - Remote</li><li><a href="../../jobs/buildops__ashby-e495db95-5931-4b18-b211-3ded07fcc43d/">Staff Product Designer</a> · Toronto</li><li><a href="../../jobs/buildops__ashby-adf5ecfd-dccf-4309-8a0f-c8f4702a7343/">Senior Data Engineer</a> · Toronto</li><li><a href="../../jobs/buildops__ashby-70c55c0c-1355-4c92-ab78-d80d93d0c86a/">Director of Engineering, Data</a> · Toronto</li><li><a href="../../jobs/buildops__ashby-ea2dde64-e5f3-4ebb-b6d3-ab5e84202a63/">Senior Software Engineer</a> · San Francisco</li><li><a href="../../jobs/buildops__ashby-611f14e4-31e0-4fba-bb07-f9a682425f4b/">Senior Software Engineer</a> · Toronto</li><li><a href="../../jobs/buildops__ashby-15ebd6d1-1ec9-4ca3-b295-819796042c70/">Senior Software Engineer</a> · Los Angeles</li><li><a href="../../jobs/buildops__ashby-8f0e8e74-fc1f-47d3-9d64-c97831b0919c/">Customer Success Manager, Commercial Scaled</a> · Raleigh · Toronto</li><li><a href="../../jobs/buildops__ashby-d075e37d-f918-4fc7-b390-405c12c0c55f/">Sales Development Representative, Commercial</a> · Raleigh · Los Angeles · Toronto</li><li><a href="../../jobs/buildops__ashby-c0230e3b-d9fb-4dd2-a76c-5bb249e38f9f/">Staff Software Engineer</a> · Toronto</li><li><a href="../../jobs/buildops__ashby-0c9086a9-973a-438c-b8ce-ae33238ed273/">Staff Software Engineer</a> · San Francisco</li></ul>
+    </section>
+  </article>
+</main>
+<script>
+const q = document.getElementById("company-job-q");
+if (q) q.addEventListener("input", () => {
+  const needle = q.value.trim().toLowerCase();
+  document.querySelectorAll("#company-jobs li").forEach((li) => {
+    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  });
+});
+</script>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <a href="https://innovatere.org/">Foundation for Innovation in Real Estate</a>
+    <a href="../../privacy/">Privacy</a>
+    <a href="../../alerts/">Job alerts</a>
+    <span>© FIRE</span>
+  </div>
+</footer>
+</body>
+</html>

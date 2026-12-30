@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snaptrude jobs</title>
+<meta name="description" content="Snaptrude is the most advanced AI agent for AEC building design. Describe your project in a prompt and go from site analysis to unlimited massing options, LOD 4">
+<link rel="canonical" href="companies/snaptrude-2/">
+<meta property="og:title" content="Snaptrude jobs">
+<meta property="og:description" content="Snaptrude is the most advanced AI agent for AEC building design. Describe your project in a prompt and go from site analysis to unlimited massing options, LOD 4">
+<meta property="og:type" content="website">
+<meta property="og:url" content="companies/snaptrude-2/">
+<meta property="og:image" content="../../assets/logo.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Snaptrude jobs">
+<meta name="twitter:description" content="Snaptrude is the most advanced AI agent for AEC building design. Describe your project in a prompt and go from site analysis to unlimited massing options, LOD 4">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="../../style.css">
+
+</head>
+<body>
+<header class="ptt-bar">
+  <div class="ptt-inner">
+    <a class="ptt-brand" href="../../" aria-label="Foundation for Innovation in Real Estate home">
+      <img src="../../assets/logo.png" alt="Foundation for Innovation in Real Estate" width="103" height="36">
+    </a>
+    <nav class="ptt-tabs" aria-label="Primary">
+      <a href="../../">Find a Job</a>
+      <a href="../../companies/">Companies</a>
+    </nav>
+    <div class="ptt-actions">
+      <a class="btn-outline" href="../../alerts/">Job alerts</a>
+      <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
+      <a class="btn-solid" href="../../post-job/">Post a Job</a>
+    </div>
+  </div>
+</header>
+
+<main class="page-wrap">
+  <p class="crumb"><a href="../../companies/">Companies</a></p>
+  <article class="job-page">
+    <div class="drawer-top">
+      <img class="job-logo" src="../../assets/logos/snaptrude-2.png" alt="">
+      <div class="drawer-heading">
+        <h1 class="drawer-title">Snaptrude</h1>
+        <p class="drawer-company"><a href="https://snaptrude.com" target="_blank" rel="noopener noreferrer">https://snaptrude.com</a></p>
+      </div>
+    </div>
+    
+    <section class="drawer-block"><h2>About</h2><p>Snaptrude is the most advanced AI agent for AEC building design. Describe your project in a prompt and go from site analysis to unlimited massing options, LOD 400 BIM and construction drawings, with interoperability with Revit, ArchiCAD, Rhino and SketchUp.</p></section>
+    <section class="drawer-block"><h2>Social profiles</h2><ul class="plain-list"><li><a href="https://www.linkedin.com/company/snaptrude" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/company/snaptrude</a></li><li><a href="https://x.com/snaptrude" target="_blank" rel="noopener noreferrer">https://x.com/snaptrude</a></li><li><a href="https://www.youtube.com/@snaptrude" target="_blank" rel="noopener noreferrer">https://www.youtube.com/@snaptrude</a></li></ul></section>
+    <section class="drawer-block">
+      <h2>Open jobs</h2>
+      <p>This company has no open jobs on the board right now.</p>
+      <ul class="plain-list" id="company-jobs"></ul>
+    </section>
+  </article>
+</main>
+<script>
+const q = document.getElementById("company-job-q");
+if (q) q.addEventListener("input", () => {
+  const needle = q.value.trim().toLowerCase();
+  document.querySelectorAll("#company-jobs li").forEach((li) => {
+    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  });
+});
+</script>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <a href="https://innovatere.org/">Foundation for Innovation in Real Estate</a>
+    <a href="../../privacy/">Privacy</a>
+    <a href="../../alerts/">Job alerts</a>
+    <span>© FIRE</span>
+  </div>
+</footer>
+</body>
+</html>

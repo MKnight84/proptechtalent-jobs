@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crexi jobs</title>
+<meta name="description" content="Jobs and company information for Crexi.">
+<link rel="canonical" href="companies/crexi/">
+<meta property="og:title" content="Crexi jobs">
+<meta property="og:description" content="Jobs and company information for Crexi.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="companies/crexi/">
+<meta property="og:image" content="../../assets/logo.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Crexi jobs">
+<meta name="twitter:description" content="Jobs and company information for Crexi.">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="../../style.css">
+
+</head>
+<body>
+<header class="ptt-bar">
+  <div class="ptt-inner">
+    <a class="ptt-brand" href="../../" aria-label="Foundation for Innovation in Real Estate home">
+      <img src="../../assets/logo.png" alt="Foundation for Innovation in Real Estate" width="103" height="36">
+    </a>
+    <nav class="ptt-tabs" aria-label="Primary">
+      <a href="../../">Find a Job</a>
+      <a href="../../companies/">Companies</a>
+    </nav>
+    <div class="ptt-actions">
+      <a class="btn-outline" href="../../alerts/">Job alerts</a>
+      <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
+      <a class="btn-solid" href="../../post-job/">Post a Job</a>
+    </div>
+  </div>
+</header>
+
+<main class="page-wrap">
+  <p class="crumb"><a href="../../companies/">Companies</a></p>
+  <article class="job-page">
+    <div class="drawer-top">
+      <img class="job-logo" src="../../assets/logos/crexi.webp" alt="">
+      <div class="drawer-heading">
+        <h1 class="drawer-title">Crexi</h1>
+        <p class="drawer-company"><a href="https://crexi.com" target="_blank" rel="noopener noreferrer">https://crexi.com</a></p>
+      </div>
+    </div>
+    <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>Los Angeles · United States · Miami, FL · Playa Vista, Ca</dd></div></dl>
+    
+    
+    <section class="drawer-block">
+      <h2>Open jobs</h2>
+      <p><label>Search jobs at Crexi <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
+      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/crexi__gh-4751623005/">GTM Automation Engineer</a> · Los Angeles</li><li><a href="../../jobs/crexi__gh-4746688005/">Head of Product Design</a> · United States</li><li><a href="../../jobs/crexi__gh-4728120005/">Senior Product Manager</a> · United States</li><li><a href="../../jobs/crexi__gh-4724138005/">Senior Data Engineer</a> · Los Angeles</li><li><a href="../../jobs/crexi__gh-4723659005/">Senior Security Engineer</a> · United States</li><li><a href="../../jobs/crexi__gh-4723629005/">Manager, Software Engineering</a> · Los Angeles</li><li><a href="../../jobs/crexi__gh-4723615005/">Senior AI Engineer</a> · United States</li><li><a href="../../jobs/crexi__gh-4679227005/">Senior Software Engineer- Full Stack</a> · United States</li><li><a href="../../jobs/crexi__gh-4649747005/">Sales Development Representative, Pro (Miami)</a> · Miami, FL</li><li><a href="../../jobs/crexi__gh-4649741005/">Sales Development Representative, Pro (Los Angeles)</a> · Playa Vista, Ca</li><li><a href="../../jobs/crexi__gh-4649735005/">Sales Development Representative, Intelligence (Miami)</a> · Miami, FL</li><li><a href="../../jobs/crexi__gh-4649714005/">Sales Development Representative, Intelligence (Los Angeles)</a> · Playa Vista, Ca</li><li><a href="../../jobs/crexi__gh-4649743005/">Account Executive, Intelligence (Miami)</a> · Miami, FL</li><li><a href="../../jobs/crexi__gh-4649730005/">Account Executive, Intelligence (Los Angeles)</a> · Playa Vista, Ca</li><li><a href="../../jobs/crexi__gh-4648940005/">Account Executive, Pro (Miami)</a> · Miami, FL</li><li><a href="../../jobs/crexi__gh-4648939005/">Account Executive, Pro (Los Angeles)</a> · Playa Vista, Ca</li></ul>
+    </section>
+  </article>
+</main>
+<script>
+const q = document.getElementById("company-job-q");
+if (q) q.addEventListener("input", () => {
+  const needle = q.value.trim().toLowerCase();
+  document.querySelectorAll("#company-jobs li").forEach((li) => {
+    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  });
+});
+</script>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <a href="https://innovatere.org/">Foundation for Innovation in Real Estate</a>
+    <a href="../../privacy/">Privacy</a>
+    <a href="../../alerts/">Job alerts</a>
+    <span>© FIRE</span>
+  </div>
+</footer>
+</body>
+</html>

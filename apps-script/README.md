@@ -8,6 +8,7 @@ Create a Google Sheet (or reuse an existing FIRE talent sheet) with two tabs:
 
 - `Candidates`
 - `Jobs`
+- `Alerts`
 
 Header rows are created automatically on the first submission if a tab is empty.
 

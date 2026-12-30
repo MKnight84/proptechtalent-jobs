@@ -11,6 +11,12 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import date, datetime, timedelta, timezone
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from job_detail import (  # noqa: E402
+    ashby_detail, attach_detail, gem_detail, greenhouse_detail, lever_detail,
+    strip_details, write_details,
+)
+
 
 def stable_id(prefix, value):
     digest = hashlib.sha1(str(value).encode("utf-8")).hexdigest()[:12]
@@ -96,10 +102,14 @@ def comp(currency, low, high, period):
 
 def greenhouse(token):
     base = f"https://boards-api.greenhouse.io/v1/boards/{token}"
-    depts = {j["id"]: d["name"] for d in fetch(base + "/departments")["departments"] for j in d["jobs"]}
-    return [job(f"gh-{j['id']}", j["title"], [(j.get("location") or {}).get("name")], "remote" in str(j.get("location")).lower(),
-                j["absolute_url"], iso(j.get("first_published") or j.get("updated_at")), depts.get(j["id"]))
-            for j in fetch(base + "/jobs")["jobs"]]
+    out = []
+    for j in fetch(base + "/jobs?content=true&pay_transparency=true")["jobs"]:
+        detail, pay = greenhouse_detail(j)
+        dept = detail.get("department") or ""
+        item = job(f"gh-{j['id']}", j["title"], [(j.get("location") or {}).get("name")], "remote" in str(j.get("location")).lower(),
+                   j["absolute_url"], iso(j.get("first_published") or j.get("updated_at")), dept, comp=pay)
+        out.append(attach_detail(item, detail))
+    return out
 
 
 def ashby(name):
@@ -107,21 +117,24 @@ def ashby(name):
     for j in fetch(f"https://api.ashbyhq.com/posting-api/job-board/{name}?includeCompensation=true")["jobs"]:
         if not j.get("isListed", True):
             continue
-        pay = next((c for c in (j.get("compensation") or {}).get("summaryComponents", []) if c.get("compensationType") == "Salary"), None)
-        out.append(job(f"ashby-{j['id']}", j["title"], [j.get("location")] + [s.get("location") for s in j.get("secondaryLocations", [])],
-                       j.get("isRemote") or j.get("workplaceType") == "Remote", j["jobUrl"], iso(j.get("publishedAt")),
-                       f"{j.get('department') or ''} {j.get('team') or ''}", j.get("applyUrl"),
-                       pay and comp(pay.get("currencyCode"), pay.get("minValue"), pay.get("maxValue"), pay.get("interval"))))
+        detail, pay = ashby_detail(j)
+        item = job(f"ashby-{j['id']}", j["title"], [j.get("location")] + [s.get("location") for s in j.get("secondaryLocations", [])],
+                   j.get("isRemote") or j.get("workplaceType") == "Remote", j["jobUrl"], iso(j.get("publishedAt")),
+                   f"{j.get('department') or ''} {j.get('team') or ''}", j.get("applyUrl"),
+                   pay and comp(pay.get("currency"), pay.get("min"), pay.get("max"), pay.get("period")))
+        out.append(attach_detail(item, detail))
     return out
 
 
 def lever(company):
     out = []
     for j in fetch(f"https://api.lever.co/v0/postings/{company}?mode=json"):
-        cat, pay = j.get("categories", {}), j.get("salaryRange") or {}
-        out.append(job(f"lever-{j['id']}", j["text"], cat.get("allLocations") or [cat.get("location")], j.get("workplaceType") == "remote",
-                       j["hostedUrl"], iso(j.get("createdAt")), f"{cat.get('department') or ''} {cat.get('team') or ''}", j.get("applyUrl"),
-                       comp(pay.get("currency"), pay.get("min"), pay.get("max"), pay.get("interval"))))
+        cat = j.get("categories", {})
+        detail, pay = lever_detail(j)
+        item = job(f"lever-{j['id']}", j["text"], cat.get("allLocations") or [cat.get("location")], j.get("workplaceType") == "remote",
+                   j["hostedUrl"], iso(j.get("createdAt")), f"{cat.get('department') or ''} {cat.get('team') or ''}", j.get("applyUrl"),
+                   pay and comp(pay.get("currency"), pay.get("min"), pay.get("max"), pay.get("period")))
+        out.append(attach_detail(item, detail))
     return out
 
 
@@ -168,9 +181,12 @@ def rippling(board):
 
 
 def gem(board):
-    return [job(f"gem-{j['id']}", j["title"], [(j.get("location") or {}).get("name")], j.get("location_type") == "remote", j["absolute_url"],
-                iso(j.get("first_published_at")), " ".join(d["name"] for d in j.get("departments", [])))
-            for j in fetch(f"https://api.gem.com/job_board/v0/{board}/job_posts/")]
+    out = []
+    for j in fetch(f"https://api.gem.com/job_board/v0/{board}/job_posts/"):
+        item = job(f"gem-{j['id']}", j["title"], [(j.get("location") or {}).get("name")], j.get("location_type") == "remote", j["absolute_url"],
+                   iso(j.get("first_published_at")), " ".join(d["name"] for d in j.get("departments", [])))
+        out.append(attach_detail(item, gem_detail(j)))
+    return out
 
 
 def workable(account):
@@ -507,8 +523,9 @@ def normalize(raw, src):
     return {
         "id": raw["id"], "title": title, "company": src["name"], "company_slug": src["slug"],
         "locations": list(dict.fromkeys(raw["locations"])), "remote": raw["remote"], "url": raw["url"], "apply_url": raw["apply_url"],
-        "posted": raw["posted"], "roles": roles, "sectors": src["sectors"], "seniority": seniority[0] if seniority else None,
-        "stage": src["stage"], "logo": src["logo"], "comp": raw["comp"],
+        "posted": raw["posted"], "roles": roles, "seniority": seniority[0] if seniority else None,
+        "logo": src.get("logo") or "", "comp": raw["comp"],
+        **({"_detail": raw["_detail"]} if raw.get("_detail") is not None else {}),
     }
 
 
@@ -694,7 +711,7 @@ def main(only):
             continue
         for feed in feeds:
             adapter = ADAPTERS.get(feed["ats"])
-            row = {"slug": src["slug"], "ats": feed["ats"], "tenant": feed["tenant"], "getro_jobs": feed.get("getro_jobs"), "pulled": None, "error": None}
+            row = {"slug": src["slug"], "ats": feed["ats"], "tenant": feed["tenant"], "pulled": None, "error": None}
             report.append(row)
             if not adapter:
                 row["error"] = "uncovered"
@@ -720,8 +737,11 @@ def main(only):
 
         jobs, archived = apply_archive(jobs)
         archived_n = len(archived)
+        write_details(jobs, prune=True)
+        strip_details(jobs)
         with open("data/jobs.json", "w") as f:
             json.dump(jobs, f, separators=(",", ":"))
+        strip_details(archived)
         with open("data/archived_jobs.json", "w") as f:
             json.dump(archived, f, indent=2)
             f.write("\n")
@@ -729,7 +749,10 @@ def main(only):
             json.dump(status, f, indent=2)
             f.write("\n")
         summarize(archived)  # keep helper exercised; counts printed below
-    with open("evidence/scrape_report.json", "w") as f:
+    if only:
+        write_details(jobs, prune=False)
+        strip_details(jobs)
+    with open("data/scrape_report.json", "w") as f:
         json.dump(report, f, indent=1)
     s = status["summary"]
     print(

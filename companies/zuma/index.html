@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zuma jobs</title>
+<meta name="description" content="Every team needs a Kelsey. The only AI in multifamily for leasing and collections assistant that comes with human back-up.  Boost your NOI with Kelsey!">
+<link rel="canonical" href="companies/zuma/">
+<meta property="og:title" content="Zuma jobs">
+<meta property="og:description" content="Every team needs a Kelsey. The only AI in multifamily for leasing and collections assistant that comes with human back-up.  Boost your NOI with Kelsey!">
+<meta property="og:type" content="website">
+<meta property="og:url" content="companies/zuma/">
+<meta property="og:image" content="../../assets/logo.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Zuma jobs">
+<meta name="twitter:description" content="Every team needs a Kelsey. The only AI in multifamily for leasing and collections assistant that comes with human back-up.  Boost your NOI with Kelsey!">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="../../style.css">
+
+</head>
+<body>
+<header class="ptt-bar">
+  <div class="ptt-inner">
+    <a class="ptt-brand" href="../../" aria-label="Foundation for Innovation in Real Estate home">
+      <img src="../../assets/logo.png" alt="Foundation for Innovation in Real Estate" width="103" height="36">
+    </a>
+    <nav class="ptt-tabs" aria-label="Primary">
+      <a href="../../">Find a Job</a>
+      <a href="../../companies/">Companies</a>
+    </nav>
+    <div class="ptt-actions">
+      <a class="btn-outline" href="../../alerts/">Job alerts</a>
+      <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
+      <a class="btn-solid" href="../../post-job/">Post a Job</a>
+    </div>
+  </div>
+</header>
+
+<main class="page-wrap">
+  <p class="crumb"><a href="../../companies/">Companies</a></p>
+  <article class="job-page">
+    <div class="drawer-top">
+      <img class="job-logo" src="../../assets/logos/zuma.png" alt="">
+      <div class="drawer-heading">
+        <h1 class="drawer-title">Zuma</h1>
+        <p class="drawer-company"><a href="https://getzuma.com" target="_blank" rel="noopener noreferrer">https://getzuma.com</a></p>
+      </div>
+    </div>
+    <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>Tel Aviv District, Israel · Remote U.S. · Berlin, Germany · Chicago, Illinois, United States · Washington, District of Columbia, United States · New York, New York, United States</dd></div></dl>
+    <section class="drawer-block"><h2>About</h2><p>Every team needs a Kelsey. The only AI in multifamily for leasing and collections assistant that comes with human back-up.  Boost your NOI with Kelsey!</p></section>
+    
+    <section class="drawer-block">
+      <h2>Open jobs</h2>
+      <p><label>Search jobs at Zuma <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
+      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/zuma__gh-4752994005/">Talent Acquisition &amp; People Partner</a> · Tel Aviv District, Israel</li><li><a href="../../jobs/zuma__gh-4755173005/">GTM Engineer</a> · Remote U.S.</li><li><a href="../../jobs/zuma__gh-4755053005/">Senior Technical Customer Success Manager (m/w/d), Berlin</a> · Berlin, Germany</li><li><a href="../../jobs/zuma__gh-4748619005/">Full Stack Team Leader</a> · Tel Aviv District, Israel</li><li><a href="../../jobs/zuma__gh-4740857005/">Product Manager</a> · Tel Aviv District, Israel</li><li><a href="../../jobs/zuma__gh-4733827005/">Forward Deployed Engineer</a> · Chicago, Illinois, United States</li><li><a href="../../jobs/zuma__gh-4733826005/">Forward Deployed Engineer</a> · Washington, District of Columbia, United States</li><li><a href="../../jobs/zuma__gh-4733824005/">Forward Deployed Engineer</a> · New York, New York, United States</li><li><a href="../../jobs/zuma__gh-4731865005/">Data Lead- Full-Stack Data Engineer</a> · Tel Aviv District, Israel</li><li><a href="../../jobs/zuma__gh-4716429005/">Forward Deployed Engineer</a> · Remote U.S.</li><li><a href="../../jobs/zuma__gh-4608325005/">Senior Full Stack Developer</a> · Tel Aviv District, Israel</li></ul>
+    </section>
+  </article>
+</main>
+<script>
+const q = document.getElementById("company-job-q");
+if (q) q.addEventListener("input", () => {
+  const needle = q.value.trim().toLowerCase();
+  document.querySelectorAll("#company-jobs li").forEach((li) => {
+    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  });
+});
+</script>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <a href="https://innovatere.org/">Foundation for Innovation in Real Estate</a>
+    <a href="../../privacy/">Privacy</a>
+    <a href="../../alerts/">Job alerts</a>
+    <span>© FIRE</span>
+  </div>
+</footer>
+</body>
+</html>

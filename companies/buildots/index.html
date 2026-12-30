@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buildots jobs</title>
+<meta name="description" content="Buildots is the construction intelligence platform that gives you verified data and predictive insights to power efficient workflows.">
+<link rel="canonical" href="companies/buildots/">
+<meta property="og:title" content="Buildots jobs">
+<meta property="og:description" content="Buildots is the construction intelligence platform that gives you verified data and predictive insights to power efficient workflows.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="companies/buildots/">
+<meta property="og:image" content="../../assets/logo.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Buildots jobs">
+<meta name="twitter:description" content="Buildots is the construction intelligence platform that gives you verified data and predictive insights to power efficient workflows.">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="../../style.css">
+
+</head>
+<body>
+<header class="ptt-bar">
+  <div class="ptt-inner">
+    <a class="ptt-brand" href="../../" aria-label="Foundation for Innovation in Real Estate home">
+      <img src="../../assets/logo.png" alt="Foundation for Innovation in Real Estate" width="103" height="36">
+    </a>
+    <nav class="ptt-tabs" aria-label="Primary">
+      <a href="../../">Find a Job</a>
+      <a href="../../companies/">Companies</a>
+    </nav>
+    <div class="ptt-actions">
+      <a class="btn-outline" href="../../alerts/">Job alerts</a>
+      <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
+      <a class="btn-solid" href="../../post-job/">Post a Job</a>
+    </div>
+  </div>
+</header>
+
+<main class="page-wrap">
+  <p class="crumb"><a href="../../companies/">Companies</a></p>
+  <article class="job-page">
+    <div class="drawer-top">
+      <img class="job-logo" src="../../assets/logos/buildots.jpg" alt="">
+      <div class="drawer-heading">
+        <h1 class="drawer-title">Buildots</h1>
+        <p class="drawer-company"><a href="https://buildots.com" target="_blank" rel="noopener noreferrer">https://buildots.com</a></p>
+      </div>
+    </div>
+    <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>Tel-Aviv · London, UK · Chicago, Illinois · Austin, Texas · USA · Toronto</dd></div></dl>
+    <section class="drawer-block"><h2>About</h2><p>Buildots is the construction intelligence platform that gives you verified data and predictive insights to power efficient workflows.</p></section>
+    
+    <section class="drawer-block">
+      <h2>Open jobs</h2>
+      <p><label>Search jobs at Buildots <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
+      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/buildots__comeet-EE.649/">*Senior Frontend Engineer</a> · Tel-Aviv</li><li><a href="../../jobs/buildots__comeet-E7.67A/">Digital Construction Specialist</a> · London, UK</li><li><a href="../../jobs/buildots__comeet-DA.964/">*DevOps Engineer</a> · Tel-Aviv</li><li><a href="../../jobs/buildots__comeet-96.77E/">Data Research Analyst</a> · Tel-Aviv</li><li><a href="../../jobs/buildots__comeet-94.67B/">Enterprise Business Development Representative</a> · Chicago, Illinois</li><li><a href="../../jobs/buildots__comeet-58.579-F0.60F/">Global Travel Manager</a> · Austin, Texas</li><li><a href="../../jobs/buildots__comeet-58.579/">Global Travel Manager</a> · Chicago, Illinois</li><li><a href="../../jobs/buildots__comeet-53.47F/">*Full-Stack Team Lead</a> · Tel-Aviv</li><li><a href="../../jobs/buildots__comeet-9A.960/">*Enterprise Account Executive - Data Centers</a> · USA</li><li><a href="../../jobs/buildots__comeet-8A.671/">Enterprise Sales Operations Coordinator</a> · London, UK</li><li><a href="../../jobs/buildots__comeet-67.677/">*Associate Director, Account Management - Owners</a> · USA</li><li><a href="../../jobs/buildots__comeet-63.079/">Project Manager</a> · Tel-Aviv</li><li><a href="../../jobs/buildots__comeet-3A.478/">Assistant Controller</a> · Tel-Aviv</li><li><a href="../../jobs/buildots__comeet-27.376/">*Associate Director, Account Management Canada</a> · Toronto</li><li><a href="../../jobs/buildots__comeet-21.641/">*Senior Backend Engineer</a> · Tel-Aviv</li><li><a href="../../jobs/buildots__comeet-19.772/">Legal Counsel</a> · Tel-Aviv</li><li><a href="../../jobs/buildots__comeet-EE.E63/">*Senior Full-Stack Engineer</a> · Tel-Aviv</li><li><a href="../../jobs/buildots__comeet-0A.477/">Customer Success Enablement Manager</a> · USA</li><li><a href="../../jobs/buildots__comeet-91.67E/">*Senior Full-Stack Engineer- Mobile Team</a> · Tel-Aviv</li></ul>
+    </section>
+  </article>
+</main>
+<script>
+const q = document.getElementById("company-job-q");
+if (q) q.addEventListener("input", () => {
+  const needle = q.value.trim().toLowerCase();
+  document.querySelectorAll("#company-jobs li").forEach((li) => {
+    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  });
+});
+</script>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <a href="https://innovatere.org/">Foundation for Innovation in Real Estate</a>
+    <a href="../../privacy/">Privacy</a>
+    <a href="../../alerts/">Job alerts</a>
+    <span>© FIRE</span>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parspec jobs</title>
+<meta name="description" content="AI-native platform for quoting and project management for distributors and manufacturers">
+<link rel="canonical" href="companies/parspec/">
+<meta property="og:title" content="Parspec jobs">
+<meta property="og:description" content="AI-native platform for quoting and project management for distributors and manufacturers">
+<meta property="og:type" content="website">
+<meta property="og:url" content="companies/parspec/">
+<meta property="og:image" content="../../assets/logo.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Parspec jobs">
+<meta name="twitter:description" content="AI-native platform for quoting and project management for distributors and manufacturers">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="../../style.css">
+
+</head>
+<body>
+<header class="ptt-bar">
+  <div class="ptt-inner">
+    <a class="ptt-brand" href="../../" aria-label="Foundation for Innovation in Real Estate home">
+      <img src="../../assets/logo.png" alt="Foundation for Innovation in Real Estate" width="103" height="36">
+    </a>
+    <nav class="ptt-tabs" aria-label="Primary">
+      <a href="../../">Find a Job</a>
+      <a href="../../companies/">Companies</a>
+    </nav>
+    <div class="ptt-actions">
+      <a class="btn-outline" href="../../alerts/">Job alerts</a>
+      <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
+      <a class="btn-solid" href="../../post-job/">Post a Job</a>
+    </div>
+  </div>
+</header>
+
+<main class="page-wrap">
+  <p class="crumb"><a href="../../companies/">Companies</a></p>
+  <article class="job-page">
+    <div class="drawer-top">
+      <img class="job-logo" src="../../assets/logos/parspec.png" alt="">
+      <div class="drawer-heading">
+        <h1 class="drawer-title">Parspec</h1>
+        <p class="drawer-company"><a href="https://parspec.io" target="_blank" rel="noopener noreferrer">https://parspec.io</a></p>
+      </div>
+    </div>
+    <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>Hybrid - San Mateo, California · Hybrid - Bangalore, India · U.S. Hybrid/Remote</dd></div></dl>
+    <section class="drawer-block"><h2>About</h2><p>AI-native platform for quoting and project management for distributors and manufacturers</p></section>
+    
+    <section class="drawer-block">
+      <h2>Open jobs</h2>
+      <p><label>Search jobs at Parspec <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
+      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/parspec__ashby-afbe4cdd-4b98-43c0-a636-c286ae8f2244/">Application Engineer Intern</a> · Hybrid - San Mateo, California</li><li><a href="../../jobs/parspec__ashby-6ae5ad67-6043-46b1-96ac-ecd89c890d6e/">Senior Application Engineer</a> · Hybrid - San Mateo, California</li><li><a href="../../jobs/parspec__ashby-e9838c57-5d46-4b98-a813-242e02c0e66b/">Machine Learning Engineer - 2</a> · Hybrid - San Mateo, California</li><li><a href="../../jobs/parspec__ashby-cfe57245-2d7f-4384-9437-84be982d2450/">Staff Machine Learning Engineer - Search, Agents &amp; Applied Post-Training</a> · Hybrid - San Mateo, California</li><li><a href="../../jobs/parspec__ashby-6a101383-0a18-4a2e-8a39-71687ed34bec/">Senior Machine Learning Engineer - 1</a> · Hybrid - Bangalore, India</li><li><a href="../../jobs/parspec__ashby-8fdc1258-a3f7-44d5-8249-4576878b1fb0/">Intern, Enterprise Growth &amp; Strategic Accounts</a> · Hybrid - San Mateo, California</li><li><a href="../../jobs/parspec__ashby-4ef7d935-8630-48fe-a5e1-e09970d05270/">Account Executive: Distributors</a> · Hybrid - San Mateo, California</li><li><a href="../../jobs/parspec__ashby-abbea999-9113-4e40-9f07-f462f2cd0edc/">Product Marketing Manager Intern</a> · Hybrid - San Mateo, California</li><li><a href="../../jobs/parspec__ashby-7f956057-1063-4dc8-be73-5865a05bdf5f/">Customer Enablement Specialist, Customer Success</a> · U.S. Hybrid/Remote</li><li><a href="../../jobs/parspec__ashby-aa7b7f63-b31f-47fa-a711-b76d93028e56/">Product Management Intern, Agentic AI</a> · Hybrid - San Mateo, California</li><li><a href="../../jobs/parspec__ashby-0a897c21-0df7-40ba-85f2-694bf6678504/">Applied AI Engineer Intern</a> · Hybrid - San Mateo, California</li><li><a href="../../jobs/parspec__ashby-ff8c3906-41d4-4c70-bcc5-5f5b610ffdf9/">Demand Generation Manager</a> · Hybrid - San Mateo, California</li><li><a href="../../jobs/parspec__ashby-2263503d-6c48-49b9-9de7-e0821e0979b1/">Account Executive, Manufacturer &amp; Rep Channel</a> · Hybrid - San Mateo, California</li></ul>
+    </section>
+  </article>
+</main>
+<script>
+const q = document.getElementById("company-job-q");
+if (q) q.addEventListener("input", () => {
+  const needle = q.value.trim().toLowerCase();
+  document.querySelectorAll("#company-jobs li").forEach((li) => {
+    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  });
+});
+</script>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <a href="https://innovatere.org/">Foundation for Innovation in Real Estate</a>
+    <a href="../../privacy/">Privacy</a>
+    <a href="../../alerts/">Job alerts</a>
+    <span>© FIRE</span>
+  </div>
+</footer>
+</body>
+</html>
