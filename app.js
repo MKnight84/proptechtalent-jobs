@@ -55,7 +55,7 @@ const collapsed = {
   workplace: false,
   location: true,
   companies: true,
-  pay: true,
+  pay: false,
   sizes: true,
   datePosted: true,
   seniority: true,
@@ -1033,15 +1033,34 @@ $("job-drawer").addEventListener("click", (e) => {
   }
 });
 
+function applySearchIndex(index) {
+  searchIndex = index || {};
+  jobs.forEach((j) => {
+    const key = jobKey(j);
+    if (searchIndex[key]) j._search = searchIndex[key];
+  });
+}
+
+function ensureSearchIndex() {
+  if (searchIndex && Object.keys(searchIndex).length) return Promise.resolve(searchIndex);
+  return fetch("data/search.json").then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then((index) => {
+    applySearchIndex(index);
+    return searchIndex;
+  });
+}
+
 function applyHeroSearch(opts = {}) {
   filters.q = $("q").value;
   filters.locationText = $("location-q").value;
   shown = PAGE;
-  render();
-  if (opts.scroll) {
-    const target = document.querySelector("#jobs-board .board") || $("jobs-board");
-    if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
-  }
+  const ready = filters.q.trim() ? ensureSearchIndex() : Promise.resolve();
+  ready.then(() => {
+    render();
+    if (opts.scroll) {
+      const target = document.querySelector("#jobs-board .board") || $("jobs-board");
+      if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  });
 }
 
 function scheduleLiveSearch() {
@@ -1193,10 +1212,13 @@ $("filter-groups").addEventListener("input", (e) => {
 function bootFromUrl() {
   syncingUrl = true;
   readUrlIntoState();
-  render({ pushUrl: false });
-  syncOpenJobFromState({ focusClose: false });
-  syncingUrl = false;
-  writeUrl(true);
+  const ready = filters.q.trim() ? ensureSearchIndex() : Promise.resolve();
+  ready.then(() => {
+    render({ pushUrl: false });
+    syncOpenJobFromState({ focusClose: false });
+    syncingUrl = false;
+    writeUrl(true);
+  });
 }
 
 window.addEventListener("popstate", () => {
@@ -1211,17 +1233,14 @@ window.addEventListener("popstate", () => {
 
 Promise.all([
   fetch("data/jobs.json").then((r) => r.json()),
-  fetch("data/search.json").then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
   fetch("data/companies.json").then((r) => (r.ok ? r.json() : [])).catch(() => []),
-]).then(([data, index, profiles]) => {
-  searchIndex = index || {};
+]).then(([data, profiles]) => {
   (profiles || []).forEach((c) => { companyProfiles[c.slug] = c; });
   const live = data.filter((j) => !j.archived);
   jobs = dedupeJobs(live.map((j) => ({ ...j, title: cleanTitle(j.title) })));
-  // Precompute lowercase keyword haystacks once so live search stays cheap on mobile.
+  // Start with title/company/location; description text loads on the first keyword search.
   jobs.forEach((j) => {
-    const key = jobKey(j);
-    j._search = (searchIndex[key] || (j.title + " " + j.company + " " + jobLocations(j).join(" "))).toLowerCase();
+    j._search = (j.title + " " + j.company + " " + jobLocations(j).join(" ")).toLowerCase();
   });
   const companyMap = new Map(jobs.map((j) => [j.company_slug, j.company]));
   companies = [...companyMap].map(([slug, name]) => ({ slug, name })).sort((a, b) => a.name.localeCompare(b.name));

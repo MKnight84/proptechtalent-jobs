@@ -34,7 +34,14 @@
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
     </div>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
   </div>
+  <nav class="ptt-mobile-tabs" aria-label="Primary mobile">
+    <a href="../../">Find a Job</a>
+    <a href="../../companies/">Companies</a>
+  </nav>
 </header>
 
 <main class="page-wrap">
@@ -84,5 +91,14 @@
     <span>© FIRE</span>
   </div>
 </footer>
+<script>
+document.getElementById("nav-toggle")?.addEventListener("click", function () {
+  var bar = document.querySelector(".ptt-bar");
+  var open = !bar.classList.contains("open");
+  bar.classList.toggle("open", open);
+  this.setAttribute("aria-expanded", open ? "true" : "false");
+  this.classList.toggle("is-open", open);
+});
+</script>
 </body>
 </html>

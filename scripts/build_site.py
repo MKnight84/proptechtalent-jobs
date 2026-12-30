@@ -30,6 +30,16 @@ def live_jobs():
     return [j for j in JOBS if not j.get("archived")]
 
 
+def ensure_detail_files(jobs):
+    root = ROOT / "data" / "jobs"
+    root.mkdir(parents=True, exist_ok=True)
+    for job in jobs:
+        path = detail_path(job["company_slug"], job["id"], root)
+        if path.exists():
+            continue
+        path.write_text(json.dumps({"id": job["id"], "company_slug": job["company_slug"]}, separators=(",", ":")) + "\n")
+
+
 def load_detail(job):
     path = detail_path(job["company_slug"], job["id"], ROOT / "data" / "jobs")
     if path.exists():
@@ -99,7 +109,14 @@ def chrome(title, description, canonical, prefix, body, extra_head=""):
       <a class="btn-outline" href="{esc(prefix)}upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="{esc(prefix)}post-job/">Post a Job</a>
     </div>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
   </div>
+  <nav class="ptt-mobile-tabs" aria-label="Primary mobile">
+    <a href="{esc(prefix)}">Find a Job</a>
+    <a href="{esc(prefix)}companies/">Companies</a>
+  </nav>
 </header>
 {body}
 <footer class="site-footer">
@@ -110,6 +127,15 @@ def chrome(title, description, canonical, prefix, body, extra_head=""):
     <span>© FIRE</span>
   </div>
 </footer>
+<script>
+document.getElementById("nav-toggle")?.addEventListener("click", function () {{
+  var bar = document.querySelector(".ptt-bar");
+  var open = !bar.classList.contains("open");
+  bar.classList.toggle("open", open);
+  this.setAttribute("aria-expanded", open ? "true" : "false");
+  this.classList.toggle("is-open", open);
+}});
+</script>
 </body>
 </html>
 """
@@ -142,7 +168,7 @@ def build_search(jobs):
             " ".join(plain(s.get("html")) for s in detail.get("sections") or []),
             detail.get("department"), detail.get("team"), detail.get("employment_type"),
         ]
-        index[f"{job['company_slug']}:{job['id']}"] = re.sub(r"\s+", " ", " ".join(b for b in bits if b)).lower()[:900]
+        index[f"{job['company_slug']}:{job['id']}"] = re.sub(r"\s+", " ", " ".join(b for b in bits if b)).lower()
     (ROOT / "data" / "search.json").write_text(json.dumps(index, separators=(",", ":"), ensure_ascii=False))
 
 
@@ -336,6 +362,7 @@ def main():
         locs = list(dict.fromkeys(by.get(company["slug"], [])))
         if locs and not company.get("locations"):
             company["locations"] = locs
+    ensure_detail_files(JOBS)
     build_search(jobs)
     build_job_pages(jobs)
     build_company_pages(jobs)
