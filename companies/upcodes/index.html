@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UpCodes jobs</title>
+<meta name="description" content="UpCodes is a comprehensive code compliance platform. Research, collaborate, and calculate code requirements efficiently, all in one place.">
+<link rel="canonical" href="companies/upcodes/">
+<meta property="og:title" content="UpCodes jobs">
+<meta property="og:description" content="UpCodes is a comprehensive code compliance platform. Research, collaborate, and calculate code requirements efficiently, all in one place.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="companies/upcodes/">
+<meta property="og:image" content="../../assets/logo.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="UpCodes jobs">
+<meta name="twitter:description" content="UpCodes is a comprehensive code compliance platform. Research, collaborate, and calculate code requirements efficiently, all in one place.">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="../../style.css">
+
+</head>
+<body>
+<header class="ptt-bar">
+  <div class="ptt-inner">
+    <a class="ptt-brand" href="../../" aria-label="Foundation for Innovation in Real Estate home">
+      <img src="../../assets/logo.png" alt="Foundation for Innovation in Real Estate" width="103" height="36">
+    </a>
+    <nav class="ptt-tabs" aria-label="Primary">
+      <a href="../../">Find a Job</a>
+      <a href="../../companies/">Companies</a>
+    </nav>
+    <div class="ptt-actions" id="ptt-actions">
+      <a class="btn-outline" href="../../alerts/">Job alerts</a>
+      <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
+      <a class="btn-solid" href="../../post-job/">Post a Job</a>
+    </div>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="ptt-mobile-tabs" aria-label="Primary mobile">
+    <a href="../../">Find a Job</a>
+    <a href="../../companies/">Companies</a>
+  </nav>
+</header>
+
+<main class="page-wrap">
+  <p class="crumb"><a href="../../companies/">Companies</a></p>
+  <article class="job-page">
+    <div class="drawer-top">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/upcodes.png" alt=""></span>
+      <div class="drawer-heading">
+        <h1 class="drawer-title">UpCodes</h1>
+        <p class="drawer-company"><a href="https://up.codes" target="_blank" rel="noopener noreferrer">up.codes ↗</a></p>
+      </div>
+    </div>
+    <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>North America · South America</dd></div></dl>
+    <section class="drawer-block"><h2>About</h2><p>UpCodes is a comprehensive code compliance platform. Research, collaborate, and calculate code requirements efficiently, all in one place.</p></section>
+    <section class="drawer-block"><h2>Social profiles</h2><p class="social-row"><a class="social-link" href="https://www.linkedin.com/company/upcodes" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="social-link" href="https://twitter.com/upcodes" target="_blank" rel="noopener noreferrer">X</a></p></section>
+    <section class="drawer-block">
+      <h2>Open jobs</h2>
+      <p><label>Search jobs at UpCodes <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/upcodes__ashby-5fcabc6b-89b1-4b08-b16b-5475b1359f3c/" data-text="ai content and creative marketing manager north america"><div class="job-body"><div class="job-title-row"><h3 class="job-title">AI Content and Creative Marketing Manager</h3></div><div class="job-meta"><span class="job-meta-primary"><span>North America</span><span>Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/upcodes__ashby-795ac8d8-2e3c-4b20-b594-4da3f2de2a73/" data-text="sales development representative north america"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Sales Development Representative</h3></div><div class="job-meta"><span class="job-meta-primary"><span>North America</span><span>Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/upcodes__ashby-27a2e210-41f0-4d78-b378-8f99fa34555c/" data-text="senior sales development representative north america south america"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Senior Sales Development Representative</h3></div><div class="job-meta"><span class="job-meta-primary"><span>North America, South America</span><span>Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
+    </section>
+  </article>
+</main>
+<script>
+const q = document.getElementById("company-job-q");
+if (q) q.addEventListener("input", () => {
+  const needle = q.value.trim().toLowerCase();
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
+  });
+});
+</script>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <a href="https://innovatere.org/">Foundation for Innovation in Real Estate</a>
+    <a href="../../privacy/">Privacy</a>
+    <a href="../../alerts/">Job alerts</a>
+    <span>© FIRE</span>
+  </div>
+</footer>
+<script>
+document.getElementById("nav-toggle")?.addEventListener("click", function () {
+  var bar = document.querySelector(".ptt-bar");
+  var open = !bar.classList.contains("open");
+  bar.classList.toggle("open", open);
+  this.setAttribute("aria-expanded", open ? "true" : "false");
+  this.classList.toggle("is-open", open);
+});
+</script>
+</body>
+</html>

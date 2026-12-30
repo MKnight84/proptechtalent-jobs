@@ -1,0 +1,17 @@
+name: job-alerts
+
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "0 12 * * *"
+
+jobs:
+  alerts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build alert digest without sending
+        run: python scripts/send_alerts.py

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dusty Robotics jobs</title>
+<meta name="description" content="Automated layout and a streamlined BIM-to-field process. Print digital models directly on the jobsite floor so that everyone knows exactly what to build.">
+<link rel="canonical" href="companies/dusty-robotics/">
+<meta property="og:title" content="Dusty Robotics jobs">
+<meta property="og:description" content="Automated layout and a streamlined BIM-to-field process. Print digital models directly on the jobsite floor so that everyone knows exactly what to build.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="companies/dusty-robotics/">
+<meta property="og:image" content="../../assets/logo.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Dusty Robotics jobs">
+<meta name="twitter:description" content="Automated layout and a streamlined BIM-to-field process. Print digital models directly on the jobsite floor so that everyone knows exactly what to build.">
+<link rel="icon" href="../../assets/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+<link rel="stylesheet" href="../../style.css">
+
+</head>
+<body>
+<header class="ptt-bar">
+  <div class="ptt-inner">
+    <a class="ptt-brand" href="../../" aria-label="Foundation for Innovation in Real Estate home">
+      <img src="../../assets/logo.png" alt="Foundation for Innovation in Real Estate" width="103" height="36">
+    </a>
+    <nav class="ptt-tabs" aria-label="Primary">
+      <a href="../../">Find a Job</a>
+      <a href="../../companies/">Companies</a>
+    </nav>
+    <div class="ptt-actions" id="ptt-actions">
+      <a class="btn-outline" href="../../alerts/">Job alerts</a>
+      <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
+      <a class="btn-solid" href="../../post-job/">Post a Job</a>
+    </div>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="ptt-mobile-tabs" aria-label="Primary mobile">
+    <a href="../../">Find a Job</a>
+    <a href="../../companies/">Companies</a>
+  </nav>
+</header>
+
+<main class="page-wrap">
+  <p class="crumb"><a href="../../companies/">Companies</a></p>
+  <article class="job-page">
+    <div class="drawer-top">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/dusty-robotics.webp" alt=""></span>
+      <div class="drawer-heading">
+        <h1 class="drawer-title">Dusty Robotics</h1>
+        <p class="drawer-company"><a href="https://dustyrobotics.com" target="_blank" rel="noopener noreferrer">dustyrobotics.com ↗</a></p>
+      </div>
+    </div>
+    <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>Remote (Austin, California, US) · Mountain View, CA</dd></div></dl>
+    <section class="drawer-block"><h2>About</h2><p>Automated layout and a streamlined BIM-to-field process. Print digital models directly on the jobsite floor so that everyone knows exactly what to build.</p></section>
+    <section class="drawer-block"><h2>Social profiles</h2><p class="social-row"><a class="social-link" href="https://www.linkedin.com/company/dusty-robotics" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="social-link" href="https://twitter.com/dustyrobotics" target="_blank" rel="noopener noreferrer">X</a></p></section>
+    <section class="drawer-block">
+      <h2>Open jobs</h2>
+      <p><label>Search jobs at Dusty Robotics <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/dusty-robotics__rippling-13dc6daf-0036-4686-a380-496f89e0afe4/" data-text="account manager remote (austin, california, us)"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Account Manager</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Remote (Austin, California, US)</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/dusty-robotics__rippling-0b3b85c2-4089-4870-9c6a-46a5a6a4442f/" data-text="senior electrical engineer mountain view, ca"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Senior Electrical Engineer</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Mountain View, CA</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
+    </section>
+  </article>
+</main>
+<script>
+const q = document.getElementById("company-job-q");
+if (q) q.addEventListener("input", () => {
+  const needle = q.value.trim().toLowerCase();
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
+  });
+});
+</script>
+
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <a href="https://innovatere.org/">Foundation for Innovation in Real Estate</a>
+    <a href="../../privacy/">Privacy</a>
+    <a href="../../alerts/">Job alerts</a>
+    <span>© FIRE</span>
+  </div>
+</footer>
+<script>
+document.getElementById("nav-toggle")?.addEventListener("click", function () {
+  var bar = document.querySelector(".ptt-bar");
+  var open = !bar.classList.contains("open");
+  bar.classList.toggle("open", open);
+  this.setAttribute("aria-expanded", open ? "true" : "false");
+  this.classList.toggle("is-open", open);
+});
+</script>
+</body>
+</html>
