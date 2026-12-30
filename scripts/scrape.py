@@ -633,8 +633,10 @@ def build_scrape_status(sources, report, jobs, generated_at=None):
     by_slug = {}
     for row in report:
         by_slug.setdefault(row["slug"], []).append(row)
+    # Match the board: archived rows stay in jobs.json but do not count as open jobs.
+    live_jobs = [j for j in jobs if not j.get("archived")]
     counts = {}
-    for j in jobs:
+    for j in live_jobs:
         counts[j["company_slug"]] = counts.get(j["company_slug"], 0) + 1
 
     companies = []
@@ -693,7 +695,7 @@ def build_scrape_status(sources, report, jobs, generated_at=None):
         "unconfigured": sum(1 for c in companies if c["status"] == "unconfigured"),
         "unsupported": sum(1 for c in companies if c["status"] == "unsupported"),
         "errors": sum(1 for c in companies if c["status"] == "error"),
-        "total_jobs": len(jobs),
+        "total_jobs": len(live_jobs),
     }
     return {"generated_at": generated_at, "summary": summary, "companies": companies}
 
@@ -729,7 +731,6 @@ def main(only):
             row["pulled"] = len(pulled)
     jobs = merge_unique(jobs)
     archived_n = 0
-    status = build_scrape_status(sources if not only else [s for s in sources if s["slug"] in only], report, jobs)
     if not only:
         # Re-tag stale / non-job rows so archive flags survive a full scrape rewrite.
         sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -745,10 +746,13 @@ def main(only):
         with open("data/archived_jobs.json", "w") as f:
             json.dump(archived, f, indent=2)
             f.write("\n")
+        summarize(archived)  # keep helper exercised; counts printed below
+    # Build status after archive tagging so live counts match the board.
+    status = build_scrape_status(sources if not only else [s for s in sources if s["slug"] in only], report, jobs)
+    if not only:
         with open("data/scrape_status.json", "w") as f:
             json.dump(status, f, indent=2)
             f.write("\n")
-        summarize(archived)  # keep helper exercised; counts printed below
     if only:
         write_details(jobs, prune=False)
         strip_details(jobs)
