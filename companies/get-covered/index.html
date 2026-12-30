@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,10 +48,10 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/get-covered.png" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/get-covered.png" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">Get Covered</h1>
-        <p class="drawer-company"><a href="https://getcovered.io" target="_blank" rel="noopener noreferrer">https://getcovered.io</a></p>
+        <p class="drawer-company"><a href="https://getcovered.io" target="_blank" rel="noopener noreferrer">getcovered.io ↗</a></p>
       </div>
     </div>
     <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>Remote (United States) · Calabasas, CA</dd></div></dl>
@@ -60,7 +60,7 @@
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p><label>Search jobs at Get Covered <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
-      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/get-covered__rippling-f3c40405-ee7d-48a8-a022-02bdbfca5354/">Business Development Representative (BDR)</a> · Remote (United States)</li><li><a href="../../jobs/get-covered__rippling-e6820b48-7487-457f-a078-5c123d4c263f/">Technical Business Analyst | Revyse</a> · Remote (United States)</li><li><a href="../../jobs/get-covered__rippling-b8dcc0cb-55ca-45c4-b319-199143f1b986/">Forward Deployed Engineer (LA Office) | Revyse</a> · Calabasas, CA</li><li><a href="../../jobs/get-covered__rippling-94b62bfb-4f59-4470-aef7-14b5b0f14eb4/">Sales Executive</a> · Remote (United States)</li></ul>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/get-covered__rippling-f3c40405-ee7d-48a8-a022-02bdbfca5354/" data-text="business development representative (bdr) remote (united states)"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Business Development Representative (BDR)</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Remote (United States)</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/get-covered__rippling-e6820b48-7487-457f-a078-5c123d4c263f/" data-text="technical business analyst | revyse remote (united states)"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Technical Business Analyst | Revyse</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Remote (United States)</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/get-covered__rippling-b8dcc0cb-55ca-45c4-b319-199143f1b986/" data-text="forward deployed engineer (la office) | revyse calabasas, ca"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Forward Deployed Engineer (LA Office) | Revyse</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Calabasas, CA</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/get-covered__rippling-94b62bfb-4f59-4470-aef7-14b5b0f14eb4/" data-text="sales executive remote (united states)"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Sales Executive</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Remote (United States)</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>

@@ -41,7 +41,8 @@ class _Sanitizer(HTMLParser):
     def handle_starttag(self, tag, attrs):
         tag = tag.lower()
         if tag in SKIP_TAGS:
-            self.skip += 1
+            if tag not in {"meta", "link", "input"}:
+                self.skip += 1
             return
         if self.skip or tag not in ALLOWED_TAGS:
             return
@@ -60,7 +61,7 @@ class _Sanitizer(HTMLParser):
     def handle_endtag(self, tag):
         tag = tag.lower()
         if tag in SKIP_TAGS:
-            if self.skip:
+            if tag not in {"meta", "link", "input"} and self.skip:
                 self.skip -= 1
             return
         if self.skip or tag not in ALLOWED_TAGS or tag in VOID_TAGS:
@@ -92,7 +93,7 @@ def decode_ats_html(raw):
     """Greenhouse escapes markup once (`&lt;p&gt;`). Unescape until tags appear."""
     text = str(raw or "")
     for _ in range(2):
-        if "<" in text:
+        if "<" in text and "&lt;" not in text:
             break
         nxt = html.unescape(text)
         if nxt == text:
@@ -230,7 +231,7 @@ def ashby_detail(raw):
         offices.append(place)
     employment = raw.get("employmentType") or ""
     employment = re.sub(r"([a-z])([A-Z])", r"\1-\2", employment)
-    workplace = raw.get("workplaceType") or ("Remote" if raw.get("isRemote") else "")
+    workplace = raw.get("workplaceType") or ""
     summary = compensation.get("compensationTierSummary") or compensation.get("scrapeableCompensationSalarySummary") or ""
     return compact({
         "description_html": sanitize_html(raw.get("descriptionHtml") or raw.get("descriptionPlain") or ""),
@@ -286,7 +287,7 @@ def write_details(jobs, root=DETAIL_DIR, prune=False):
                 keep.add(path.name)
             continue
         path = detail_path(job["company_slug"], job["id"], root)
-        payload = compact({"id": job["id"], "company_slug": job["company_slug"], **detail})
+        payload = compact({"id": job["id"], "company_slug": job["company_slug"], "title": job.get("title") or "", **detail})
         path.write_text(json.dumps(payload, separators=(",", ":"), ensure_ascii=False) + "\n")
         keep.add(path.name)
         written += 1

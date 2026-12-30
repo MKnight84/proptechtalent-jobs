@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,19 +48,19 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/75f.svg" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/75f.svg" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">75F</h1>
-        <p class="drawer-company"><a href="https://75f.io" target="_blank" rel="noopener noreferrer">https://75f.io</a></p>
+        <p class="drawer-company"><a href="https://75f.io" target="_blank" rel="noopener noreferrer">75f.io ↗</a></p>
       </div>
     </div>
     <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>Bengaluru, IN · Mumbai, IN</dd></div></dl>
     <section class="drawer-block"><h2>About</h2><p>75F&#x27;s award-winning smart sensors and controls improve indoor air quality and make commercial buildings more comfortable and energy efficient. Automatically.</p></section>
-    <section class="drawer-block"><h2>Social profiles</h2><ul class="plain-list"><li><a href="https://twitter.com/75f_io" target="_blank" rel="noopener noreferrer">https://twitter.com/75f_io</a></li><li><a href="https://www.linkedin.com/company/75-fahrenheit" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/company/75-fahrenheit</a></li><li><a href="https://www.youtube.com/c/75fvideos" target="_blank" rel="noopener noreferrer">https://www.youtube.com/c/75fvideos</a></li></ul></section>
+    <section class="drawer-block"><h2>Social profiles</h2><p class="social-row"><a class="social-link" href="https://twitter.com/75f_io" target="_blank" rel="noopener noreferrer">X</a><a class="social-link" href="https://www.linkedin.com/company/75-fahrenheit" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="social-link" href="https://www.youtube.com/c/75fvideos" target="_blank" rel="noopener noreferrer">YouTube</a></p></section>
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p><label>Search jobs at 75F <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
-      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/75f__breezy-cbcb10858f96/">Technical Documentation Specialist</a> · Bengaluru, IN</li><li><a href="../../jobs/75f__breezy-c8d125365543/">Android Developer</a> · Bengaluru, IN</li><li><a href="../../jobs/75f__breezy-8506119726b7/">Product Manager</a> · Bengaluru, IN</li><li><a href="../../jobs/75f__breezy-2246141656a5/">Application Engineer</a> · Bengaluru, IN</li><li><a href="../../jobs/75f__breezy-0aee93d0ea5c/">Assistant Manager- Sales</a> · Mumbai, IN</li><li><a href="../../jobs/75f__breezy-62f59f28c6f8/">Commissioning Engineer</a> · Bengaluru, IN</li></ul>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/75f__breezy-cbcb10858f96/" data-text="technical documentation specialist bengaluru, in"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Technical Documentation Specialist</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Bengaluru, IN</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/75f__breezy-c8d125365543/" data-text="android developer bengaluru, in"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Android Developer</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Bengaluru, IN</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/75f__breezy-8506119726b7/" data-text="product manager bengaluru, in"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Product Manager</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Bengaluru, IN</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/75f__breezy-2246141656a5/" data-text="application engineer bengaluru, in"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Application Engineer</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Bengaluru, IN</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/75f__breezy-0aee93d0ea5c/" data-text="assistant manager- sales mumbai, in"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Assistant Manager- Sales</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Mumbai, IN</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/75f__breezy-62f59f28c6f8/" data-text="commissioning engineer bengaluru, in"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Commissioning Engineer</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Bengaluru, IN</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>

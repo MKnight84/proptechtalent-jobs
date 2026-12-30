@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,19 +48,19 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/upcodes.png" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/upcodes.png" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">UpCodes</h1>
-        <p class="drawer-company"><a href="https://up.codes" target="_blank" rel="noopener noreferrer">https://up.codes</a></p>
+        <p class="drawer-company"><a href="https://up.codes" target="_blank" rel="noopener noreferrer">up.codes ↗</a></p>
       </div>
     </div>
     <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>North America · South America</dd></div></dl>
     <section class="drawer-block"><h2>About</h2><p>UpCodes is a comprehensive code compliance platform. Research, collaborate, and calculate code requirements efficiently, all in one place.</p></section>
-    <section class="drawer-block"><h2>Social profiles</h2><ul class="plain-list"><li><a href="https://www.linkedin.com/company/upcodes" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/company/upcodes</a></li><li><a href="https://twitter.com/upcodes" target="_blank" rel="noopener noreferrer">https://twitter.com/upcodes</a></li></ul></section>
+    <section class="drawer-block"><h2>Social profiles</h2><p class="social-row"><a class="social-link" href="https://www.linkedin.com/company/upcodes" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="social-link" href="https://twitter.com/upcodes" target="_blank" rel="noopener noreferrer">X</a></p></section>
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p><label>Search jobs at UpCodes <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
-      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/upcodes__ashby-5fcabc6b-89b1-4b08-b16b-5475b1359f3c/">AI Content and Creative Marketing Manager</a> · North America</li><li><a href="../../jobs/upcodes__ashby-795ac8d8-2e3c-4b20-b594-4da3f2de2a73/">Sales Development Representative</a> · North America</li><li><a href="../../jobs/upcodes__ashby-27a2e210-41f0-4d78-b378-8f99fa34555c/">Senior Sales Development Representative</a> · North America · South America</li></ul>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/upcodes__ashby-5fcabc6b-89b1-4b08-b16b-5475b1359f3c/" data-text="ai content and creative marketing manager north america"><div class="job-body"><div class="job-title-row"><h3 class="job-title">AI Content and Creative Marketing Manager</h3></div><div class="job-meta"><span class="job-meta-primary"><span>North America</span><span>Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/upcodes__ashby-795ac8d8-2e3c-4b20-b594-4da3f2de2a73/" data-text="sales development representative north america"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Sales Development Representative</h3></div><div class="job-meta"><span class="job-meta-primary"><span>North America</span><span>Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/upcodes__ashby-27a2e210-41f0-4d78-b378-8f99fa34555c/" data-text="senior sales development representative north america south america"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Senior Sales Development Representative</h3></div><div class="job-meta"><span class="job-meta-primary"><span>North America, South America</span><span>Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>

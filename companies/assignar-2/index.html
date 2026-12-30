@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,10 +48,10 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/assignar-2.jpg" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/assignar-2.jpg" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">Assignar</h1>
-        <p class="drawer-company"><a href="https://assignar.com" target="_blank" rel="noopener noreferrer">https://assignar.com</a></p>
+        <p class="drawer-company"><a href="https://assignar.com" target="_blank" rel="noopener noreferrer">assignar.com ↗</a></p>
       </div>
     </div>
     <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>Denver, CO · Brisbane, AU · United States · Australia</dd></div></dl>
@@ -60,7 +60,7 @@
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p><label>Search jobs at Assignar <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
-      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/assignar-2__breezy-63a721b0f07e/">Forward Deployed Engineer (Denver)</a> · Denver, CO</li><li><a href="../../jobs/assignar-2__breezy-2d18cf6b86de/">Forward Deployed Engineer (Brisbane)</a> · Brisbane, AU</li><li><a href="../../jobs/assignar-2__breezy-645a97120df1/">Expression of Interest: Account Executive (USA)</a> · United States</li><li><a href="../../jobs/assignar-2__breezy-453402f967d9/">Expression of Interest: Account Executive (AUS)</a> · Australia</li></ul>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/assignar-2__breezy-63a721b0f07e/" data-text="forward deployed engineer (denver) denver, co"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Forward Deployed Engineer (Denver)</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Denver, CO</span><span>Telecommute</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/assignar-2__breezy-2d18cf6b86de/" data-text="forward deployed engineer (brisbane) brisbane, au"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Forward Deployed Engineer (Brisbane)</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Brisbane, AU</span><span>Telecommute</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/assignar-2__breezy-645a97120df1/" data-text="expression of interest: account executive (usa) united states"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Expression of Interest: Account Executive (USA)</h3></div><div class="job-meta"><span class="job-meta-primary"><span>United States</span><span>Telecommute</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/assignar-2__breezy-453402f967d9/" data-text="expression of interest: account executive (aus) australia"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Expression of Interest: Account Executive (AUS)</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Australia</span><span>Telecommute</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>

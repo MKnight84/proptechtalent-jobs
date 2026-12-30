@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,10 +48,10 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/toolbx.png" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/toolbx.png" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">TOOLBX</h1>
-        <p class="drawer-company"><a href="https://toolbx.com" target="_blank" rel="noopener noreferrer">https://toolbx.com</a></p>
+        <p class="drawer-company"><a href="https://toolbx.com" target="_blank" rel="noopener noreferrer">toolbx.com ↗</a></p>
       </div>
     </div>
     
@@ -60,7 +60,7 @@
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p><label>Search jobs at TOOLBX <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
-      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/toolbx__bamboo-toolbx-170/">Implementation Manager (Remote US)</a> · </li><li><a href="../../jobs/toolbx__bamboo-toolbx-169/">Sales Development Representative (Remote Canada)</a> · </li><li><a href="../../jobs/toolbx__bamboo-toolbx-168/">Account Manager (Remote US)</a> · </li><li><a href="../../jobs/toolbx__bamboo-toolbx-167/">Account Manager (Remote Canada)</a> · </li><li><a href="../../jobs/toolbx__bamboo-toolbx-165/">Growth Marketing Manager</a> · </li><li><a href="../../jobs/toolbx__bamboo-toolbx-164/">Growth Marketing Manager</a> · </li><li><a href="../../jobs/toolbx__bamboo-toolbx-156/">Head of Product</a> · </li><li><a href="../../jobs/toolbx__bamboo-toolbx-155/">Implementation Manager</a> · </li><li><a href="../../jobs/toolbx__bamboo-toolbx-144/">Principal Product Manager ( US or Canada Remote)</a> · </li></ul>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/toolbx__bamboo-toolbx-170/" data-text="implementation manager (remote us) "><div class="job-body"><div class="job-title-row"><h3 class="job-title">Implementation Manager (Remote US)</h3></div><div class="job-meta"><span class="job-meta-primary"><span>1</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/toolbx__bamboo-toolbx-169/" data-text="sales development representative (remote canada) "><div class="job-body"><div class="job-title-row"><h3 class="job-title">Sales Development Representative (Remote Canada)</h3></div><div class="job-meta"><span class="job-meta-primary"><span>1</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/toolbx__bamboo-toolbx-168/" data-text="account manager (remote us) "><div class="job-body"><div class="job-title-row"><h3 class="job-title">Account Manager (Remote US)</h3></div><div class="job-meta"><span class="job-meta-primary"><span>1</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/toolbx__bamboo-toolbx-167/" data-text="account manager (remote canada) "><div class="job-body"><div class="job-title-row"><h3 class="job-title">Account Manager (Remote Canada)</h3></div><div class="job-meta"><span class="job-meta-primary"><span>1</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/toolbx__bamboo-toolbx-165/" data-text="growth marketing manager "><div class="job-body"><div class="job-title-row"><h3 class="job-title">Growth Marketing Manager</h3></div><div class="job-meta"><span class="job-meta-primary"><span>1</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/toolbx__bamboo-toolbx-164/" data-text="growth marketing manager "><div class="job-body"><div class="job-title-row"><h3 class="job-title">Growth Marketing Manager</h3></div><div class="job-meta"><span class="job-meta-primary"><span>1</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/toolbx__bamboo-toolbx-156/" data-text="head of product "><div class="job-body"><div class="job-title-row"><h3 class="job-title">Head of Product</h3></div><div class="job-meta"><span class="job-meta-primary"><span>1</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/toolbx__bamboo-toolbx-155/" data-text="implementation manager "><div class="job-body"><div class="job-title-row"><h3 class="job-title">Implementation Manager</h3></div><div class="job-meta"><span class="job-meta-primary"><span>1</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/toolbx__bamboo-toolbx-144/" data-text="principal product manager ( us or canada remote) "><div class="job-body"><div class="job-title-row"><h3 class="job-title">Principal Product Manager ( US or Canada Remote)</h3></div><div class="job-meta"><span class="job-meta-primary"><span>1</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>

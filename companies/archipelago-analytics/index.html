@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,10 +48,10 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/archipelago-analytics.png" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/archipelago-analytics.png" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">Archipelago Analytics</h1>
-        <p class="drawer-company"><a href="https://onarchipelago.com" target="_blank" rel="noopener noreferrer">https://onarchipelago.com</a></p>
+        <p class="drawer-company"><a href="https://onarchipelago.com" target="_blank" rel="noopener noreferrer">onarchipelago.com ↗</a></p>
       </div>
     </div>
     <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>India; Noida, Uttar Pradesh, India · New York, New York, United States; San Francisco, California, United States</dd></div></dl>
@@ -60,7 +60,7 @@
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p><label>Search jobs at Archipelago Analytics <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
-      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/archipelago-analytics__gh-4709368006/">Senior Software Development Engineer in Test (Cypress)</a> · India; Noida, Uttar Pradesh, India</li><li><a href="../../jobs/archipelago-analytics__gh-4705251006/">Customer Account Executive</a> · New York, New York, United States; San Francisco, California, United States</li><li><a href="../../jobs/archipelago-analytics__gh-4705227006/">Associate Account Executive</a> · New York, New York, United States; San Francisco, California, United States</li><li><a href="../../jobs/archipelago-analytics__gh-4677510006/">Analyst</a> · India; Noida, Uttar Pradesh, India</li></ul>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/archipelago-analytics__gh-4709368006/" data-text="senior software development engineer in test (cypress) india; noida, uttar pradesh, india"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Senior Software Development Engineer in Test (Cypress)</h3></div><div class="job-meta"><span class="job-meta-primary"><span>India; Noida, Uttar Pradesh, India</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/archipelago-analytics__gh-4705251006/" data-text="customer account executive new york, new york, united states; san francisco, california, united states"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Customer Account Executive</h3></div><div class="job-meta"><span class="job-meta-primary"><span>New York, New York, United States; San Francisco, California, United States</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/archipelago-analytics__gh-4705227006/" data-text="associate account executive new york, new york, united states; san francisco, california, united states"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Associate Account Executive</h3></div><div class="job-meta"><span class="job-meta-primary"><span>New York, New York, United States; San Francisco, California, United States</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/archipelago-analytics__gh-4677510006/" data-text="analyst india; noida, uttar pradesh, india"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Analyst</h3></div><div class="job-meta"><span class="job-meta-primary"><span>India; Noida, Uttar Pradesh, India</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>

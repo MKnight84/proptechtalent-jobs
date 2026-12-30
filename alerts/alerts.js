@@ -1,5 +1,6 @@
 (function () {
-  const { $, isEmail, postSubmission, showFieldError, clearErrors, showBanner, setSubmitting } = PTTSubmit;
+  const { $, isEmail, postSubmission, showFieldError, clearErrors, showBanner, setSubmitting, initNav } = PTTSubmit;
+  initNav();
   const form = $("alert-form");
   const params = new URLSearchParams(location.search);
   const query = params.get("q") || "";

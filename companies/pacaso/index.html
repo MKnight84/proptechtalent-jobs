@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,19 +48,19 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/pacaso.png" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/pacaso.png" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">Pacaso</h1>
-        <p class="drawer-company"><a href="https://pacaso.com" target="_blank" rel="noopener noreferrer">https://pacaso.com</a></p>
+        <p class="drawer-company"><a href="https://pacaso.com" target="_blank" rel="noopener noreferrer">pacaso.com ↗</a></p>
       </div>
     </div>
     <dl class="drawer-facts"><div class="drawer-fact"><dt>Headquarters</dt><dd>Cincinnati, OH, USA</dd></div><div class="drawer-fact"><dt>Locations</dt><dd>United States, Remote · Phoenix, Arizona · Cabo San Lucas, Mexico</dd></div></dl>
     <section class="drawer-block"><h2>About</h2><p>Pacaso is the modern way to own a second home. Own a share of a home in the places you love through fractional ownership, and we handle everything.</p></section>
-    <section class="drawer-block"><h2>Social profiles</h2><ul class="plain-list"><li><a href="https://www.instagram.com/pacasohomes/" target="_blank" rel="noopener noreferrer">https://www.instagram.com/pacasohomes/</a></li><li><a href="https://www.linkedin.com/company/pacasohomes/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/company/pacasohomes/</a></li><li><a href="https://twitter.com/pacasohomes" target="_blank" rel="noopener noreferrer">https://twitter.com/pacasohomes</a></li><li><a href="https://en.wikipedia.org/wiki/Pacaso" target="_blank" rel="noopener noreferrer">https://en.wikipedia.org/wiki/Pacaso</a></li></ul></section>
+    <section class="drawer-block"><h2>Social profiles</h2><p class="social-row"><a class="social-link" href="https://www.instagram.com/pacasohomes/" target="_blank" rel="noopener noreferrer">Instagram</a><a class="social-link" href="https://www.linkedin.com/company/pacasohomes/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="social-link" href="https://twitter.com/pacasohomes" target="_blank" rel="noopener noreferrer">X</a><a class="social-link" href="https://en.wikipedia.org/wiki/Pacaso" target="_blank" rel="noopener noreferrer">en.wikipedia.org</a></p></section>
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p><label>Search jobs at Pacaso <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
-      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/pacaso__gh-6290646004/">Senior Capital Projects Manager</a> · United States, Remote</li><li><a href="../../jobs/pacaso__gh-6268220004/">In-House Counsel (Securities &amp; Generalist)</a> · United States, Remote</li><li><a href="../../jobs/pacaso__gh-6260924004/">Principal Technical Product Manager, AI Growth Systems</a> · United States, Remote</li><li><a href="../../jobs/pacaso__gh-6242704004/">Contract Maintenance Manager, Arizona</a> · Phoenix, Arizona</li><li><a href="../../jobs/pacaso__gh-6229670004/">Regional Director of Sales, Cabo</a> · Cabo San Lucas, Mexico</li><li><a href="../../jobs/pacaso__gh-5679921004/">Ownership Advisor, Sales</a> · United States, Remote</li></ul>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/pacaso__gh-6290646004/" data-text="senior capital projects manager united states, remote"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Senior Capital Projects Manager</h3></div><div class="job-meta"><span class="job-meta-primary"><span>United States, Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/pacaso__gh-6268220004/" data-text="in-house counsel (securities &amp; generalist) united states, remote"><div class="job-body"><div class="job-title-row"><h3 class="job-title">In-House Counsel (Securities &amp; Generalist)</h3></div><div class="job-meta"><span class="job-meta-primary"><span>United States, Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/pacaso__gh-6260924004/" data-text="principal technical product manager, ai growth systems united states, remote"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Principal Technical Product Manager, AI Growth Systems</h3></div><div class="job-meta"><span class="job-meta-primary"><span>United States, Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/pacaso__gh-6242704004/" data-text="contract maintenance manager, arizona phoenix, arizona"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Contract Maintenance Manager, Arizona</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Phoenix, Arizona</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/pacaso__gh-6229670004/" data-text="regional director of sales, cabo cabo san lucas, mexico"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Regional Director of Sales, Cabo</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Cabo San Lucas, Mexico</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/pacaso__gh-5679921004/" data-text="ownership advisor, sales united states, remote"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Ownership Advisor, Sales</h3></div><div class="job-meta"><span class="job-meta-primary"><span>United States, Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>

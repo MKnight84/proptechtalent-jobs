@@ -7,6 +7,8 @@ import json
 import pathlib
 import re
 import sys
+from datetime import datetime
+from urllib.parse import urlparse
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -35,9 +37,18 @@ def ensure_detail_files(jobs):
     root.mkdir(parents=True, exist_ok=True)
     for job in jobs:
         path = detail_path(job["company_slug"], job["id"], root)
-        if path.exists():
+        if not path.exists():
+            path.write_text(json.dumps({"id": job["id"], "company_slug": job["company_slug"], "title": job.get("title") or ""}, separators=(",", ":")) + "\n")
             continue
-        path.write_text(json.dumps({"id": job["id"], "company_slug": job["company_slug"]}, separators=(",", ":")) + "\n")
+        try:
+            detail = json.loads(path.read_text())
+        except json.JSONDecodeError:
+            detail = {}
+        if detail.get("title") != job.get("title"):
+            detail["title"] = job.get("title") or ""
+            detail["id"] = job["id"]
+            detail["company_slug"] = job["company_slug"]
+            path.write_text(json.dumps(detail, separators=(",", ":"), ensure_ascii=False) + "\n")
 
 
 def load_detail(job):
@@ -65,11 +76,53 @@ def pay_label(comp, detail):
     if not (low or high):
         return ""
     def amt(n):
-        return f"{int(round(n / 1000))}k" if n and n >= 1000 else str(n)
-    rng = f"{amt(low)}-{amt(high)}" if low and high and low != high else amt(low or high)
+        if n is None:
+            return ""
+        if n >= 1000:
+            thousands = n / 1000
+            label = f"{thousands:.0f}" if abs(thousands - round(thousands)) < 0.05 else f"{thousands:.1f}"
+            return label + "K"
+        return str(int(n) if float(n).is_integer() else n)
+    currency = c.get("currency") or "USD"
+    prefix = "$" if currency == "USD" else currency + " "
+    if low and high and low != high:
+        rng = f"{prefix}{amt(low)}–{prefix}{amt(high)}"
+    else:
+        rng = f"{prefix}{amt(low or high)}"
     period = f" / {c['period']}" if c.get("period") else ""
     equity = " + Equity" if detail and re.search(r"equity", str(detail.get("pay_summary") or ""), re.I) else ""
-    return f"{c.get('currency') or 'USD'} {rng}{period}{equity}"
+    return f"{rng}{period}{equity}"
+
+
+def nice_date(value):
+    if not value:
+        return ""
+    try:
+        return datetime.strptime(str(value)[:10], "%Y-%m-%d").strftime("%b %-d, %Y")
+    except ValueError:
+        return str(value)
+
+
+def social_label(url):
+    host = urlparse(url).netloc.lower()
+    if "linkedin." in host:
+        return "LinkedIn"
+    if host in {"x.com", "twitter.com"} or host.endswith(".x.com") or "twitter." in host:
+        return "X"
+    if "youtube." in host or host == "youtu.be":
+        return "YouTube"
+    if "facebook." in host:
+        return "Facebook"
+    if "instagram." in host:
+        return "Instagram"
+    if "crunchbase." in host:
+        return "Crunchbase"
+    return host.replace("www.", "") or url
+
+
+def domain_label(url):
+    host = urlparse(url).netloc or url
+    return host.replace("www.", "")
 
 
 def chrome(title, description, canonical, prefix, body, extra_head=""):
@@ -104,7 +157,7 @@ def chrome(title, description, canonical, prefix, body, extra_head=""):
       <a href="{esc(prefix)}">Find a Job</a>
       <a href="{esc(prefix)}companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="{esc(prefix)}alerts/">Job alerts</a>
       <a class="btn-outline" href="{esc(prefix)}upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="{esc(prefix)}post-job/">Post a Job</a>
@@ -147,8 +200,8 @@ def logo_html(company, prefix):
     initials = "".join(p[0] for p in name.split()[:2]).upper() or "?"
     if logo:
         src = logo if logo.startswith("http") else prefix + logo
-        return f'<img class="job-logo" src="{esc(src)}" alt="">'
-    return f'<div class="job-logo fallback">{esc(initials)}</div>'
+        return f'<span class="logo-tile"><img class="job-logo" src="{esc(src)}" alt=""></span>'
+    return f'<span class="logo-tile"><span class="job-logo fallback">{esc(initials)}</span></span>'
 
 
 def write(path, text):
@@ -184,7 +237,7 @@ def build_job_pages(jobs):
         title = f"{job['title']} at {job['company']}"
         desc = plain(detail.get("description_html"))[:160] or f"{job['title']} at {job['company']}."
         locs = job.get("locations") or []
-        mode = detail.get("workplace_type") or ("Remote" if job.get("remote") else "On-site")
+        mode = detail.get("workplace_type") or ""
         pay = pay_label(job.get("comp"), detail)
         facts = []
         def fact(label, value):
@@ -196,7 +249,7 @@ def build_job_pages(jobs):
         fact("Team", detail.get("team"))
         fact("Employment type", detail.get("employment_type"))
         fact("Pay", pay)
-        fact("Posted", job.get("posted"))
+        fact("Posted", nice_date(job.get("posted")))
         about = company.get("about") or ""
         others = [j for j in by_company.get(job["company_slug"], []) if j["id"] != job["id"]][:8]
         other_html = "".join(
@@ -235,7 +288,7 @@ def build_job_pages(jobs):
             }
         body = f"""
 <main class="page-wrap">
-  <p class="crumb"><a href="{prefix}">Find a Job</a> · <a href="{esc(company_href(job['company_slug'], prefix))}">{esc(job['company'])}</a></p>
+  <p class="crumb"><a href="{prefix}">Find a Job</a> › <a href="{esc(company_href(job['company_slug'], prefix))}">{esc(job['company'])}</a></p>
   <article class="job-page">
     <div class="drawer-top">
       {logo_html(company, prefix)}
@@ -245,13 +298,13 @@ def build_job_pages(jobs):
       </div>
     </div>
     {f'<dl class="drawer-facts">{"".join(facts)}</dl>' if facts else ''}
-    <p><a class="btn-solid drawer-apply" href="{esc(apply_url)}" target="_blank" rel="noopener noreferrer">Apply at {esc(job['company'])}</a>
-       <a class="drawer-listing" href="{esc(job.get('url') or apply_url)}" target="_blank" rel="noopener noreferrer">Original posting</a></p>
-    {f'<div class="drawer-desc">{desc_html}</div>' if desc_html else hosted}
+    <p class="job-apply-row"><a class="btn-solid drawer-apply" href="{esc(apply_url)}" target="_blank" rel="noopener noreferrer">Apply at {esc(job['company'])}</a></p>
+    {f'<div class="drawer-desc job-body-copy">{desc_html}</div>' if desc_html else hosted}
     {sections}{benefits}
     {f'<section class="drawer-block"><h2>About {esc(job["company"])}</h2><p>{esc(about)}</p><p><a href="{esc(company_href(job["company_slug"], prefix))}">Company page</a></p></section>' if about else f'<p><a href="{esc(company_href(job["company_slug"], prefix))}">More about {esc(job["company"])}</a></p>'}
     {f'<section class="drawer-block"><h2>Other jobs at {esc(job["company"])}</h2><ul class="plain-list">{other_html}</ul></section>' if other_html else ''}
-    <p><a class="btn-solid drawer-apply" href="{esc(apply_url)}" target="_blank" rel="noopener noreferrer">Apply at {esc(job['company'])}</a></p>
+    <p class="job-source"><a href="{esc(job.get('url') or apply_url)}" target="_blank" rel="noopener noreferrer">Source</a></p>
+    <div class="job-apply-sticky"><a class="btn-solid drawer-apply" href="{esc(apply_url)}" target="_blank" rel="noopener noreferrer">Apply at {esc(job['company'])}</a></div>
   </article>
 </main>
 """
@@ -264,7 +317,8 @@ def build_company_pages(jobs):
     for job in jobs:
         by_company.setdefault(job["company_slug"], []).append(job)
     cards = []
-    for company in sorted(COMPANIES, key=lambda c: c["name"].lower()):
+    ordered = sorted(COMPANIES, key=lambda c: (0 if by_company.get(c["slug"]) else 1, c["name"].lower()))
+    for company in ordered:
         slug = company["slug"]
         openings = by_company.get(slug, [])
         prefix = "../../"
@@ -277,9 +331,18 @@ def build_company_pages(jobs):
         fact("Company size", company.get("size"))
         fact("Founded", company.get("founded"))
         website = company.get("website") or (f"https://{company['domain']}" if company.get("domain") else "")
-        socials = "".join(f'<li><a href="{esc(u)}" target="_blank" rel="noopener noreferrer">{esc(u)}</a></li>' for u in company.get("socials") or [])
+        socials = "".join(
+            f'<a class="social-link" href="{esc(u)}" target="_blank" rel="noopener noreferrer">{esc(social_label(u))}</a>'
+            for u in company.get("socials") or []
+        )
         job_items = "".join(
-            f'<li><a href="{esc(job_href(j, prefix))}">{esc(j["title"])}</a> · {esc(" · ".join(j.get("locations") or []))}</li>'
+            (
+                f'<a class="job company-job" href="{esc(job_href(j, prefix))}" data-text="{esc((j["title"] + " " + " ".join(j.get("locations") or [])).lower())}">'
+                f'<div class="job-body"><div class="job-title-row"><h3 class="job-title">{esc(j["title"])}</h3></div>'
+                f'<div class="job-meta"><span class="job-meta-primary">'
+                f'{"".join(f"<span>{esc(bit)}</span>" for bit in [", ".join(j.get("locations") or []), load_detail(j).get("workplace_type") or ""] if bit)}'
+                f'</span></div></div><span class="job-view" aria-hidden="true">›</span></a>'
+            )
             for j in openings
         )
         empty = "<p>This company has no open jobs on the board right now.</p>" if not openings else ""
@@ -292,16 +355,16 @@ def build_company_pages(jobs):
       {logo_html(company, prefix)}
       <div class="drawer-heading">
         <h1 class="drawer-title">{esc(company['name'])}</h1>
-        {f'<p class="drawer-company"><a href="{esc(website)}" target="_blank" rel="noopener noreferrer">{esc(website)}</a></p>' if website else ''}
+        {f'<p class="drawer-company"><a href="{esc(website)}" target="_blank" rel="noopener noreferrer">{esc(domain_label(website))} ↗</a></p>' if website else ''}
       </div>
     </div>
     {f'<dl class="drawer-facts">{"".join(facts)}</dl>' if facts else ''}
     {f'<section class="drawer-block"><h2>About</h2><p>{esc(company.get("about"))}</p></section>' if company.get("about") else ''}
-    {f'<section class="drawer-block"><h2>Social profiles</h2><ul class="plain-list">{socials}</ul></section>' if socials else ''}
+    {f'<section class="drawer-block"><h2>Social profiles</h2><p class="social-row">{socials}</p></section>' if socials else ''}
     <section class="drawer-block">
       <h2>Open jobs</h2>
       {search}{empty}
-      <ul class="plain-list" id="company-jobs">{job_items}</ul>
+      <div class="company-jobs" id="company-jobs">{job_items}</div>
     </section>
   </article>
 </main>
@@ -309,35 +372,45 @@ def build_company_pages(jobs):
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {{
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {{
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {{
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   }});
 }});
 </script>
 """
         desc = (company.get("about") or f"Jobs and company information for {company['name']}.")[:160]
         write(ROOT / "companies" / slug / "index.html", chrome(f"{company['name']} jobs", desc, f"companies/{slug}/", prefix, body))
+        hiring = "1" if openings else "0"
         count = f"{len(openings)} open job{'s' if len(openings) != 1 else ''}" if openings else "No open jobs"
-        blurb = esc((company.get("about") or "")[:140])
+        count_cls = "company-count" if openings else "company-count is-empty"
+        blurb = esc(company.get("about") or "")
         cards.append(
-            f'<a class="company-card" href="{esc(slug)}/" data-name="{esc(company["name"].lower())}" data-text="{esc(((company.get("about") or "") + " " + company["name"]).lower())}">'
-            f'{logo_html(company, "../")}<div><h2>{esc(company["name"])}</h2><p>{esc(count)}</p>{f"<p>{blurb}</p>" if blurb else ""}</div></a>'
+            f'<a class="company-card" href="{esc(slug)}/" data-hiring="{hiring}" data-name="{esc(company["name"].lower())}" data-text="{esc(((company.get("about") or "") + " " + company["name"]).lower())}">'
+            f'{logo_html(company, "../")}<div><h2>{esc(company["name"])}</h2><p class="{count_cls}">{esc(count)}</p>{f"<p class=company-about>{blurb}</p>" if blurb else ""}</div></a>'
         )
     body = f"""
 <main class="page-wrap">
   <h1>Companies</h1>
   <p class="page-lead">Browse every company on the FIRE job board, including teams with no open roles today.</p>
-  <p><input id="company-dir-q" type="search" placeholder="Search companies" aria-label="Search companies"></p>
+  <p class="dir-tools">
+    <input id="company-dir-q" type="search" placeholder="Search companies" aria-label="Search companies">
+    <label class="hiring-toggle"><input id="hiring-now" type="checkbox"> Hiring now</label>
+  </p>
   <div class="company-grid" id="company-grid">{''.join(cards)}</div>
 </main>
 <script>
 const q = document.getElementById("company-dir-q");
-q.addEventListener("input", () => {{
+const hiring = document.getElementById("hiring-now");
+function filterCompanies() {{
   const needle = q.value.trim().toLowerCase();
   document.querySelectorAll("#company-grid .company-card").forEach((card) => {{
-    card.hidden = needle && !(card.dataset.name.includes(needle) || card.dataset.text.includes(needle));
+    const textHit = !needle || card.dataset.name.includes(needle) || card.dataset.text.includes(needle);
+    const hireHit = !hiring.checked || card.dataset.hiring === "1";
+    card.hidden = !(textHit && hireHit);
   }});
-}});
+}}
+q.addEventListener("input", filterCompanies);
+hiring.addEventListener("change", filterCompanies);
 </script>
 """
     write(ROOT / "companies" / "index.html", chrome("Companies", "Company directory for the FIRE job board.", "companies/", "../", body))

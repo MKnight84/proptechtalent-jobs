@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,10 +48,10 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/vontive.jpg" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/vontive.jpg" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">Vontive</h1>
-        <p class="drawer-company"><a href="https://vontive.com" target="_blank" rel="noopener noreferrer">https://vontive.com</a></p>
+        <p class="drawer-company"><a href="https://vontive.com" target="_blank" rel="noopener noreferrer">vontive.com ↗</a></p>
       </div>
     </div>
     <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>San Antonio, TX · Seattle, WA</dd></div></dl>
@@ -60,7 +60,7 @@
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p><label>Search jobs at Vontive <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
-      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/vontive__breezy-ff9a6855f52d/">Manager, Default Management</a> · San Antonio, TX</li><li><a href="../../jobs/vontive__breezy-b58a18b698e2/">Construction Draw Analyst</a> · Seattle, WA</li><li><a href="../../jobs/vontive__breezy-ddcb48cfc7eb/">Construction Draw Analyst</a> · San Antonio, TX</li><li><a href="../../jobs/vontive__breezy-c7072f9c5fbd/">Sr. Business Development Representative</a> · Seattle, WA</li><li><a href="../../jobs/vontive__breezy-661d7598d956/">Business Development Representative</a> · Seattle, WA</li><li><a href="../../jobs/vontive__breezy-1f4341093cb6/">Account Executive</a> · Seattle, WA</li><li><a href="../../jobs/vontive__breezy-c831aa43951d/">Mortgage Loan Closer</a> · San Antonio, TX</li><li><a href="../../jobs/vontive__breezy-18fa80d48e4e/">Business Purpose Mortgage Processor</a> · San Antonio, TX</li></ul>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/vontive__breezy-ff9a6855f52d/" data-text="manager, default management san antonio, tx"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Manager, Default Management</h3></div><div class="job-meta"><span class="job-meta-primary"><span>San Antonio, TX</span><span>Telecommute</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/vontive__breezy-b58a18b698e2/" data-text="construction draw analyst seattle, wa"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Construction Draw Analyst</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Seattle, WA</span><span>Telecommute</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/vontive__breezy-ddcb48cfc7eb/" data-text="construction draw analyst san antonio, tx"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Construction Draw Analyst</h3></div><div class="job-meta"><span class="job-meta-primary"><span>San Antonio, TX</span><span>Telecommute</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/vontive__breezy-c7072f9c5fbd/" data-text="sr. business development representative seattle, wa"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Sr. Business Development Representative</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Seattle, WA</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/vontive__breezy-661d7598d956/" data-text="business development representative seattle, wa"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Business Development Representative</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Seattle, WA</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/vontive__breezy-1f4341093cb6/" data-text="account executive seattle, wa"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Account Executive</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Seattle, WA</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/vontive__breezy-c831aa43951d/" data-text="mortgage loan closer san antonio, tx"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Mortgage Loan Closer</h3></div><div class="job-meta"><span class="job-meta-primary"><span>San Antonio, TX</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/vontive__breezy-18fa80d48e4e/" data-text="business purpose mortgage processor san antonio, tx"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Business Purpose Mortgage Processor</h3></div><div class="job-meta"><span class="job-meta-primary"><span>San Antonio, TX</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>

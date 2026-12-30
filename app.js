@@ -21,7 +21,7 @@ const DATE_OPTIONS = [
 
 const $ = (id) => document.getElementById(id);
 const escape = (s) => String(s).replace(/[&<>"']/g, (c) => "&#" + c.charCodeAt(0) + ";");
-const amount = (n) => (n >= 1000 ? Math.round(n / 1000) + "k" : String(+n.toFixed(2)));
+const amount = (n) => (n >= 1000 ? Math.round(n / 1000) + "K" : String(+n.toFixed(2)));
 const companyInitials = (name) => {
   const parts = String(name || "?").trim().split(/\s+/).filter(Boolean);
   if (!parts.length) return "?";
@@ -80,8 +80,9 @@ const expandedCompanies = new Set();
 
 function pay(c) {
   if (!c) return "";
-  const range = c.min && c.max && c.min !== c.max ? amount(c.min) + "-" + amount(c.max) : amount(c.min || c.max);
-  return c.currency + " " + range + (c.period ? " / " + c.period : "");
+  const currency = !c.currency || c.currency === "USD" ? "$" : c.currency + " ";
+  const range = c.min && c.max && c.min !== c.max ? currency + amount(c.min) + "–" + currency + amount(c.max) : currency + amount(c.min || c.max);
+  return range + (c.period ? " / " + c.period : "");
 }
 
 function posted(iso) {
@@ -109,8 +110,8 @@ function locationLabel(list) {
   return list.slice(0, 2).join(" · ") + " +" + (list.length - 2);
 }
 
-function workModeLabel(j) {
-  return j.remote ? "Remote" : "On-site";
+function workModeLabel(j, detail) {
+  return (detail && detail.workplace_type) || "";
 }
 
 function dedupeJobs(list) {
@@ -488,7 +489,7 @@ function detailBodyHtml(j, detail) {
 function renderDrawerContent(j, detail) {
   const title = cleanTitle(j.title);
   const age = j.posted ? posted(j.posted) : "";
-  const mode = (detail && detail.workplace_type) || workModeLabel(j);
+  const mode = workModeLabel(j, detail);
   let locs = locationLabel(jobLocations(j));
   // Avoid duplicating Remote when Work mode already shows it.
   if (/^remote$/i.test(mode) && locs) locs = locs.replace(/\s*·\s*Remote$/i, "");
@@ -496,7 +497,7 @@ function renderDrawerContent(j, detail) {
   const comp = (detail && detail.comp && pay(detail.comp)) || (j.comp ? pay(j.comp) : "") || (detail && detail.pay_summary) || "";
   const facts = [
     factCell("Location", locs),
-    factCell("Remote / Work mode", mode),
+    factCell("Work mode", mode),
     factCell("Department", detail && detail.department),
     factCell("Team", detail && detail.team),
     factCell("Employment type", detail && detail.employment_type),

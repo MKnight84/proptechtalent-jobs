@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,10 +48,10 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/funnel-leasing-2.webp" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/funnel-leasing-2.webp" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">Funnel Leasing</h1>
-        <p class="drawer-company"><a href="https://funnelleasing.com" target="_blank" rel="noopener noreferrer">https://funnelleasing.com</a></p>
+        <p class="drawer-company"><a href="https://funnelleasing.com" target="_blank" rel="noopener noreferrer">funnelleasing.com ↗</a></p>
       </div>
     </div>
     <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>United States</dd></div></dl>
@@ -60,7 +60,7 @@
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p><label>Search jobs at Funnel Leasing <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
-      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/funnel-leasing-2__workable-F78B360EB0/">Manager, Governance, Risk &amp; Compliance</a> · United States</li><li><a href="../../jobs/funnel-leasing-2__workable-5FAA607122/">Senior Security Engineer</a> · United States</li><li><a href="../../jobs/funnel-leasing-2__workable-4B9150EB54/">Manager, Software Engineering - Mobile Apps</a> · United States</li><li><a href="../../jobs/funnel-leasing-2__workable-B154A1571E/">Senior Product Manager, AI</a> · United States</li></ul>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/funnel-leasing-2__workable-F78B360EB0/" data-text="manager, governance, risk &amp; compliance united states"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Manager, Governance, Risk &amp; Compliance</h3></div><div class="job-meta"><span class="job-meta-primary"><span>United States</span><span>Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/funnel-leasing-2__workable-5FAA607122/" data-text="senior security engineer united states"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Senior Security Engineer</h3></div><div class="job-meta"><span class="job-meta-primary"><span>United States</span><span>Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/funnel-leasing-2__workable-4B9150EB54/" data-text="manager, software engineering - mobile apps united states"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Manager, Software Engineering - Mobile Apps</h3></div><div class="job-meta"><span class="job-meta-primary"><span>United States</span><span>Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/funnel-leasing-2__workable-B154A1571E/" data-text="senior product manager, ai united states"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Senior Product Manager, AI</h3></div><div class="job-meta"><span class="job-meta-primary"><span>United States</span><span>Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>

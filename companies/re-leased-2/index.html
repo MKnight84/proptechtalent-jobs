@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,10 +48,10 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/re-leased-2.png" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/re-leased-2.png" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">Re-Leased</h1>
-        <p class="drawer-company"><a href="https://re-leased.com" target="_blank" rel="noopener noreferrer">https://re-leased.com</a></p>
+        <p class="drawer-company"><a href="https://re-leased.com" target="_blank" rel="noopener noreferrer">re-leased.com ↗</a></p>
       </div>
     </div>
     <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>APAC · London · New Zealand · Dallas</dd></div></dl>
@@ -60,7 +60,7 @@
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p><label>Search jobs at Re-Leased <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
-      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/re-leased-2__gh-8240982003/">Product Growth Analyst</a> · APAC</li><li><a href="../../jobs/re-leased-2__gh-8227866003/">Payments Growth Specialist (Hybrid Sales)</a> · London</li><li><a href="../../jobs/re-leased-2__gh-8223746003/">Onboarding Consultant – EMEA</a> · London</li><li><a href="../../jobs/re-leased-2__gh-8208917003/">Senior Software Engineer</a> · New Zealand</li><li><a href="../../jobs/re-leased-2__gh-8208911003/">Senior Software Engineer</a> · New Zealand</li><li><a href="../../jobs/re-leased-2__gh-8207723003/">Engineering Manager</a> · New Zealand</li><li><a href="../../jobs/re-leased-2__gh-8040575003/">Senior Software Engineer am:pm</a> · New Zealand</li><li><a href="../../jobs/re-leased-2__gh-8014296003/">Senior Onboarding Consultant – EMEA</a> · London</li><li><a href="../../jobs/re-leased-2__gh-6656243003/">Sales Development Representative - Dallas</a> · Dallas</li></ul>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/re-leased-2__gh-8240982003/" data-text="product growth analyst apac"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Product Growth Analyst</h3></div><div class="job-meta"><span class="job-meta-primary"><span>APAC</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/re-leased-2__gh-8227866003/" data-text="payments growth specialist (hybrid sales) london"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Payments Growth Specialist (Hybrid Sales)</h3></div><div class="job-meta"><span class="job-meta-primary"><span>London</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/re-leased-2__gh-8223746003/" data-text="onboarding consultant – emea london"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Onboarding Consultant – EMEA</h3></div><div class="job-meta"><span class="job-meta-primary"><span>London</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/re-leased-2__gh-8208917003/" data-text="senior software engineer new zealand"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Senior Software Engineer</h3></div><div class="job-meta"><span class="job-meta-primary"><span>New Zealand</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/re-leased-2__gh-8208911003/" data-text="senior software engineer new zealand"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Senior Software Engineer</h3></div><div class="job-meta"><span class="job-meta-primary"><span>New Zealand</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/re-leased-2__gh-8207723003/" data-text="engineering manager new zealand"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Engineering Manager</h3></div><div class="job-meta"><span class="job-meta-primary"><span>New Zealand</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/re-leased-2__gh-8040575003/" data-text="senior software engineer am:pm new zealand"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Senior Software Engineer am:pm</h3></div><div class="job-meta"><span class="job-meta-primary"><span>New Zealand</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/re-leased-2__gh-8014296003/" data-text="senior onboarding consultant – emea london"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Senior Onboarding Consultant – EMEA</h3></div><div class="job-meta"><span class="job-meta-primary"><span>London</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/re-leased-2__gh-6656243003/" data-text="sales development representative - dallas dallas"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Sales Development Representative - Dallas</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Dallas</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>

@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,10 +48,10 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/zensors.png" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/zensors.png" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">Zensors</h1>
-        <p class="drawer-company"><a href="https://zensors.com" target="_blank" rel="noopener noreferrer">https://zensors.com</a></p>
+        <p class="drawer-company"><a href="https://zensors.com" target="_blank" rel="noopener noreferrer">zensors.com ↗</a></p>
       </div>
     </div>
     <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>San Francisco</dd></div></dl>
@@ -60,7 +60,7 @@
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p><label>Search jobs at Zensors <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
-      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/zensors__ashby-3124ef2e-3493-492e-afca-9ff8223a9b15/">AI Solution Design Generalist</a> · San Francisco</li><li><a href="../../jobs/zensors__ashby-8ec79427-0fc9-4df6-9b0d-121abae98e97/">ML Ops / Dev Ops Engineer</a> · San Francisco</li><li><a href="../../jobs/zensors__ashby-f87eb0cc-820f-4cc4-8523-8fe8db7b3407/">AI Solutions Specalist</a> · San Francisco</li><li><a href="../../jobs/zensors__ashby-d00b1704-5330-4af3-99e6-03ea02df8026/">AI/ML Infrastructure Engineer</a> · San Francisco</li><li><a href="../../jobs/zensors__ashby-7759f15b-7e6d-4cca-8d3b-7b1e4176454b/">Enterprise Account Executive</a> · San Francisco</li><li><a href="../../jobs/zensors__ashby-3f41e610-65ac-4fef-8a93-2d59b27c09c1/">Product Marketing Lead - Spatial AI</a> · San Francisco</li></ul>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/zensors__ashby-3124ef2e-3493-492e-afca-9ff8223a9b15/" data-text="ai solution design generalist san francisco"><div class="job-body"><div class="job-title-row"><h3 class="job-title">AI Solution Design Generalist</h3></div><div class="job-meta"><span class="job-meta-primary"><span>San Francisco</span><span>OnSite</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/zensors__ashby-8ec79427-0fc9-4df6-9b0d-121abae98e97/" data-text="ml ops / dev ops engineer san francisco"><div class="job-body"><div class="job-title-row"><h3 class="job-title">ML Ops / Dev Ops Engineer</h3></div><div class="job-meta"><span class="job-meta-primary"><span>San Francisco</span><span>OnSite</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/zensors__ashby-f87eb0cc-820f-4cc4-8523-8fe8db7b3407/" data-text="ai solutions specalist san francisco"><div class="job-body"><div class="job-title-row"><h3 class="job-title">AI Solutions Specalist</h3></div><div class="job-meta"><span class="job-meta-primary"><span>San Francisco</span><span>OnSite</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/zensors__ashby-d00b1704-5330-4af3-99e6-03ea02df8026/" data-text="ai/ml infrastructure engineer san francisco"><div class="job-body"><div class="job-title-row"><h3 class="job-title">AI/ML Infrastructure Engineer</h3></div><div class="job-meta"><span class="job-meta-primary"><span>San Francisco</span><span>OnSite</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/zensors__ashby-7759f15b-7e6d-4cca-8d3b-7b1e4176454b/" data-text="enterprise account executive san francisco"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Enterprise Account Executive</h3></div><div class="job-meta"><span class="job-meta-primary"><span>San Francisco</span><span>OnSite</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/zensors__ashby-3f41e610-65ac-4fef-8a93-2d59b27c09c1/" data-text="product marketing lead - spatial ai san francisco"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Product Marketing Lead - Spatial AI</h3></div><div class="job-meta"><span class="job-meta-primary"><span>San Francisco</span><span>OnSite</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>

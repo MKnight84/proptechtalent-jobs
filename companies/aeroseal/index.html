@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,10 +48,10 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/aeroseal.webp" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/aeroseal.webp" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">Aeroseal</h1>
-        <p class="drawer-company"><a href="https://aeroseal.com" target="_blank" rel="noopener noreferrer">https://aeroseal.com</a></p>
+        <p class="drawer-company"><a href="https://aeroseal.com" target="_blank" rel="noopener noreferrer">aeroseal.com ↗</a></p>
       </div>
     </div>
     <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>Miamisburg, OH · Boston, MA · Novi, MI · Edison, NJ · Indianapolis, IN · Lakewood, CO</dd></div></dl>
@@ -60,7 +60,7 @@
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p><label>Search jobs at Aeroseal <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
-      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/aeroseal__breezy-4a86a8bb068f/">Multifamily Business Development Representative</a> · Miamisburg, OH</li><li><a href="../../jobs/aeroseal__breezy-8689fd992887/">FP&amp;A Specialist I</a> · Miamisburg, OH</li><li><a href="../../jobs/aeroseal__breezy-c7b984768157/">Project Manager North East</a> · Boston, MA</li><li><a href="../../jobs/aeroseal__breezy-60a7478d93da/">Field Technician, MI</a> · Novi, MI</li><li><a href="../../jobs/aeroseal__breezy-281c3aa8d870/">Field Technician, New Jersey</a> · Edison, NJ</li><li><a href="../../jobs/aeroseal__breezy-1c678e7c2e2a/">Lead Site Technician, Indianapolis, Indiana</a> · Indianapolis, IN</li><li><a href="../../jobs/aeroseal__breezy-df595f12eff6/">Lead Field Technician in Training, Lakewood</a> · Lakewood, CO</li></ul>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/aeroseal__breezy-4a86a8bb068f/" data-text="multifamily business development representative miamisburg, oh"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Multifamily Business Development Representative</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Miamisburg, OH</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/aeroseal__breezy-8689fd992887/" data-text="fp&amp;a specialist i miamisburg, oh"><div class="job-body"><div class="job-title-row"><h3 class="job-title">FP&amp;A Specialist I</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Miamisburg, OH</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/aeroseal__breezy-c7b984768157/" data-text="project manager north east boston, ma"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Project Manager North East</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Boston, MA</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/aeroseal__breezy-60a7478d93da/" data-text="field technician, mi novi, mi"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Field Technician, MI</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Novi, MI</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/aeroseal__breezy-281c3aa8d870/" data-text="field technician, new jersey edison, nj"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Field Technician, New Jersey</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Edison, NJ</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/aeroseal__breezy-1c678e7c2e2a/" data-text="lead site technician, indianapolis, indiana indianapolis, in"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Lead Site Technician, Indianapolis, Indiana</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Indianapolis, IN</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/aeroseal__breezy-df595f12eff6/" data-text="lead field technician in training, lakewood lakewood, co"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Lead Field Technician in Training, Lakewood</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Lakewood, CO</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>

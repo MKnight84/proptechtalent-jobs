@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,19 +48,19 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/padsplit.ico" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/padsplit.ico" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">PadSplit</h1>
-        <p class="drawer-company"><a href="https://padsplit.com" target="_blank" rel="noopener noreferrer">https://padsplit.com</a></p>
+        <p class="drawer-company"><a href="https://padsplit.com" target="_blank" rel="noopener noreferrer">padsplit.com ↗</a></p>
       </div>
     </div>
     <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>Metro Manila, Philippines · Argentina · Buenos Aires, Argentina · Atlanta, Georgia</dd></div></dl>
     <section class="drawer-block"><h2>About</h2><p>PadSplit offers clean, modern furnished rooms for rent to community members at an affordable weekly fee, including utilities, WiFi, laundry access, 24/7 telemedicine service and more. See available homes today.</p></section>
-    <section class="drawer-block"><h2>Social profiles</h2><ul class="plain-list"><li><a href="https://www.facebook.com/PadSplit" target="_blank" rel="noopener noreferrer">https://www.facebook.com/PadSplit</a></li><li><a href="https://twitter.com/PadSplit" target="_blank" rel="noopener noreferrer">https://twitter.com/PadSplit</a></li><li><a href="https://www.linkedin.com/company/padsplit" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/company/padsplit</a></li></ul></section>
+    <section class="drawer-block"><h2>Social profiles</h2><p class="social-row"><a class="social-link" href="https://www.facebook.com/PadSplit" target="_blank" rel="noopener noreferrer">Facebook</a><a class="social-link" href="https://twitter.com/PadSplit" target="_blank" rel="noopener noreferrer">X</a><a class="social-link" href="https://www.linkedin.com/company/padsplit" target="_blank" rel="noopener noreferrer">LinkedIn</a></p></section>
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p><label>Search jobs at PadSplit <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
-      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/padsplit__gh-4563410009/">Member Acquisition Agent (Outbound)</a> · Metro Manila, Philippines</li><li><a href="../../jobs/padsplit__gh-4448381009/">Lifecycle Marketing Automation Specialist</a> · Argentina</li><li><a href="../../jobs/padsplit__gh-4514454009/">Account Executive I (Fully Remote - South America)</a> · Buenos Aires, Argentina</li><li><a href="../../jobs/padsplit__gh-4512863009/">Inside Sales Manager - B2C (Fully Remote - South America)</a> · Buenos Aires, Argentina</li><li><a href="../../jobs/padsplit__gh-4511493009/">Vice President (VP) of Marketing (Fully Remote)</a> · Atlanta, Georgia</li></ul>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/padsplit__gh-4563410009/" data-text="member acquisition agent (outbound) metro manila, philippines"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Member Acquisition Agent (Outbound)</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Metro Manila, Philippines</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/padsplit__gh-4448381009/" data-text="lifecycle marketing automation specialist argentina"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Lifecycle Marketing Automation Specialist</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Argentina</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/padsplit__gh-4514454009/" data-text="account executive i (fully remote - south america) buenos aires, argentina"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Account Executive I (Fully Remote - South America)</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Buenos Aires, Argentina</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/padsplit__gh-4512863009/" data-text="inside sales manager - b2c (fully remote - south america) buenos aires, argentina"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Inside Sales Manager - B2C (Fully Remote - South America)</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Buenos Aires, Argentina</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/padsplit__gh-4511493009/" data-text="vice president (vp) of marketing (fully remote) atlanta, georgia"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Vice President (VP) of Marketing (Fully Remote)</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Atlanta, Georgia</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>

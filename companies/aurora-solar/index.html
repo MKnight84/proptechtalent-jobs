@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,10 +48,10 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/aurora-solar.ico" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/aurora-solar.ico" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">Aurora Solar</h1>
-        <p class="drawer-company"><a href="https://aurorasolar.com" target="_blank" rel="noopener noreferrer">https://aurorasolar.com</a></p>
+        <p class="drawer-company"><a href="https://aurorasolar.com" target="_blank" rel="noopener noreferrer">aurorasolar.com ↗</a></p>
       </div>
     </div>
     <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>United States</dd></div></dl>
@@ -60,7 +60,7 @@
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p><label>Search jobs at Aurora Solar <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
-      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/aurora-solar__ashby-253fa4a8-4767-405e-8a53-bc04c3a94664/">Product Marketing Manager</a> · United States</li><li><a href="../../jobs/aurora-solar__ashby-cc3cf270-c536-4856-ae38-53a26fc0e3d8/">Mid-Market Account Executive</a> · United States</li></ul>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/aurora-solar__ashby-253fa4a8-4767-405e-8a53-bc04c3a94664/" data-text="product marketing manager united states"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Product Marketing Manager</h3></div><div class="job-meta"><span class="job-meta-primary"><span>United States</span><span>Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/aurora-solar__ashby-cc3cf270-c536-4856-ae38-53a26fc0e3d8/" data-text="mid-market account executive united states"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Mid-Market Account Executive</h3></div><div class="job-meta"><span class="job-meta-primary"><span>United States</span><span>Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>

@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,19 +48,19 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/honest-networks.jpg" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/honest-networks.jpg" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">Honest Networks</h1>
-        <p class="drawer-company"><a href="https://honest.net" target="_blank" rel="noopener noreferrer">https://honest.net</a></p>
+        <p class="drawer-company"><a href="https://honest.net" target="_blank" rel="noopener noreferrer">honest.net ↗</a></p>
       </div>
     </div>
     
     <section class="drawer-block"><h2>About</h2><p>Internet Awesomeness. Fast. Reliable. Affordable. No contracts. Honest.</p></section>
-    <section class="drawer-block"><h2>Social profiles</h2><ul class="plain-list"><li><a href="https://www.instagram.com/honest.internet" target="_blank" rel="noopener noreferrer">https://www.instagram.com/honest.internet</a></li><li><a href="https://www.facebook.com/honestnetworksusa" target="_blank" rel="noopener noreferrer">https://www.facebook.com/honestnetworksusa</a></li><li><a href="https://www.linkedin.com/company/honest-networks" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/company/honest-networks</a></li></ul></section>
+    <section class="drawer-block"><h2>Social profiles</h2><p class="social-row"><a class="social-link" href="https://www.instagram.com/honest.internet" target="_blank" rel="noopener noreferrer">Instagram</a><a class="social-link" href="https://www.facebook.com/honestnetworksusa" target="_blank" rel="noopener noreferrer">Facebook</a><a class="social-link" href="https://www.linkedin.com/company/honest-networks" target="_blank" rel="noopener noreferrer">LinkedIn</a></p></section>
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p>This company has no open jobs on the board right now.</p>
-      <ul class="plain-list" id="company-jobs"></ul>
+      <div class="company-jobs" id="company-jobs"></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>

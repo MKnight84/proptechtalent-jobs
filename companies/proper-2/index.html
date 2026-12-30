@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,19 +48,19 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/proper-2.svg" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/proper-2.svg" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">Proper</h1>
-        <p class="drawer-company"><a href="https://proper.ai" target="_blank" rel="noopener noreferrer">https://proper.ai</a></p>
+        <p class="drawer-company"><a href="https://proper.ai" target="_blank" rel="noopener noreferrer">proper.ai ↗</a></p>
       </div>
     </div>
     <dl class="drawer-facts"><div class="drawer-fact"><dt>Headquarters</dt><dd>San Francisco, CA, US</dd></div><div class="drawer-fact"><dt>Locations</dt><dd>Guatemala · Perú</dd></div></dl>
     <section class="drawer-block"><h2>About</h2><p>Proper provides expert property management bookkeeping for property managers, asset managers, and anyone in the world of property.</p></section>
-    <section class="drawer-block"><h2>Social profiles</h2><ul class="plain-list"><li><a href="https://www.linkedin.com/company/properai/mycompany/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/company/properai/mycompany/</a></li><li><a href="https://www.facebook.com/properai" target="_blank" rel="noopener noreferrer">https://www.facebook.com/properai</a></li></ul></section>
+    <section class="drawer-block"><h2>Social profiles</h2><p class="social-row"><a class="social-link" href="https://www.linkedin.com/company/properai/mycompany/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="social-link" href="https://www.facebook.com/properai" target="_blank" rel="noopener noreferrer">Facebook</a></p></section>
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p><label>Search jobs at Proper <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
-      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/proper-2__lever-0c236655-43d3-454b-bbb3-ac3794db4b9b/">Accountant I - Guatemala remote</a> · Guatemala</li><li><a href="../../jobs/proper-2__lever-65e54443-7a4c-49fc-8d99-d5aab77132c8/">Accountant I - Perú remote</a> · Perú</li><li><a href="../../jobs/proper-2__lever-5abce10f-5113-412e-8c36-9d85e059eb9d/">Accountant II - Perú remote</a> · Perú</li></ul>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/proper-2__lever-0c236655-43d3-454b-bbb3-ac3794db4b9b/" data-text="accountant i - guatemala remote guatemala"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Accountant I - Guatemala remote</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Guatemala</span><span>Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/proper-2__lever-65e54443-7a4c-49fc-8d99-d5aab77132c8/" data-text="accountant i - perú remote perú"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Accountant I - Perú remote</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Perú</span><span>Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/proper-2__lever-5abce10f-5113-412e-8c36-9d85e059eb9d/" data-text="accountant ii - perú remote perú"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Accountant II - Perú remote</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Perú</span><span>Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>

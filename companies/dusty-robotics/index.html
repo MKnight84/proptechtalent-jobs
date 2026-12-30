@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,19 +48,19 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/dusty-robotics.webp" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/dusty-robotics.webp" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">Dusty Robotics</h1>
-        <p class="drawer-company"><a href="https://dustyrobotics.com" target="_blank" rel="noopener noreferrer">https://dustyrobotics.com</a></p>
+        <p class="drawer-company"><a href="https://dustyrobotics.com" target="_blank" rel="noopener noreferrer">dustyrobotics.com ↗</a></p>
       </div>
     </div>
     <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>Remote (Austin, California, US) · Mountain View, CA</dd></div></dl>
     <section class="drawer-block"><h2>About</h2><p>Automated layout and a streamlined BIM-to-field process. Print digital models directly on the jobsite floor so that everyone knows exactly what to build.</p></section>
-    <section class="drawer-block"><h2>Social profiles</h2><ul class="plain-list"><li><a href="https://www.linkedin.com/company/dusty-robotics" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/company/dusty-robotics</a></li><li><a href="https://twitter.com/dustyrobotics" target="_blank" rel="noopener noreferrer">https://twitter.com/dustyrobotics</a></li></ul></section>
+    <section class="drawer-block"><h2>Social profiles</h2><p class="social-row"><a class="social-link" href="https://www.linkedin.com/company/dusty-robotics" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="social-link" href="https://twitter.com/dustyrobotics" target="_blank" rel="noopener noreferrer">X</a></p></section>
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p><label>Search jobs at Dusty Robotics <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
-      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/dusty-robotics__rippling-13dc6daf-0036-4686-a380-496f89e0afe4/">Account Manager</a> · Remote (Austin, California, US)</li><li><a href="../../jobs/dusty-robotics__rippling-0b3b85c2-4089-4870-9c6a-46a5a6a4442f/">Senior Electrical Engineer</a> · Mountain View, CA</li></ul>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/dusty-robotics__rippling-13dc6daf-0036-4686-a380-496f89e0afe4/" data-text="account manager remote (austin, california, us)"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Account Manager</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Remote (Austin, California, US)</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/dusty-robotics__rippling-0b3b85c2-4089-4870-9c6a-46a5a6a4442f/" data-text="senior electrical engineer mountain view, ca"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Senior Electrical Engineer</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Mountain View, CA</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>

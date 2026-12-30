@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,10 +48,10 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/proof-2-a240648d-0d16-487f-8365-5b6001d51bcd.jpg" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/proof-2-a240648d-0d16-487f-8365-5b6001d51bcd.jpg" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">Proof</h1>
-        <p class="drawer-company"><a href="https://proof.com" target="_blank" rel="noopener noreferrer">https://proof.com</a></p>
+        <p class="drawer-company"><a href="https://proof.com" target="_blank" rel="noopener noreferrer">proof.com ↗</a></p>
       </div>
     </div>
     <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>United States · Remote</dd></div></dl>
@@ -60,7 +60,7 @@
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p><label>Search jobs at Proof <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
-      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/proof-2-a240648d-0d16-487f-8365-5b6001d51bcd__lever-59e3d3fa-0c31-4a62-b1c2-c6e56c3c56fd/">Enterprise Customer Success Manager</a> · United States</li><li><a href="../../jobs/proof-2-a240648d-0d16-487f-8365-5b6001d51bcd__lever-f568603d-3241-4ac4-93a0-02b4ced603e4/">Principal Product Manager, Fraud and Risk</a> · Remote</li><li><a href="../../jobs/proof-2-a240648d-0d16-487f-8365-5b6001d51bcd__lever-b6f8764c-ad4f-4daa-a526-d8c6994a6637/">Strategic Enterprise Account Executive</a> · Remote</li><li><a href="../../jobs/proof-2-a240648d-0d16-487f-8365-5b6001d51bcd__lever-cb73f5f4-896c-482a-a02f-7e910c00dc07/">Director of Product Marketing</a> · Remote</li></ul>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/proof-2-a240648d-0d16-487f-8365-5b6001d51bcd__lever-59e3d3fa-0c31-4a62-b1c2-c6e56c3c56fd/" data-text="enterprise customer success manager united states"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Enterprise Customer Success Manager</h3></div><div class="job-meta"><span class="job-meta-primary"><span>United States</span><span>Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/proof-2-a240648d-0d16-487f-8365-5b6001d51bcd__lever-f568603d-3241-4ac4-93a0-02b4ced603e4/" data-text="principal product manager, fraud and risk remote"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Principal Product Manager, Fraud and Risk</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Remote</span><span>Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/proof-2-a240648d-0d16-487f-8365-5b6001d51bcd__lever-b6f8764c-ad4f-4daa-a526-d8c6994a6637/" data-text="strategic enterprise account executive remote"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Strategic Enterprise Account Executive</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Remote</span><span>Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/proof-2-a240648d-0d16-487f-8365-5b6001d51bcd__lever-cb73f5f4-896c-482a-a02f-7e910c00dc07/" data-text="director of product marketing remote"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Director of Product Marketing</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Remote</span><span>Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>

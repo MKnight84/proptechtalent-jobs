@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,10 +48,10 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/runwise-2.jpg" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/runwise-2.jpg" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">Runwise</h1>
-        <p class="drawer-company"><a href="https://runwise.com" target="_blank" rel="noopener noreferrer">https://runwise.com</a></p>
+        <p class="drawer-company"><a href="https://runwise.com" target="_blank" rel="noopener noreferrer">runwise.com ↗</a></p>
       </div>
     </div>
     <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>Minneapolis, Mi · New York, New York · Boston, MA · Chicago, Illinois</dd></div></dl>
@@ -60,7 +60,7 @@
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p><label>Search jobs at Runwise <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
-      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/runwise-2__gh-4734628006/">Field Service Technician, Building Controls (Minneapolis, MN)</a> · Minneapolis, Mi</li><li><a href="../../jobs/runwise-2__gh-4713278006/">Associate Field Technician (NYC) - Travel Required</a> · New York, New York</li><li><a href="../../jobs/runwise-2__gh-4646656006/">Lead Building Controls Technician</a> · Boston, MA</li><li><a href="../../jobs/runwise-2__gh-4644863006/">Lead Building Controls Technician (Chicago)</a> · Chicago, Illinois</li></ul>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/runwise-2__gh-4734628006/" data-text="field service technician, building controls (minneapolis, mn) minneapolis, mi"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Field Service Technician, Building Controls (Minneapolis, MN)</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Minneapolis, Mi</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/runwise-2__gh-4713278006/" data-text="associate field technician (nyc) - travel required new york, new york"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Associate Field Technician (NYC) - Travel Required</h3></div><div class="job-meta"><span class="job-meta-primary"><span>New York, New York</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/runwise-2__gh-4646656006/" data-text="lead building controls technician boston, ma"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Lead Building Controls Technician</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Boston, MA</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/runwise-2__gh-4644863006/" data-text="lead building controls technician (chicago) chicago, illinois"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Lead Building Controls Technician (Chicago)</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Chicago, Illinois</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>

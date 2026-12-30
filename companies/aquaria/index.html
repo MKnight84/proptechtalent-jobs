@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,10 +48,10 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/aquaria.png" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/aquaria.png" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">Aquaria</h1>
-        <p class="drawer-company"><a href="https://aquaria.world" target="_blank" rel="noopener noreferrer">https://aquaria.world</a></p>
+        <p class="drawer-company"><a href="https://aquaria.world" target="_blank" rel="noopener noreferrer">aquaria.world ↗</a></p>
       </div>
     </div>
     <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>Austin, Texas, United States · United States</dd></div></dl>
@@ -60,7 +60,7 @@
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p><label>Search jobs at Aquaria <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
-      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/aquaria__workable-F643D7F8BA/">Logistics and Procurement Coordinator</a> · Austin, Texas, United States</li><li><a href="../../jobs/aquaria__workable-7DD637655C/">Technical Support and Field Service Lead</a> · Austin, Texas, United States</li><li><a href="../../jobs/aquaria__workable-AE4CA7F387/">AI-Native Content Creator</a> · Austin, Texas, United States</li><li><a href="../../jobs/aquaria__workable-98E537620D/">Director of Business Development, Data Centers</a> · United States</li><li><a href="../../jobs/aquaria__workable-48D1B302EC/">Lead Engineer, Internal Tools &amp; Business Systems</a> · Austin, Texas, United States</li><li><a href="../../jobs/aquaria__workable-5422B2E131/">Operations, Strategy &amp; Special Projects</a> · United States</li><li><a href="../../jobs/aquaria__workable-1005553A9E/">Account Executive - High-Ticket Inbound Sales</a> · Austin, Texas, United States</li></ul>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/aquaria__workable-F643D7F8BA/" data-text="logistics and procurement coordinator austin, texas, united states"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Logistics and Procurement Coordinator</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Austin, Texas, United States</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/aquaria__workable-7DD637655C/" data-text="technical support and field service lead austin, texas, united states"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Technical Support and Field Service Lead</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Austin, Texas, United States</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/aquaria__workable-AE4CA7F387/" data-text="ai-native content creator austin, texas, united states"><div class="job-body"><div class="job-title-row"><h3 class="job-title">AI-Native Content Creator</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Austin, Texas, United States</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/aquaria__workable-98E537620D/" data-text="director of business development, data centers united states"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Director of Business Development, Data Centers</h3></div><div class="job-meta"><span class="job-meta-primary"><span>United States</span><span>Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/aquaria__workable-48D1B302EC/" data-text="lead engineer, internal tools &amp; business systems austin, texas, united states"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Lead Engineer, Internal Tools &amp; Business Systems</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Austin, Texas, United States</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/aquaria__workable-5422B2E131/" data-text="operations, strategy &amp; special projects united states"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Operations, Strategy &amp; Special Projects</h3></div><div class="job-meta"><span class="job-meta-primary"><span>United States</span><span>Remote</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/aquaria__workable-1005553A9E/" data-text="account executive - high-ticket inbound sales austin, texas, united states"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Account Executive - High-Ticket Inbound Sales</h3></div><div class="job-meta"><span class="job-meta-primary"><span>Austin, Texas, United States</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>

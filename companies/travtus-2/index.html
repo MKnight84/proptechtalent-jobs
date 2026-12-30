@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,19 +48,19 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/travtus-2.png" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/travtus-2.png" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">Travtus</h1>
-        <p class="drawer-company"><a href="https://travtus.com" target="_blank" rel="noopener noreferrer">https://travtus.com</a></p>
+        <p class="drawer-company"><a href="https://travtus.com" target="_blank" rel="noopener noreferrer">travtus.com ↗</a></p>
       </div>
     </div>
     <dl class="drawer-facts"><div class="drawer-fact"><dt>Locations</dt><dd>London</dd></div></dl>
     <section class="drawer-block"><h2>About</h2><p>Travtus is the Everyday(AI)™ platform for real estate operations — connecting data, surfacing insight in plain language, and automating everyday work for multifamily operators.</p></section>
-    <section class="drawer-block"><h2>Social profiles</h2><ul class="plain-list"><li><a href="https://www.linkedin.com/company/travtus/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/company/travtus/</a></li><li><a href="https://x.com/Travtuspage" target="_blank" rel="noopener noreferrer">https://x.com/Travtuspage</a></li><li><a href="https://www.facebook.com/travtus" target="_blank" rel="noopener noreferrer">https://www.facebook.com/travtus</a></li><li><a href="https://www.instagram.com/travtus" target="_blank" rel="noopener noreferrer">https://www.instagram.com/travtus</a></li><li><a href="https://www.g2.com/products/travtus/reviews" target="_blank" rel="noopener noreferrer">https://www.g2.com/products/travtus/reviews</a></li><li><a href="https://www.crunchbase.com/organization/travtus-2" target="_blank" rel="noopener noreferrer">https://www.crunchbase.com/organization/travtus-2</a></li></ul></section>
+    <section class="drawer-block"><h2>Social profiles</h2><p class="social-row"><a class="social-link" href="https://www.linkedin.com/company/travtus/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="social-link" href="https://x.com/Travtuspage" target="_blank" rel="noopener noreferrer">X</a><a class="social-link" href="https://www.facebook.com/travtus" target="_blank" rel="noopener noreferrer">Facebook</a><a class="social-link" href="https://www.instagram.com/travtus" target="_blank" rel="noopener noreferrer">Instagram</a><a class="social-link" href="https://www.g2.com/products/travtus/reviews" target="_blank" rel="noopener noreferrer">g2.com</a><a class="social-link" href="https://www.crunchbase.com/organization/travtus-2" target="_blank" rel="noopener noreferrer">Crunchbase</a></p></section>
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p><label>Search jobs at Travtus <input id="company-job-q" type="search" placeholder="Title or keyword"></label></p>
-      <ul class="plain-list" id="company-jobs"><li><a href="../../jobs/travtus-2__tt-93e2ac97-422d-49ab-931c-e003e6ab3dab/">Enterprise Account Executive (AI Platform / US Multifamily)</a> · London</li><li><a href="../../jobs/travtus-2__tt-c0cb03f4-e86f-4305-a5c7-223d8a4ead17/">AI Engineer</a> · London</li><li><a href="../../jobs/travtus-2__tt-f347236a-2ac3-4707-8ae2-23da285859b6/">Software/ Platform Engineer</a> · London</li></ul>
+      <div class="company-jobs" id="company-jobs"><a class="job company-job" href="../../jobs/travtus-2__tt-93e2ac97-422d-49ab-931c-e003e6ab3dab/" data-text="enterprise account executive (ai platform / us multifamily) london"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Enterprise Account Executive (AI Platform / US Multifamily)</h3></div><div class="job-meta"><span class="job-meta-primary"><span>London</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/travtus-2__tt-c0cb03f4-e86f-4305-a5c7-223d8a4ead17/" data-text="ai engineer london"><div class="job-body"><div class="job-title-row"><h3 class="job-title">AI Engineer</h3></div><div class="job-meta"><span class="job-meta-primary"><span>London</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a><a class="job company-job" href="../../jobs/travtus-2__tt-f347236a-2ac3-4707-8ae2-23da285859b6/" data-text="software/ platform engineer london"><div class="job-body"><div class="job-title-row"><h3 class="job-title">Software/ Platform Engineer</h3></div><div class="job-meta"><span class="job-meta-primary"><span>London</span></span></div></div><span class="job-view" aria-hidden="true">›</span></a></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>

@@ -29,7 +29,7 @@
       <a href="../../">Find a Job</a>
       <a href="../../companies/">Companies</a>
     </nav>
-    <div class="ptt-actions">
+    <div class="ptt-actions" id="ptt-actions">
       <a class="btn-outline" href="../../alerts/">Job alerts</a>
       <a class="btn-outline" href="../../upload-profile/">Upload Your Profile</a>
       <a class="btn-solid" href="../../post-job/">Post a Job</a>
@@ -48,19 +48,19 @@
   <p class="crumb"><a href="../../companies/">Companies</a></p>
   <article class="job-page">
     <div class="drawer-top">
-      <img class="job-logo" src="../../assets/logos/docsumo.svg" alt="">
+      <span class="logo-tile"><img class="job-logo" src="../../assets/logos/docsumo.svg" alt=""></span>
       <div class="drawer-heading">
         <h1 class="drawer-title">Docsumo</h1>
-        <p class="drawer-company"><a href="https://docsumo.com" target="_blank" rel="noopener noreferrer">https://docsumo.com</a></p>
+        <p class="drawer-company"><a href="https://docsumo.com" target="_blank" rel="noopener noreferrer">docsumo.com ↗</a></p>
       </div>
     </div>
     <dl class="drawer-facts"><div class="drawer-fact"><dt>Headquarters</dt><dd>New York, NY, US</dd></div></dl>
     <section class="drawer-block"><h2>About</h2><p>Docsumo is an intelligent document processing and Document AI platform for lending, debt settlement, insurance, healthcare eligibility and accounts payable teams.</p></section>
-    <section class="drawer-block"><h2>Social profiles</h2><ul class="plain-list"><li><a href="https://www.g2.com/products/docsumo-docsumo/reviews" target="_blank" rel="noopener noreferrer">https://www.g2.com/products/docsumo-docsumo/reviews</a></li><li><a href="https://www.linkedin.com/company/docsumoai" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/company/docsumoai</a></li><li><a href="https://x.com/docsumoai" target="_blank" rel="noopener noreferrer">https://x.com/docsumoai</a></li><li><a href="https://www.capterra.com/p/192218/Docsumo/" target="_blank" rel="noopener noreferrer">https://www.capterra.com/p/192218/Docsumo/</a></li><li><a href="https://www.gartner.com/reviews/product/docsumo-983353829" target="_blank" rel="noopener noreferrer">https://www.gartner.com/reviews/product/docsumo-983353829</a></li></ul></section>
+    <section class="drawer-block"><h2>Social profiles</h2><p class="social-row"><a class="social-link" href="https://www.g2.com/products/docsumo-docsumo/reviews" target="_blank" rel="noopener noreferrer">g2.com</a><a class="social-link" href="https://www.linkedin.com/company/docsumoai" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="social-link" href="https://x.com/docsumoai" target="_blank" rel="noopener noreferrer">X</a><a class="social-link" href="https://www.capterra.com/p/192218/Docsumo/" target="_blank" rel="noopener noreferrer">capterra.com</a><a class="social-link" href="https://www.gartner.com/reviews/product/docsumo-983353829" target="_blank" rel="noopener noreferrer">gartner.com</a></p></section>
     <section class="drawer-block">
       <h2>Open jobs</h2>
       <p>This company has no open jobs on the board right now.</p>
-      <ul class="plain-list" id="company-jobs"></ul>
+      <div class="company-jobs" id="company-jobs"></div>
     </section>
   </article>
 </main>
@@ -68,8 +68,8 @@
 const q = document.getElementById("company-job-q");
 if (q) q.addEventListener("input", () => {
   const needle = q.value.trim().toLowerCase();
-  document.querySelectorAll("#company-jobs li").forEach((li) => {
-    li.hidden = needle && !li.textContent.toLowerCase().includes(needle);
+  document.querySelectorAll("#company-jobs .company-job").forEach((row) => {
+    row.hidden = needle && !(row.dataset.text || "").includes(needle);
   });
 });
 </script>
